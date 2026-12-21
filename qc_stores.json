@@ -1,31 +1,65 @@
 {
- "generated_at": "2026-12-21 18:10",
- "source": "巨量千川 · 各店账户数据概览（今日，本机会话取数）",
+ "generated_at": "2026-12-21 18:13",
+ "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
    "account": "SUSSI古色官方旗舰店",
    "account_id": "1772564894283783",
-   "card": "ID: 1772564894283783",
+   "qc_shop": "SUSSI古色官方旗舰店",
+   "qc_shop_id": "110191220",
    "today": {
-    "cost": 550.63,
+    "cost": 568.1,
     "net_gmv": 26320,
     "net_orders": 15,
-    "roi": 47.8,
-    "settle_rate": 91.87,
-    "refund_1h": 2329,
-    "order_cost": 36.71,
-    "total_cost": null
-   },
-   "assets": {
-    "available": 41456.96,
-    "balance": 15862.27,
-    "shop_balance": 25594.69,
-    "goods_rate": "46/803",
-    "live_rate": "1/1"
+    "roi": 46.33,
+    "order_cost": 37.87,
+    "refund_1h": 2329
+   }
+  },
+  "aole": {
+   "account": "SUSSI古色惠城女装专卖店",
+   "account_id": "1832514626225292",
+   "qc_shop": "古色服饰服装专卖店",
+   "qc_shop_id": "102511144",
+   "today": {
+    "cost": 157.73,
+    "net_gmv": 4082,
+    "net_orders": 8,
+    "roi": 25.88,
+    "order_cost": 19.72,
+    "refund_1h": 868
+   }
+  },
+  "yuxiang": {
+   "account": "SUSSI",
+   "account_id": "1733312431384580",
+   "qc_shop": "SUSSI古色女装旗舰店",
+   "qc_shop_id": "48438123",
+   "today": {
+    "cost": 233.37,
+    "net_gmv": 6546,
+    "net_orders": 3,
+    "roi": 28.05,
+    "order_cost": 77.79,
+    "refund_1h": 0
+   }
+  },
+  "chuanda": {
+   "account": "sussi穿搭号青岛分公司",
+   "account_id": "1800642510809091",
+   "qc_shop": "古色女装旗舰店",
+   "qc_shop_id": "175217122",
+   "today": {
+    "cost": 400.53,
+    "net_gmv": 12982,
+    "net_orders": 7,
+    "roi": 32.41,
+    "order_cost": 57.22,
+    "refund_1h": 3827
    }
   }
  },
  "errors": {
-  "chuanda": "数据概览未取到 @https://qianchuan.jinritemai.com/?aavid=1800642510809091&from_qc_login=1"
+  "jingxuan": "账户定位失败 no-result"
  }
 }
