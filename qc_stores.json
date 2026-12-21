@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-12-21 17:50",
+ "source": "巨量千川 · 各店账户今日（本机会话取数）",
+ "stores": {
+  "official": {
+   "account": "SUSSI古色官方旗舰店",
+   "account_id": "1772564894283783",
+   "card": "ID: 1772564894283783",
+   "today": {
+    "cost": 549.16,
+    "net_gmv": 26320,
+    "net_orders": 15,
+    "roi": 47.93,
+    "settle_rate": 91.87,
+    "refund_1h": 2329,
+    "order_cost": 36.61,
+    "total_cost": null
+   },
+   "assets": {
+    "available": 41458.5,
+    "balance": 15863.81,
+    "shop_balance": 25594.69,
+    "goods_rate": "46/803",
+    "live_rate": "1/1"
+   }
+  }
+ },
+ "errors": {}
+}
