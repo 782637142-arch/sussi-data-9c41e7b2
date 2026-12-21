@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21 17:51",
- "source": "巨量千川 · 各店账户今日（本机会话取数）",
+ "generated_at": "2026-12-21 18:10",
+ "source": "巨量千川 · 各店账户数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
    "account": "SUSSI古色官方旗舰店",
@@ -26,9 +26,6 @@
   }
  },
  "errors": {
-  "yuxiang": "账户卡片未找到 no-card",
-  "aole": "账户卡片未找到 no-card",
-  "chuanda": "账户卡片未找到 no-card",
-  "jingxuan": "账户卡片未找到 no-card"
+  "chuanda": "数据概览未取到 @https://qianchuan.jinritemai.com/?aavid=1800642510809091&from_qc_login=1"
  }
 }
