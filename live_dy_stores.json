@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21 18:34",
- "source": "抖音电商罗盘 · 各店直播概览（仅本店账号，本机会话取数）",
+ "generated_at": "2026-12-21 18:36",
+ "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
@@ -50,84 +50,34 @@
    ]
   },
   "aole": {
-   "shop": "古色服饰服装专卖店",
-   "accounts": [],
-   "generated_at": "2026-12-21 18:32",
-   "source": "抖音电商罗盘 · 直播概览（仅本店账号）",
+   "shop": null,
+   "generated_at": "2026-12-21 18:35",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
     "gmv": null,
     "pay": null,
     "refund": null,
-    "coupon": null
+    "coupon": null,
+    "live_now": 0
    },
    "last_session": null,
-   "sessions": [
-    {
-     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
-     "account": "古色奥莱服饰",
-     "start": "2026-12-20 15:34",
-     "end": "2026-12-20 17:31",
-     "duration": "1小时56分38秒",
-     "gmv": 2959,
-     "pay": 2919,
-     "coupon": 81.77,
-     "refund": 81.77,
-     "coupon_rate": 24.08
-    },
-    {
-     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
-     "account": "古色奥莱服饰",
-     "start": "2026-12-20 14:04",
-     "end": "2026-12-20 15:11",
-     "duration": "1小时7分9秒",
-     "gmv": 2394,
-     "pay": 2394,
-     "coupon": 136.77,
-     "refund": 136.77,
-     "coupon_rate": null
-    }
-   ]
+   "sessions": []
   },
   "yuxiang": {
-   "shop": "SUSSI古色女装旗舰店",
-   "accounts": [],
-   "generated_at": "2026-12-21 18:32",
-   "source": "抖音电商罗盘 · 直播概览（仅本店账号）",
+   "shop": null,
+   "generated_at": "2026-12-21 18:36",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
     "gmv": null,
     "pay": null,
     "refund": null,
-    "coupon": null
+    "coupon": null,
+    "live_now": 0
    },
    "last_session": null,
-   "sessions": [
-    {
-     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
-     "account": "SUSSI古色女装旗舰店官方号",
-     "start": "2026-12-20 08:44",
-     "end": "2026-12-20 12:00",
-     "duration": "3小时15分42秒",
-     "gmv": 3111,
-     "pay": 2931,
-     "coupon": 223.14,
-     "refund": 223.14,
-     "coupon_rate": 48.41
-    },
-    {
-     "title": "专柜采购ing首次清货！",
-     "account": "Sadie麻麻美代2号",
-     "start": "2026-12-20 13:16",
-     "end": "2026-12-20 21:58",
-     "duration": "8小时41分54秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    }
-   ]
+   "sessions": []
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
