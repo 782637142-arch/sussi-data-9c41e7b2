@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 19:52",
+ "generated_at": "2026-12-21 19:53",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 2338.37,
     "settled": 31400,
     "refund_pay_time": 8586,
-    "cost": 2891.16,
-    "ad_cost": 594.11,
+    "cost": 2891.42,
+    "ad_cost": 594.37,
     "ad_ratio": 1.89,
-    "exposure_uv": 3414,
+    "exposure_uv": 3420,
     "click_uv": 388,
     "pay_uv": 17,
-    "roi": 13.84
+    "roi": 13.83
    },
    "raw_titles": [
     "成交金额",
@@ -127,51 +127,10 @@
     "商品点击-成交转化率",
     "结算金额"
    ]
-  },
-  "jingxuan": {
-   "label": "精选店",
-   "shop": "SUSSI古色服饰专卖店",
-   "today": {
-    "gmv": 3772,
-    "gmv_trend": 86.74,
-    "gmv_dir": "down",
-    "orders": 3,
-    "orders_trend": 83.33,
-    "orders_dir": "down",
-    "pay_amount": 3612,
-    "aov": 1204,
-    "settled": 3772,
-    "refund_pay_time": 0,
-    "cost": 456.28,
-    "ad_cost": 27.6,
-    "ad_ratio": 0.73,
-    "exposure_uv": 1377,
-    "click_uv": 90,
-    "pay_uv": 3,
-    "roi": 8.27
-   },
-   "raw_titles": [
-    "成交金额",
-    "成交订单数",
-    "支出金额",
-    "退款金额支付时间",
-    "商品曝光人数",
-    "商品点击人数",
-    "投放费比",
-    "成交人数",
-    "用户支付金额",
-    "客单价",
-    "投放消耗店铺被投",
-    "退款金额退款时间",
-    "退款订单数退款时",
-    "退款订单数支付时",
-    "商品曝光-点击转化率",
-    "商品点击-成交转化率",
-    "结算金额"
-   ]
   }
  },
  "errors": {
-  "chuanda": "端口 9336 无抖店页面"
+  "chuanda": "端口 9336 无抖店页面",
+  "jingxuan": "端口 9337 无抖店页面"
  }
 }
