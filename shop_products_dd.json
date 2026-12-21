@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-21 17:46",
+ "generated_at": "2026-12-21 17:56",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 809,
  "count": 7,
  "items": [
+  {
+   "name": "SUSSI/古色秋季穿搭星曜黑色V型立领撞边一粒扣气质通勤女士外套",
+   "id": "3778199914991976855",
+   "sku": "11AV3161092",
+   "price": 899,
+   "stock": 189,
+   "sales": 0,
+   "score": 96,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_0f002a8a1a17ca74752400e6cd16f7eb_sx_365316_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色秋季穿搭黑色V型撞色原身立领对钩气质女士短外套",
+   "id": "3849140796167160754",
+   "sku": "11AV3160604",
+   "price": 899,
+   "stock": 117,
+   "sales": 0,
+   "score": 92,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_882b5554e6fc7a546acfc6d1f16fc366_sx_215862_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色冬季穿搭翻领褶摆收腰长袖气质百搭通勤修身女士外套",
+   "id": "3788443021134135533",
+   "sku": "181A416216",
+   "price": 1332,
+   "stock": 21,
+   "sales": 0,
+   "score": 90,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_94f73e4e06cac2d8d02e919df065a68d_sx_114605_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色秋冬穿搭重工立领气质百搭通勤小香风女士短款外套",
    "id": "3847044577173307843",
@@ -38,7 +74,7 @@
    "score": 96,
    "on_shelf_at": "2026/12/21",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d53aed3ce0e77a44de4d73b3ce8b6349_sx_162583_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d53aed3ce0e77a44de4d73b3ce8b6349_sx_162583_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋冬穿搭黑珍珠2.0黑色显瘦气质高贵收腰长袖女士外套",
@@ -51,42 +87,6 @@
    "on_shelf_at": "2026/12/21",
    "status": "售卖中",
    "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_aee44f11fe07d7fd51047831011b1e51_sx_409628_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色秋季穿搭“星夜雅韵”厚款秋冬小香风气质百搭女士外套",
-   "id": "3705917833599910382",
-   "sku": "181AY3164331",
-   "price": 1018,
-   "stock": 34,
-   "sales": 7,
-   "score": 86,
-   "on_shelf_at": "2026/12/21",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_2f3ab6b30c47d76c6c7af040d8fa0e37_sx_146206_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色冬季不对称V领钉珠长袖贴花收腰气质优雅女士连衣裙",
-   "id": "3708841941933359119",
-   "sku": "111AY406138",
-   "price": 2280,
-   "stock": 37,
-   "sales": 12,
-   "score": 98,
-   "on_shelf_at": "2026/12/21",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_be09f0593c7a0522007780db866d2194_sx_299952_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色冬季穿搭黑色狐狸毛领设计感小众中长款高端女士羽绒服",
-   "id": "3853613944291852704",
-   "sku": "18AW4129692",
-   "price": 1299,
-   "stock": 3,
-   "sales": 0,
-   "score": 96,
-   "on_shelf_at": "2026/12/21",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_b1a7f8c1dbc0a24263be95429e9fc289_sx_236739_www1792-1792~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
