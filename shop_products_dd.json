@@ -1,0 +1,92 @@
+{
+ "generated_at": "2026-12-21 16:26",
+ "source": "抖店后台 · 商品管理（本机会话取数）",
+ "onsale_total": 809,
+ "count": 7,
+ "items": [
+  {
+   "name": "SUSSI/古色秋季穿搭黑色立领双排扣气质百搭通勤女士长袖短款外套",
+   "id": "3852242962796904890",
+   "sku": "111B316095",
+   "price": 1680,
+   "stock": 50,
+   "sales": 0,
+   "score": 92,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_da3622bdc5d310c5ce3c3ff91ba7bb8b_sx_115076_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色秋季穿搭圆领无袖荷叶摆收腰气质百搭通勤女士针织上衣",
+   "id": "3852245305676399030",
+   "sku": "111B301207",
+   "price": 780,
+   "stock": 86,
+   "sales": 0,
+   "score": 96,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_646aee331a3ef6188c9ba129c7768026_sx_50309_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色秋季穿搭V领喇叭长袖荷叶摆收腰气质百搭女士针织上衣",
+   "id": "3852245717993259942",
+   "sku": "111B301204",
+   "price": 880,
+   "stock": 73,
+   "sales": 0,
+   "score": 96,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_325ee029bdb6b743b49b5a4074cc2341_sx_44860_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色黑色小立领斜襟刺绣收腰鱼尾摆气质女士长袖外套",
+   "id": "3852241912761287152",
+   "sku": "111B316094",
+   "price": 2142,
+   "stock": 65,
+   "sales": 0,
+   "score": 88,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_834dd81a4ae9bb3e08cbfc8e615554af_sx_33433_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色秋冬穿搭黑色立领长袖通勤简约百搭气质女士针织上衣",
+   "id": "3852246188250235179",
+   "sku": "111B304157",
+   "price": 780,
+   "stock": 74,
+   "sales": 2,
+   "score": 96,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_24ef183ff5fbcce1608325c90042dc9f_sx_38893_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色“双面王”黑色撞酒红色束腰绣花连帽厚款羽绒服女款",
+   "id": "3779769635268854094",
+   "sku": "11AV4121780",
+   "price": 2899,
+   "stock": 132,
+   "sales": 0,
+   "score": 94,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_792ed0da02967bc60df02a4e7d6665b6_sx_214476_www1000-1000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色“双面王系列”冬季黑色撞墨绿色束腰绣花连帽羽绒服女款",
+   "id": "3719799661972815889",
+   "sku": "11AV4121781",
+   "price": 3312,
+   "stock": 174,
+   "sales": 3,
+   "score": 94,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_261e7dd1e3ba79c87e7d01187c9c5ec0_sx_65381_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  }
+ ]
+}
