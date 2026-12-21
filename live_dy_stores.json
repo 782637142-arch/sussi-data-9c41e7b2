@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 17:46",
+ "generated_at": "2026-12-21 17:48",
  "source": "抖音电商罗盘 · 各店直播概览（本机会话取数）",
  "stores": {
   "aole": {
@@ -167,10 +167,165 @@
      "coupon_rate": null
     }
    ]
+  },
+  "official": {
+   "shop": "SUSSI古色官方旗舰店",
+   "generated_at": "2026-12-21 17:47",
+   "source": "抖音电商罗盘 · 直播概览（本机会话取数）",
+   "today": {
+    "sessions": 1,
+    "gmv": 27700,
+    "pay": 27600,
+    "refund": 3928,
+    "coupon": 1559
+   },
+   "last_session": {
+    "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+    "start": "12/21 08:43",
+    "end": "12/21 12:24",
+    "duration": "3h41m",
+    "pay": 27602.4,
+    "views": 1470
+   },
+   "sessions": [
+    {
+     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+     "start": "2026-12-21 08:43",
+     "end": "2026-12-21 12:24",
+     "duration": "3小时41分14秒",
+     "gmv": 27700,
+     "pay": 27600,
+     "coupon": 1559,
+     "refund": 3928,
+     "coupon_rate": 5.65
+    }
+   ]
+  },
+  "jingxuan": {
+   "shop": "SUSSI古色服饰专卖店",
+   "generated_at": "2026-12-21 17:48",
+   "source": "抖音电商罗盘 · 直播概览（本机会话取数）",
+   "today": {
+    "sessions": 10,
+    "gmv": 0,
+    "pay": 0,
+    "refund": 0,
+    "coupon": 0
+   },
+   "last_session": null,
+   "sessions": [
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 17:25",
+     "end": "",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 16:05",
+     "end": "2026-12-21 17:08",
+     "duration": "1小时3分29秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "小杨帮你选空净避免踩坑",
+     "start": "2026-12-21 15:17",
+     "end": "2026-12-21 16:37",
+     "duration": "1小时20分38秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "4000多的14600KF+X400M无卡整机！！",
+     "start": "2026-12-21 14:30",
+     "end": "",
+     "duration": "3小时17分55秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 14:14",
+     "end": "2026-12-21 15:29",
+     "duration": "1小时14分50秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "树树衣橱(涨有效）正在直播",
+     "start": "2026-12-21 13:18",
+     "end": "",
+     "duration": "4小时29分53秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 12:14",
+     "end": "2026-12-21 13:58",
+     "duration": "1小时43分58秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "贼便宜！炫卡斗士正版玩具超好价",
+     "start": "2026-12-21 11:34",
+     "end": "2026-12-21 13:36",
+     "duration": "2小时2分19秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 07:58",
+     "end": "2026-12-21 12:11",
+     "duration": "4小时13分15秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "十三星辰文化传媒…正在直播",
+     "start": "2026-12-21 07:58",
+     "end": "2026-12-21 07:58",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ]
   }
  },
- "errors": {
-  "official": "罗盘未取到数据",
-  "jingxuan": "罗盘未取到数据"
- }
+ "errors": {}
 }
