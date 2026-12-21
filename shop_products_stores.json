@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21 18:18",
+ "generated_at": "2026-12-21 18:23",
  "source": "抖店后台 · 各店商品管理（本机会话取数）",
  "stores": {
   "official": {
    "onsale_total": 809,
-   "count": 7,
+   "count": 6,
    "items": [
     {
      "name": "SUSSI/古色冬季穿搭翻驳立领一粒扣一手长气质通勤女士外套大衣",
@@ -65,16 +65,6 @@
      "sales": 0,
      "status": "售卖中",
      "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_cc3830c7feea797c023cbbd897230eca_sx_153310_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-    },
-    {
-     "name": "SUSSI/古色冬季穿搭平驳领长袖双排扣收腰双面呢短款气质女士外套",
-     "id": "3714424437395816859",
-     "sku": "111AY416066",
-     "price": 1242,
-     "stock": 78,
-     "sales": 0,
-     "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_fb04fc2da731c565013c7f9cae0c4044_sx_366312_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   },
@@ -90,7 +80,7 @@
      "stock": 73,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7185e04e25dbc1a65c73c193cee891e9_sx_90871_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7185e04e25dbc1a65c73c193cee891e9_sx_90871_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色冬季新品璀璨盛世袖子钻饰大衣女装",
@@ -100,7 +90,7 @@
      "stock": 81,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_b666978998a15555989fa9644b070a7d_sx_57929_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_b666978998a15555989fa9644b070a7d_sx_57929_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色奥莱专供【墨扣裁风】黑色翻领双排扣厚款中长冬大衣",
@@ -120,7 +110,7 @@
      "stock": 36,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_a5eddf0be996f592609a9b6454ac5ac6_sx_235297_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_a5eddf0be996f592609a9b6454ac5ac6_sx_235297_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI丨古色原身侧腰隐形拉链阔腿百搭长裤",
@@ -130,7 +120,7 @@
      "stock": 16,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_411b6c9e0e957714aa6b6a2366a720a8_sx_1602391_www2000-2000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_411b6c9e0e957714aa6b6a2366a720a8_sx_1602391_www2000-2000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色新款榛子色高领打底毛衫",
