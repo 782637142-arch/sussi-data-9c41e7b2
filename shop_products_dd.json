@@ -1,9 +1,21 @@
 {
- "generated_at": "2026-12-21 16:46",
+ "generated_at": "2026-12-21 16:56",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 809,
- "count": 6,
+ "count": 7,
  "items": [
+  {
+   "name": "【黑珍珠】SUSSI/古色秋冬黑色气质修身毛呢长款大衣外套薄款女装",
+   "id": "3720192468935901552",
+   "sku": "12AV3146700",
+   "price": 1782,
+   "stock": 124,
+   "sales": 0,
+   "score": 90,
+   "on_shelf_at": "2026/12/21",
+   "status": "售卖中",
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_f76d46e34aa78075dd9ce6a527355826_sx_249523_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色冬季穿搭高腰无袖长裙长款收腰小香风高级感女装连衣裙",
    "id": "3644316065779051725",
@@ -26,7 +38,7 @@
    "score": 96,
    "on_shelf_at": "2026/12/21",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5b06b2743820b2c278fe84022b67d14b_sx_641349_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5b06b2743820b2c278fe84022b67d14b_sx_641349_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋季【气质名媛】小香风立高级感漂亮出片衣服修身连衣裙",
@@ -38,7 +50,7 @@
    "score": 96,
    "on_shelf_at": "2026/12/21",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_b6f01aa2c9a9190961653d066b33802d_sx_586783_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_b6f01aa2c9a9190961653d066b33802d_sx_586783_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色弹力V领秋冬法式气质长袖黑色金丝绒优雅连衣裙高贵",
