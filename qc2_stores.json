@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21 18:03",
- "source": "巨量千川 · 各店全域投放数据（近1天，本机会话取数）",
+ "generated_at": "2026-12-21 18:04",
+ "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
  "stores": {
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -16,12 +16,22 @@
     "pay": null,
     "subsidy": null
    }
+  },
+  "aole": {
+   "account": "SUSSI古色惠城女装专卖店",
+   "updated_at": "12-21 18:04 ",
+   "aavid": "1832514626225292",
+   "data_tab": "全域投放数据",
+   "today": {
+    "cost": 157.73,
+    "gmv": 4950,
+    "roi": 31.38,
+    "orders": 10,
+    "order_cost": 15.77,
+    "pay": 4950,
+    "subsidy": 0
+   }
   }
  },
- "errors": {
-  "official": "投放数据未取到",
-  "aole": "投放数据未取到",
-  "yuxiang": "投放数据未取到",
-  "chuanda": "投放数据未取到"
- }
+ "errors": {}
 }
