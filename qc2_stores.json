@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 18:05",
+ "generated_at": "2026-12-21 18:06",
  "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
  "stores": {
   "jingxuan": {
@@ -45,6 +45,21 @@
     "order_cost": 77.79,
     "pay": 6366,
     "subsidy": 180
+   }
+  },
+  "official": {
+   "account": "SUSSI古色官方旗舰店",
+   "updated_at": "12-21 18:06 ",
+   "aavid": "1772564894283783",
+   "data_tab": "全域投放数据",
+   "today": {
+    "cost": null,
+    "gmv": null,
+    "roi": null,
+    "orders": null,
+    "order_cost": null,
+    "pay": null,
+    "subsidy": null
    }
   }
  },
