@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21 18:07",
+ "generated_at": "2026-12-21 18:08",
  "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
  "stores": {
   "jingxuan": {
    "account": "SUSSI古色精选1",
-   "updated_at": "12-21 18:02 ",
+   "updated_at": "12-21 18:08 ",
    "aavid": "1805353135896858",
-   "data_tab": "乘方数据",
+   "data_tab": "全域投放数据",
    "today": {
-    "cost": null,
-    "gmv": null,
-    "roi": null,
-    "orders": null,
-    "order_cost": null,
-    "pay": null,
-    "subsidy": null
+    "cost": 21.11,
+    "gmv": 2580,
+    "roi": 122.22,
+    "orders": 2,
+    "order_cost": 10.56,
+    "pay": 2420,
+    "subsidy": 160
    }
   },
   "aole": {
@@ -63,7 +63,5 @@
    }
   }
  },
- "errors": {
-  "chuanda": "投放数据未取到 @https://fxg.jinritemai.com/ffa/mshop/homepage/index"
- }
+ "errors": {}
 }
