@@ -1,65 +1,49 @@
 {
- "generated_at": "2026-12-21 17:54",
- "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
+ "generated_at": "2026-12-21 17:58",
+ "source": "巨量千川 · 各店全域投放数据（近1天，本机会话取数）",
  "stores": {
   "official": {
    "account": "SUSSI古色官方旗舰店",
-   "updated_at": "12-21 17:53",
+   "updated_at": "12-21 17:55 ",
    "aavid": "1772564894283783",
+   "tab_active": [
+    "投放数据",
+    "乘方数据",
+    "近7天"
+   ],
    "today": {
     "cost": null,
-    "total_cost": null,
+    "gmv": null,
     "roi": null,
+    "orders": null,
     "order_cost": null,
-    "net_gmv": 0,
-    "commission": null,
-    "net_orders": 0,
-    "refund_rate_1h": null
-   },
-   "raw": {
-    "account": "SUSSI古色官方旗舰店",
-    "updated_at": "12-21 17:53",
-    "cost": "-",
-    "total_cost": "-",
-    "roi": "-",
-    "order_cost": "-",
-    "net_gmv": "¥0.00",
-    "commission": "-",
-    "net_orders": "0",
-    "refund_rate_1h": "-"
+    "pay": null,
+    "subsidy": null
    }
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
-   "updated_at": "12-21 17:54",
+   "updated_at": "12-21 17:56 ",
    "aavid": "1832514626225292",
+   "tab_active": [
+    "投放数据",
+    "全域投放数据",
+    "近1天"
+   ],
    "today": {
-    "cost": null,
-    "total_cost": null,
-    "roi": null,
-    "order_cost": null,
-    "net_gmv": 0,
-    "commission": null,
-    "net_orders": 0,
-    "refund_rate_1h": null
-   },
-   "raw": {
-    "account": "SUSSI古色惠城女装专卖店",
-    "updated_at": "12-21 17:54",
-    "cost": "-",
-    "total_cost": "-",
-    "roi": "-",
-    "order_cost": "-",
-    "net_gmv": "¥0.00",
-    "commission": "-",
-    "net_orders": "0",
-    "refund_rate_1h": "-"
+    "cost": 157.73,
+    "gmv": 4950,
+    "roi": 31.38,
+    "orders": 10,
+    "order_cost": 15.77,
+    "pay": 4950,
+    "subsidy": 0
    }
   }
  },
  "errors": {
-  "yuxiang": "无抖店标签页",
-  "chuanda": "无抖店标签页",
-  "jingxuan": "无抖店标签页"
+  "yuxiang": "投放数据未取到",
+  "chuanda": "投放数据未取到",
+  "jingxuan": "投放数据未取到"
  }
 }
