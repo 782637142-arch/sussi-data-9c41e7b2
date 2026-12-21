@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-21 17:46",
+ "source": "抖音电商罗盘 · 各店直播概览（本机会话取数）",
+ "stores": {
+  "aole": {
+   "shop": "古色服饰服装专卖店",
+   "generated_at": "2026-12-21 17:45",
+   "source": "抖音电商罗盘 · 直播概览（本机会话取数）",
+   "today": {
+    "sessions": 2,
+    "gmv": 4950,
+    "pay": 4950,
+    "refund": 0,
+    "coupon": 157.72
+   },
+   "last_session": null,
+   "sessions": [
+    {
+     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+     "start": "2026-12-21 10:04",
+     "end": "2026-12-21 12:20",
+     "duration": "2小时15分53秒",
+     "gmv": 2913,
+     "pay": 2913,
+     "coupon": 120.25,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+     "start": "2026-12-21 08:11",
+     "end": "2026-12-21 09:29",
+     "duration": "1小时18分30秒",
+     "gmv": 2037,
+     "pay": 2037,
+     "coupon": 37.47,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ]
+  },
+  "yuxiang": {
+   "shop": "SUSSI古色女装旗舰店",
+   "generated_at": "2026-12-21 17:46",
+   "source": "抖音电商罗盘 · 直播概览（本机会话取数）",
+   "today": {
+    "sessions": 1,
+    "gmv": 6546,
+    "pay": 6366,
+    "refund": 0,
+    "coupon": 220.55
+   },
+   "last_session": null,
+   "sessions": [
+    {
+     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+     "start": "2026-12-21 13:53",
+     "end": "2026-12-21 16:55",
+     "duration": "3小时1分14秒",
+     "gmv": 6546,
+     "pay": 6366,
+     "coupon": 220.55,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ]
+  },
+  "chuanda": {
+   "shop": "古色女装旗舰店",
+   "generated_at": "2026-12-21 17:46",
+   "source": "抖音电商罗盘 · 直播概览（本机会话取数）",
+   "today": {
+    "sessions": 4,
+    "gmv": 16800,
+    "pay": 16200,
+    "refund": 7154,
+    "coupon": 390.68
+   },
+   "last_session": null,
+   "sessions": [
+    {
+     "title": "古色邀您共赏东西方美学",
+     "start": "2026-12-21 08:14",
+     "end": "2026-12-21 12:15",
+     "duration": "",
+     "gmv": 16800,
+     "pay": 16200,
+     "coupon": 390.68,
+     "refund": 7154,
+     "coupon_rate": 44.1
+    },
+    {
+     "title": "孕38+3生啦！孕期长了15斤",
+     "start": "2026-12-21 08:17",
+     "end": "2026-12-21 09:46",
+     "duration": "1小时29分21秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "树树衣橱(涨有效）正在直播",
+     "start": "2026-12-21 13:18",
+     "end": "",
+     "duration": "4小时28分13秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "双胞胎妈妈perdays双12",
+     "start": "2026-12-21 07:20",
+     "end": "2026-12-21 11:00",
+     "duration": "3小时40分36秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "新人开播",
+     "start": "2026-12-20 21:31",
+     "end": "",
+     "duration": "20小时14分59秒",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "新人开播",
+     "start": "2026-12-19 16:00",
+     "end": "",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "新人直播",
+     "start": "2026-12-17 10:36",
+     "end": "",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "新人开播",
+     "start": "2026-12-14 08:13",
+     "end": "",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ]
+  }
+ },
+ "errors": {
+  "official": "罗盘未取到数据",
+  "jingxuan": "罗盘未取到数据"
+ }
+}
