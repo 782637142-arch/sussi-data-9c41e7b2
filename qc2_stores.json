@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 18:04",
+ "generated_at": "2026-12-21 18:05",
  "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
  "stores": {
   "jingxuan": {
@@ -30,6 +30,21 @@
     "order_cost": 15.77,
     "pay": 4950,
     "subsidy": 0
+   }
+  },
+  "yuxiang": {
+   "account": "SUSSI",
+   "updated_at": "12-21 18:05 ",
+   "aavid": "1733312431384580",
+   "data_tab": "全域投放数据",
+   "today": {
+    "cost": 233.36,
+    "gmv": 6546,
+    "roi": 28.05,
+    "orders": 3,
+    "order_cost": 77.79,
+    "pay": 6366,
+    "subsidy": 180
    }
   }
  },
