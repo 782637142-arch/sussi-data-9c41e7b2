@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 18:06",
+ "generated_at": "2026-12-21 18:07",
  "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
  "stores": {
   "jingxuan": {
@@ -63,5 +63,7 @@
    }
   }
  },
- "errors": {}
+ "errors": {
+  "chuanda": "投放数据未取到 @https://fxg.jinritemai.com/ffa/mshop/homepage/index"
+ }
 }
