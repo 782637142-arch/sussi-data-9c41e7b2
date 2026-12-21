@@ -1,104 +1,45 @@
 {
- "generated_at": "2026-12-21 18:39",
+ "generated_at": "2026-12-21 18:44",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "accounts": [],
-   "generated_at": "2026-12-21 18:31",
-   "source": "抖音电商罗盘 · 直播概览（仅本店账号）",
+   "generated_at": "2026-12-21 18:40",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 0,
-    "gmv": null,
-    "pay": null,
-    "refund": null,
-    "coupon": null
+    "sessions": 1,
+    "gmv": 27700,
+    "pay": 27600,
+    "refund": 3928,
+    "coupon": 1559,
+    "live_now": 0
    },
    "last_session": {
     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
-    "start": "12/21 08:43",
-    "end": "12/21 12:24",
-    "duration": "3h41m",
-    "pay": 27602.4,
-    "views": 1470
+    "start": "2026-12-21 08:43",
+    "end": "2026-12-21 12:24",
+    "duration": "3小时41分14秒",
+    "pay": 27600,
+    "views": null
    },
    "sessions": [
     {
      "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
      "account": "SUSSI古色官方旗舰店",
-     "start": "2026-12-20 11:16",
-     "end": "2026-12-20 12:27",
-     "duration": "1小时10分44秒",
-     "gmv": 6609,
-     "pay": 6607,
-     "coupon": 5308,
-     "refund": null,
-     "coupon_rate": null
-    },
-    {
-     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
-     "account": "SUSSI古色官方旗舰店",
-     "start": "2026-12-20 08:14",
-     "end": "2026-12-20 10:08",
-     "duration": "1小时54分11秒",
-     "gmv": 4779,
-     "pay": 4779,
-     "coupon": 1299,
-     "refund": null,
-     "coupon_rate": null
+     "start": "2026-12-21 08:43",
+     "end": "2026-12-21 12:24",
+     "duration": "3小时41分14秒",
+     "gmv": 27700,
+     "pay": 27600,
+     "coupon": 1559,
+     "refund": 3928,
+     "coupon_rate": 5.65
     }
    ]
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-21 18:39",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 2,
-    "gmv": 4950,
-    "pay": 4950,
-    "refund": 0,
-    "coupon": 157.72,
-    "live_now": 0
-   },
-   "last_session": {
-    "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
-    "start": "2026-12-21 10:04",
-    "end": "2026-12-21 12:20",
-    "duration": "2小时15分53秒",
-    "pay": 2913,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
-     "account": "古色奥莱服饰",
-     "start": "2026-12-21 10:04",
-     "end": "2026-12-21 12:20",
-     "duration": "2小时15分53秒",
-     "gmv": 2913,
-     "pay": 2913,
-     "coupon": 120.25,
-     "refund": null,
-     "coupon_rate": null
-    },
-    {
-     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
-     "account": "古色奥莱服饰",
-     "start": "2026-12-21 08:11",
-     "end": "2026-12-21 09:29",
-     "duration": "1小时18分30秒",
-     "gmv": 2037,
-     "pay": 2037,
-     "coupon": 37.47,
-     "refund": null,
-     "coupon_rate": null
-    }
-   ]
-  },
-  "yuxiang": {
-   "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-21 18:38",
+   "generated_at": "2026-12-21 18:41",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -111,193 +52,90 @@
    "last_session": null,
    "sessions": []
   },
+  "yuxiang": {
+   "shop": "SUSSI古色女装旗舰店",
+   "generated_at": "2026-12-21 18:42",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 1,
+    "gmv": 6546,
+    "pay": 6366,
+    "refund": 0,
+    "coupon": 220.55,
+    "live_now": 0
+   },
+   "last_session": {
+    "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+    "start": "2026-12-21 13:53",
+    "end": "2026-12-21 16:55",
+    "duration": "3小时1分14秒",
+    "pay": 6366,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+     "account": "SUSSI古色女装旗舰店官方号",
+     "start": "2026-12-21 13:53",
+     "end": "2026-12-21 16:55",
+     "duration": "3小时1分14秒",
+     "gmv": 6546,
+     "pay": 6366,
+     "coupon": 220.55,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ]
+  },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "accounts": [],
-   "generated_at": "2026-12-21 18:33",
-   "source": "抖音电商罗盘 · 直播概览（仅本店账号）",
+   "generated_at": "2026-12-21 18:43",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 0,
-    "gmv": null,
-    "pay": null,
-    "refund": null,
-    "coupon": null
+    "sessions": 1,
+    "gmv": 16800,
+    "pay": 16200,
+    "refund": 7154,
+    "coupon": 390.68,
+    "live_now": 0
    },
-   "last_session": null,
+   "last_session": {
+    "title": "古色邀您共赏东西方美学",
+    "start": "2026-12-21 08:14",
+    "end": "2026-12-21 12:15",
+    "duration": "",
+    "pay": 16200,
+    "views": null
+   },
    "sessions": [
     {
      "title": "古色邀您共赏东西方美学",
      "account": "古色女装旗舰店直播间",
-     "start": "2026-12-20 08:14",
-     "end": "2026-12-20 11:49",
-     "duration": "3小时34分42秒",
-     "gmv": 15400,
-     "pay": 14800,
-     "coupon": 376.3,
-     "refund": 376.3,
-     "coupon_rate": 36.2
-    },
-    {
-     "title": "古色邀您共赏东西方美学",
-     "account": "古色女装旗舰店直播间",
-     "start": "2026-12-20 13:19",
-     "end": "2026-12-20 16:49",
-     "duration": "3小时30分8秒",
-     "gmv": 9487,
-     "pay": 8906.6,
-     "coupon": 335.53,
-     "refund": 335.53,
-     "coupon_rate": 59.03
-    },
-    {
-     "title": "新人开播",
-     "account": "简禾穿搭",
-     "start": "2026-12-20 11:56",
-     "end": "2026-12-20 18:49",
-     "duration": "6小时53分7秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
+     "start": "2026-12-21 08:14",
+     "end": "2026-12-21 12:15",
+     "duration": "",
+     "gmv": 16800,
+     "pay": 16200,
+     "coupon": 390.68,
+     "refund": 7154,
+     "coupon_rate": 44.1
     }
    ]
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "accounts": [],
-   "generated_at": "2026-12-21 18:34",
-   "source": "抖音电商罗盘 · 直播概览（仅本店账号）",
+   "generated_at": "2026-12-21 18:44",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
     "gmv": null,
     "pay": null,
     "refund": null,
-    "coupon": null
+    "coupon": null,
+    "live_now": 0
    },
    "last_session": null,
-   "sessions": [
-    {
-     "title": "把一件中华文化底蕴穿在身上~",
-     "account": "古色精选",
-     "start": "2026-12-20 08:04",
-     "end": "2026-12-20 11:04",
-     "duration": "2小时59分50秒",
-     "gmv": 11500,
-     "pay": 11000,
-     "coupon": 252.62,
-     "refund": 252.62,
-     "coupon_rate": 34.82
-    },
-    {
-     "title": "岳池锦宏通讯专业二手机分享",
-     "account": "岳池锦宏通讯（阶梯书屋后门斜对面）",
-     "start": "2026-12-20 20:14",
-     "end": "2026-12-20 22:41",
-     "duration": "2小时26分45秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "小杨帮你选空净避免踩坑",
-     "account": "空净主理人-小杨",
-     "start": "2026-12-20 18:23",
-     "end": "2026-12-20 19:57",
-     "duration": "1小时34分36秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "十三星辰文化传媒…正在直播",
-     "account": "十三星辰文化传媒公司",
-     "start": "2026-12-20 16:01",
-     "end": "2026-12-20 18:59",
-     "duration": "2小时57分55秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "小杨帮你选空净避免踩坑",
-     "account": "空净主理人-小杨",
-     "start": "2026-12-20 15:41",
-     "end": "2026-12-20 17:02",
-     "duration": "1小时20分51秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "岳池锦宏通讯专业二手机分享",
-     "account": "岳池锦宏通讯（阶梯书屋后门斜对面）",
-     "start": "2026-12-20 14:30",
-     "end": "2026-12-20 14:34",
-     "duration": "",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "十三星辰文化传媒…正在直播",
-     "account": "十三星辰文化传媒公司",
-     "start": "2026-12-20 12:58",
-     "end": "2026-12-20 14:50",
-     "duration": "1小时52分1秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "十三星辰文化传媒…正在直播",
-     "account": "十三星辰文化传媒公司",
-     "start": "2026-12-20 11:12",
-     "end": "2026-12-20 12:30",
-     "duration": "1小时17分57秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "十三星辰文化传媒…正在直播",
-     "account": "十三星辰文化传媒公司",
-     "start": "2026-12-20 08:33",
-     "end": "2026-12-20 11:11",
-     "duration": "2小时38分24秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    },
-    {
-     "title": "4000多的14600KF+X400M无卡整机！！",
-     "account": "小严装机DIY电脑",
-     "start": "2026-12-20 07:47",
-     "end": "2026-12-20 12:26",
-     "duration": "4小时39分3秒",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": null
-    }
-   ]
+   "sessions": []
   }
  },
  "errors": {}
