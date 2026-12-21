@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-21 17:54",
+ "source": "巨量千川 · 各店投放数据（近1天，本机会话取数）",
+ "stores": {
+  "official": {
+   "account": "SUSSI古色官方旗舰店",
+   "updated_at": "12-21 17:53",
+   "aavid": "1772564894283783",
+   "today": {
+    "cost": null,
+    "total_cost": null,
+    "roi": null,
+    "order_cost": null,
+    "net_gmv": 0,
+    "commission": null,
+    "net_orders": 0,
+    "refund_rate_1h": null
+   },
+   "raw": {
+    "account": "SUSSI古色官方旗舰店",
+    "updated_at": "12-21 17:53",
+    "cost": "-",
+    "total_cost": "-",
+    "roi": "-",
+    "order_cost": "-",
+    "net_gmv": "¥0.00",
+    "commission": "-",
+    "net_orders": "0",
+    "refund_rate_1h": "-"
+   }
+  },
+  "aole": {
+   "account": "SUSSI古色惠城女装专卖店",
+   "updated_at": "12-21 17:54",
+   "aavid": "1832514626225292",
+   "today": {
+    "cost": null,
+    "total_cost": null,
+    "roi": null,
+    "order_cost": null,
+    "net_gmv": 0,
+    "commission": null,
+    "net_orders": 0,
+    "refund_rate_1h": null
+   },
+   "raw": {
+    "account": "SUSSI古色惠城女装专卖店",
+    "updated_at": "12-21 17:54",
+    "cost": "-",
+    "total_cost": "-",
+    "roi": "-",
+    "order_cost": "-",
+    "net_gmv": "¥0.00",
+    "commission": "-",
+    "net_orders": "0",
+    "refund_rate_1h": "-"
+   }
+  }
+ },
+ "errors": {
+  "yuxiang": "无抖店标签页",
+  "chuanda": "无抖店标签页",
+  "jingxuan": "无抖店标签页"
+ }
+}
