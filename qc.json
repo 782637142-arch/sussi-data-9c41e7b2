@@ -3,22 +3,22 @@
  "source": "巨量千川 · 店铺视图（本机会话取数）",
  "scope_note": "店铺下千川账户汇总（乘方+全域），可能含非本店商品成交",
  "today": {
-  "cost": 521.85,
-  "cost_trend": 66.27,
+  "cost": 522.51,
+  "cost_trend": 66.48,
   "net_gmv": 26320,
   "net_gmv_trend": 136.75,
   "net_orders": 15,
-  "roi": 50.44,
-  "roi_trend": 42.41,
+  "roi": 50.37,
+  "roi_trend": 42.21,
   "settle_rate": 91.87,
   "refund_1h": 2329,
-  "order_cost": 34.79,
+  "order_cost": 34.83,
   "total_cost": null
  },
  "assets": {
-  "available": null,
-  "balance": null,
-  "shop_balance": null,
+  "available": 41486.55,
+  "balance": 15891.86,
+  "shop_balance": 25594.69,
   "goods_rate": "44/803",
   "live_rate": "1/1"
  }
