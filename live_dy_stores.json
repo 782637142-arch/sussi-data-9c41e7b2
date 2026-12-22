@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 17:41",
+ "generated_at": "2026-12-22 19:02",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "aole": {
@@ -292,10 +292,125 @@
      "list": []
     }
    }
+  },
+  "official": {
+   "shop": "SUSSI古色官方旗舰店",
+   "generated_at": "2026-12-22 19:02",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 2,
+    "gmv": 12640,
+    "pay": 12640,
+    "refund": 0,
+    "coupon": 4198,
+    "live_now": 0
+   },
+   "last_session": {
+    "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+    "start": "2026-12-22 10:05",
+    "end": "2026-12-22 12:05",
+    "duration": "",
+    "pay": 9061,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+     "account": "SUSSI古色官方旗舰店",
+     "start": "2026-12-22 10:05",
+     "end": "2026-12-22 12:05",
+     "duration": "",
+     "gmv": 9061,
+     "pay": 9061,
+     "coupon": 1299,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+     "account": "SUSSI古色官方旗舰店",
+     "start": "2026-12-22 08:32",
+     "end": "2026-12-22 09:33",
+     "duration": "",
+     "gmv": 3579,
+     "pay": 3579,
+     "coupon": 2899,
+     "refund": null,
+     "coupon_rate": null
+    }
+   ],
+   "slots": {
+    "early": {
+     "label": "早场",
+     "range": "07:00-13:00",
+     "sessions": 2,
+     "live_now": 0,
+     "start": "2026-12-22 08:32",
+     "end": "2026-12-22 12:05",
+     "minutes": 0,
+     "gmv": 12640,
+     "pay": 12640,
+     "refund": 0,
+     "coupon": 4198,
+     "list": [
+      {
+       "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+       "account": "SUSSI古色官方旗舰店",
+       "start": "2026-12-22 08:32",
+       "end": "2026-12-22 09:33",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 3579,
+       "pay": 3579,
+       "refund": null,
+       "coupon": 2899,
+       "parts": 1
+      },
+      {
+       "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
+       "account": "SUSSI古色官方旗舰店",
+       "start": "2026-12-22 10:05",
+       "end": "2026-12-22 12:05",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 9061,
+       "pay": 9061,
+       "refund": null,
+       "coupon": 1299,
+       "parts": 1
+      }
+     ]
+    },
+    "mid": {
+     "label": "中场",
+     "range": "13:00-18:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "late": {
+     "label": "晚场",
+     "range": "18:00-02:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    }
+   }
   }
  },
- "errors": {
-  "official": "NEW_TAB_BLOCKED [object Object]",
-  "chuanda": "NEW_TAB_BLOCKED [object Object]"
- }
+ "errors": {}
 }
