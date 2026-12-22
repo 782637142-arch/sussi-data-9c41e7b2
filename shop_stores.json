@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 19:08",
+ "generated_at": "2026-12-22 19:28",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1454.18,
     "settled": 11100,
     "refund_pay_time": 4853,
-    "cost": 3182.28,
-    "ad_cost": 329.68,
-    "ad_ratio": 2.96,
-    "exposure_uv": 2760,
-    "click_uv": 304,
+    "cost": 3185.07,
+    "ad_cost": 332.47,
+    "ad_ratio": 2.98,
+    "exposure_uv": 2805,
+    "click_uv": 308,
     "pay_uv": 11,
-    "roi": 5.03
+    "roi": 5.02
    },
    "raw_titles": [
     "成交金额",
@@ -61,8 +61,8 @@
     "cost": 1040.53,
     "ad_cost": 241.48,
     "ad_ratio": 2.44,
-    "exposure_uv": 2335,
-    "click_uv": 305,
+    "exposure_uv": 2373,
+    "click_uv": 306,
     "pay_uv": 21,
     "roi": 13.84
    },
@@ -100,11 +100,11 @@
     "aov": 2046,
     "settled": 1680,
     "refund_pay_time": 2412,
-    "cost": 854.18,
-    "ad_cost": 82.18,
-    "ad_ratio": 4.89,
-    "exposure_uv": 1506,
-    "click_uv": 181,
+    "cost": 854.24,
+    "ad_cost": 82.24,
+    "ad_ratio": 4.9,
+    "exposure_uv": 1527,
+    "click_uv": 183,
     "pay_uv": 2,
     "roi": 4.79
    },
@@ -142,13 +142,13 @@
     "aov": 2346.63,
     "settled": 10400,
     "refund_pay_time": 22900,
-    "cost": 6150.63,
-    "ad_cost": 354.87,
+    "cost": 6297.54,
+    "ad_cost": 355.23,
     "ad_ratio": 3.41,
-    "exposure_uv": 2148,
-    "click_uv": 277,
+    "exposure_uv": 2187,
+    "click_uv": 283,
     "pay_uv": 14,
-    "roi": 5.77
+    "roi": 5.64
    },
    "raw_titles": [
     "成交金额",
@@ -182,15 +182,15 @@
     "orders_dir": "up",
     "pay_amount": 27400,
     "aov": 1614.34,
-    "settled": 16000,
-    "refund_pay_time": 12000,
-    "cost": 4256.72,
-    "ad_cost": 254.29,
-    "ad_ratio": 1.59,
-    "exposure_uv": 2552,
-    "click_uv": 234,
+    "settled": 14200,
+    "refund_pay_time": 13600,
+    "cost": 4437.09,
+    "ad_cost": 254.39,
+    "ad_ratio": 1.79,
+    "exposure_uv": 2689,
+    "click_uv": 242,
     "pay_uv": 17,
-    "roi": 6.84
+    "roi": 6.56
    },
    "raw_titles": [
     "成交金额",
