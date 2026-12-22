@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 01:48",
+ "generated_at": "2026-12-23 02:08",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,11 +16,11 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 608.43,
-    "ad_cost": 12.23,
+    "cost": 580.89,
+    "ad_cost": 12.64,
     "ad_ratio": null,
-    "exposure_uv": 204,
-    "click_uv": 23,
+    "exposure_uv": 222,
+    "click_uv": 24,
     "pay_uv": 0,
     "roi": null
    },
@@ -61,8 +61,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 94,
-    "click_uv": 9,
+    "exposure_uv": 104,
+    "click_uv": 11,
     "pay_uv": 0,
     "roi": null
    },
@@ -100,10 +100,10 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 0.02,
-    "ad_cost": 0.02,
+    "cost": 0.14,
+    "ad_cost": 0.14,
     "ad_ratio": null,
-    "exposure_uv": 85,
+    "exposure_uv": 98,
     "click_uv": 9,
     "pay_uv": 0,
     "roi": null
@@ -142,13 +142,13 @@
     "aov": 1683,
     "settled": 3492,
     "refund_pay_time": 0,
-    "cost": 1156.47,
-    "ad_cost": 0.06,
+    "cost": 1303.11,
+    "ad_cost": 0.15,
     "ad_ratio": null,
-    "exposure_uv": 158,
-    "click_uv": 21,
+    "exposure_uv": 175,
+    "click_uv": 24,
     "pay_uv": 2,
-    "roi": 3.02
+    "roi": 2.68
    },
    "raw_titles": [
     "成交金额",
@@ -184,10 +184,10 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 0.91,
-    "ad_cost": 0.91,
+    "cost": 0.93,
+    "ad_cost": 0.93,
     "ad_ratio": null,
-    "exposure_uv": 349,
+    "exposure_uv": 358,
     "click_uv": 7,
     "pay_uv": 0,
     "roi": null
