@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 02:48",
+ "generated_at": "2026-12-23 03:08",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,53 +16,11 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 582.88,
-    "ad_cost": 14.63,
+    "cost": 583.16,
+    "ad_cost": 14.91,
     "ad_ratio": null,
-    "exposure_uv": 239,
-    "click_uv": 26,
-    "pay_uv": 0,
-    "roi": null
-   },
-   "raw_titles": [
-    "成交金额",
-    "成交订单数",
-    "支出金额",
-    "退款金额支付时间",
-    "商品曝光人数",
-    "商品点击人数",
-    "投放费比",
-    "成交人数",
-    "用户支付金额",
-    "客单价",
-    "投放消耗店铺被投",
-    "退款金额退款时间",
-    "退款订单数退款时",
-    "退款订单数支付时",
-    "商品曝光-点击转化率",
-    "商品点击-成交转化率",
-    "结算金额"
-   ]
-  },
-  "aole": {
-   "label": "奥莱店",
-   "shop": "古色服饰服装专卖店",
-   "today": {
-    "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
-    "orders": 0,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 0,
-    "aov": 0,
-    "settled": 0,
-    "refund_pay_time": 0,
-    "cost": 0,
-    "ad_cost": 0,
-    "ad_ratio": null,
-    "exposure_uv": 113,
-    "click_uv": 12,
+    "exposure_uv": 253,
+    "click_uv": 28,
     "pay_uv": 0,
     "roi": null
    },
@@ -103,7 +61,7 @@
     "cost": 0.36,
     "ad_cost": 0.36,
     "ad_ratio": null,
-    "exposure_uv": 106,
+    "exposure_uv": 109,
     "click_uv": 11,
     "pay_uv": 0,
     "roi": null
@@ -145,7 +103,7 @@
     "cost": 1303.13,
     "ad_cost": 0.17,
     "ad_ratio": null,
-    "exposure_uv": 194,
+    "exposure_uv": 198,
     "click_uv": 26,
     "pay_uv": 2,
     "roi": 2.68
@@ -184,10 +142,10 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 0.93,
-    "ad_cost": 0.93,
+    "cost": 0.97,
+    "ad_cost": 0.97,
     "ad_ratio": null,
-    "exposure_uv": 368,
+    "exposure_uv": 371,
     "click_uv": 7,
     "pay_uv": 0,
     "roi": null
@@ -213,5 +171,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "connect ECONNREFUSED 127.0.0.1:9338"
+ }
 }
