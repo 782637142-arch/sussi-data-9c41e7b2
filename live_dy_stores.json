@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22 22:53",
+ "generated_at": "2026-12-22 23:13",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-22 22:50",
+   "generated_at": "2026-12-22 23:11",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -122,7 +122,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-22 22:51",
+   "generated_at": "2026-12-22 23:11",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -215,7 +215,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-22 22:51",
+   "generated_at": "2026-12-22 23:12",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -320,7 +320,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-22 22:52",
+   "generated_at": "2026-12-22 23:13",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -413,22 +413,22 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-22 22:53",
+   "generated_at": "2026-12-22 23:13",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
-    "gmv": 37000,
-    "pay": 36100,
+    "gmv": 40300,
+    "pay": 39300,
     "refund": 11385,
-    "coupon": 698.01,
+    "coupon": 721.24,
     "live_now": 1
    },
    "last_session": {
     "title": "把一件中华文化底蕴穿在身上~",
     "start": "2026-12-22 20:18",
     "end": "",
-    "duration": "2小时34分27秒",
-    "pay": 21200,
+    "duration": "2小时54分42秒",
+    "pay": 24400,
     "views": null
    },
    "sessions": [
@@ -437,12 +437,12 @@
      "account": "古色精选",
      "start": "2026-12-22 20:18",
      "end": "",
-     "duration": "2小时34分27秒",
-     "gmv": 21600,
-     "pay": 21200,
-     "coupon": 362.7,
+     "duration": "2小时54分42秒",
+     "gmv": 24900,
+     "pay": 24400,
+     "coupon": 385.93,
      "refund": 3960,
-     "coupon_rate": 18.69
+     "coupon_rate": 16.2
     },
     {
      "title": "把一件中华文化底蕴穿在身上~",
@@ -507,23 +507,23 @@
      "live_now": 1,
      "start": "2026-12-22 20:18",
      "end": "",
-     "minutes": 154,
-     "gmv": 21600,
-     "pay": 21200,
+     "minutes": 174,
+     "gmv": 24900,
+     "pay": 24400,
      "refund": 3960,
-     "coupon": 362.7,
+     "coupon": 385.93,
      "list": [
       {
        "title": "把一件中华文化底蕴穿在身上~",
        "account": "古色精选",
        "start": "2026-12-22 20:18",
        "end": "",
-       "duration": "2小时34分27秒",
-       "minutes": 154,
-       "gmv": 21600,
-       "pay": 21200,
+       "duration": "2小时54分42秒",
+       "minutes": 174,
+       "gmv": 24900,
+       "pay": 24400,
        "refund": 3960,
-       "coupon": 362.7,
+       "coupon": 385.93,
        "parts": 1
       }
      ]
