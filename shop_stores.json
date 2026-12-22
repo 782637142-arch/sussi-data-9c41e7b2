@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 23:28",
+ "generated_at": "2026-12-22 23:48",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1529.93,
     "settled": 17400,
     "refund_pay_time": 7182,
-    "cost": 4030.26,
-    "ad_cost": 600.46,
-    "ad_ratio": 3.46,
-    "exposure_uv": 3764,
-    "click_uv": 376,
+    "cost": 4046.7,
+    "ad_cost": 616.9,
+    "ad_ratio": 3.55,
+    "exposure_uv": 3837,
+    "click_uv": 382,
     "pay_uv": 16,
-    "roi": 6.1
+    "roi": 6.08
    },
    "raw_titles": [
     "成交金额",
@@ -61,7 +61,7 @@
     "cost": 1040.53,
     "ad_cost": 241.48,
     "ad_ratio": 2.49,
-    "exposure_uv": 2820,
+    "exposure_uv": 2849,
     "click_uv": 333,
     "pay_uv": 21,
     "roi": 13.84
@@ -100,11 +100,11 @@
     "aov": 2046,
     "settled": 0,
     "refund_pay_time": 4092,
-    "cost": 1136.33,
-    "ad_cost": 83.13,
+    "cost": 1136.38,
+    "ad_cost": 83.18,
     "ad_ratio": null,
-    "exposure_uv": 1769,
-    "click_uv": 220,
+    "exposure_uv": 1784,
+    "click_uv": 222,
     "pay_uv": 2,
     "roi": 3.6
    },
@@ -142,13 +142,13 @@
     "aov": 2341.8,
     "settled": 11300,
     "refund_pay_time": 29100,
-    "cost": 8974.88,
-    "ad_cost": 367.37,
-    "ad_ratio": 3.26,
-    "exposure_uv": 3019,
-    "click_uv": 364,
+    "cost": 9268.09,
+    "ad_cost": 367.48,
+    "ad_ratio": 3.27,
+    "exposure_uv": 3050,
+    "click_uv": 371,
     "pay_uv": 17,
-    "roi": 4.82
+    "roi": 4.67
    },
    "raw_titles": [
     "成交金额",
@@ -182,15 +182,15 @@
     "orders_dir": "up",
     "pay_amount": 62600,
     "aov": 1897.98,
-    "settled": 43200,
-    "refund_pay_time": 20400,
-    "cost": 8024.41,
-    "ad_cost": 537.14,
-    "ad_ratio": 1.24,
-    "exposure_uv": 4906,
-    "click_uv": 523,
+    "settled": 42100,
+    "refund_pay_time": 21600,
+    "cost": 8252.97,
+    "ad_cost": 603.61,
+    "ad_ratio": 1.43,
+    "exposure_uv": 5040,
+    "click_uv": 532,
     "pay_uv": 33,
-    "roi": 8.13
+    "roi": 7.9
    },
    "raw_titles": [
     "成交金额",
