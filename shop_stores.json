@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-22 11:38",
+ "generated_at": "2026-12-22 11:58",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
    "label": "官方店",
    "shop": "SUSSI古色官方旗舰店",
    "today": {
-    "gmv": 14300,
-    "gmv_trend": 64.01,
+    "gmv": 15300,
+    "gmv_trend": 61.34,
     "gmv_dir": "down",
-    "orders": 10,
-    "orders_trend": 54.55,
+    "orders": 11,
+    "orders_trend": 50,
     "orders_dir": "down",
-    "pay_amount": 14300,
-    "aov": 1586.55,
-    "settled": 11400,
+    "pay_amount": 15300,
+    "aov": 1534.1,
+    "settled": 12400,
     "refund_pay_time": 2899,
-    "cost": 1348.47,
-    "ad_cost": 187.37,
-    "ad_ratio": 1.65,
-    "exposure_uv": 1606,
-    "click_uv": 194,
-    "pay_uv": 9,
-    "roi": 10.6
+    "cost": 1437.07,
+    "ad_cost": 222.87,
+    "ad_ratio": 1.79,
+    "exposure_uv": 1712,
+    "click_uv": 217,
+    "pay_uv": 10,
+    "roi": 10.65
    },
    "raw_titles": [
     "成交金额",
@@ -49,8 +49,8 @@
    "shop": "古色服饰服装专卖店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -61,8 +61,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 145,
-    "click_uv": 10,
+    "exposure_uv": 634,
+    "click_uv": 40,
     "pay_uv": 0,
     "roi": null
    },
@@ -88,7 +88,7 @@
   },
   "yuxiang": {
    "label": "豫象店",
-   "shop": "SUSSI/古色春季前钉金色蝴蝶扣喇叭黑色通勤简约时尚女士长裤加绒",
+   "shop": "SUSSI古色女装旗舰店",
    "today": {
     "gmv": 2412,
     "gmv_trend": 79.78,
@@ -100,13 +100,97 @@
     "aov": 2412,
     "settled": 2412,
     "refund_pay_time": 0,
-    "cost": 303.06,
-    "ad_cost": 39.36,
-    "ad_ratio": 1.63,
-    "exposure_uv": 865,
-    "click_uv": 110,
+    "cost": 459.79,
+    "ad_cost": 57.99,
+    "ad_ratio": 2.4,
+    "exposure_uv": 950,
+    "click_uv": 122,
     "pay_uv": 1,
-    "roi": 7.96
+    "roi": 5.25
+   },
+   "raw_titles": [
+    "成交金额",
+    "成交订单数",
+    "支出金额",
+    "退款金额支付时间",
+    "商品曝光人数",
+    "商品点击人数",
+    "投放费比",
+    "成交人数",
+    "用户支付金额",
+    "客单价",
+    "投放消耗店铺被投",
+    "退款金额退款时间",
+    "退款订单数退款时",
+    "退款订单数支付时",
+    "商品曝光-点击转化率",
+    "商品点击-成交转化率",
+    "结算金额"
+   ]
+  },
+  "chuanda": {
+   "label": "穿搭店",
+   "shop": "古色女装旗舰店",
+   "today": {
+    "gmv": 14900,
+    "gmv_trend": 40.53,
+    "gmv_dir": "down",
+    "orders": 6,
+    "orders_trend": 53.85,
+    "orders_dir": "down",
+    "pay_amount": 13400,
+    "aov": 2688.65,
+    "settled": 0,
+    "refund_pay_time": 15000,
+    "cost": 2335.56,
+    "ad_cost": 2.78,
+    "ad_ratio": null,
+    "exposure_uv": 675,
+    "click_uv": 74,
+    "pay_uv": 5,
+    "roi": 6.38
+   },
+   "raw_titles": [
+    "成交金额",
+    "成交订单数",
+    "支出金额",
+    "退款金额支付时间",
+    "商品曝光人数",
+    "商品点击人数",
+    "投放费比",
+    "成交人数",
+    "用户支付金额",
+    "客单价",
+    "投放消耗店铺被投",
+    "退款金额退款时间",
+    "退款订单数退款时",
+    "退款订单数支付时",
+    "商品曝光-点击转化率",
+    "商品点击-成交转化率",
+    "结算金额"
+   ]
+  },
+  "jingxuan": {
+   "label": "精选店",
+   "shop": "SUSSI古色服饰专卖店",
+   "today": {
+    "gmv": 22600,
+    "gmv_trend": 7.95,
+    "gmv_dir": "up",
+    "orders": 15,
+    "orders_trend": null,
+    "orders_dir": null,
+    "pay_amount": 21300,
+    "aov": 1641.5,
+    "settled": 11400,
+    "refund_pay_time": 10400,
+    "cost": 3175.78,
+    "ad_cost": 252.49,
+    "ad_ratio": 2.22,
+    "exposure_uv": 1441,
+    "click_uv": 185,
+    "pay_uv": 13,
+    "roi": 7.12
    },
    "raw_titles": [
     "成交金额",
@@ -129,8 +213,5 @@
    ]
   }
  },
- "errors": {
-  "chuanda": "取数为空",
-  "jingxuan": "取数为空"
- }
+ "errors": {}
 }
