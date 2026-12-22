@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 16:09",
+ "generated_at": "2026-12-22 16:26",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1454.18,
     "settled": 11100,
     "refund_pay_time": 4853,
-    "cost": 2569.25,
-    "ad_cost": 292.3,
-    "ad_ratio": 2.62,
-    "exposure_uv": 2347,
-    "click_uv": 266,
+    "cost": 2699.48,
+    "ad_cost": 294.03,
+    "ad_ratio": 2.64,
+    "exposure_uv": 2385,
+    "click_uv": 271,
     "pay_uv": 11,
-    "roi": 6.23
+    "roi": 5.93
    },
    "raw_titles": [
     "成交金额",
@@ -56,15 +56,15 @@
     "orders_dir": "up",
     "pay_amount": 12500,
     "aov": 659.78,
-    "settled": 10200,
-    "refund_pay_time": 2563,
-    "cost": 917.3,
-    "ad_cost": 220.8,
-    "ad_ratio": 2.16,
-    "exposure_uv": 1933,
-    "click_uv": 253,
+    "settled": 9472,
+    "refund_pay_time": 3272,
+    "cost": 922.73,
+    "ad_cost": 226.23,
+    "ad_ratio": 2.39,
+    "exposure_uv": 2024,
+    "click_uv": 283,
     "pay_uv": 19,
-    "roi": 13.95
+    "roi": 13.87
    },
    "raw_titles": [
     "成交金额",
@@ -100,11 +100,11 @@
     "aov": 2412,
     "settled": 0,
     "refund_pay_time": 2412,
-    "cost": 769.43,
-    "ad_cost": 81.43,
+    "cost": 769.52,
+    "ad_cost": 81.52,
     "ad_ratio": null,
-    "exposure_uv": 1316,
-    "click_uv": 161,
+    "exposure_uv": 1331,
+    "click_uv": 162,
     "pay_uv": 1,
     "roi": 3.13
    },
@@ -142,13 +142,13 @@
     "aov": 2440.24,
     "settled": 9407,
     "refund_pay_time": 20300,
-    "cost": 4872.07,
-    "ad_cost": 299.31,
-    "ad_ratio": 3.18,
-    "exposure_uv": 1821,
-    "click_uv": 234,
+    "cost": 5045.1,
+    "ad_cost": 325.79,
+    "ad_ratio": 3.46,
+    "exposure_uv": 1879,
+    "click_uv": 244,
     "pay_uv": 12,
-    "roi": 6.49
+    "roi": 6.26
    },
    "raw_titles": [
     "成交金额",
@@ -187,7 +187,7 @@
     "cost": 3768.44,
     "ad_cost": 254.08,
     "ad_ratio": 2.05,
-    "exposure_uv": 1931,
+    "exposure_uv": 1967,
     "click_uv": 217,
     "pay_uv": 15,
     "roi": 6.77
