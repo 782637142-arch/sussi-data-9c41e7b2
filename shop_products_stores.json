@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 00:30",
+ "generated_at": "2026-12-23 00:50",
  "source": "抖店后台 · 各店商品管理（本机会话取数）",
  "stores": {
   "official": {
@@ -54,7 +54,7 @@
      "stock": 0,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d23f42774b4c9575859e3fc09ef16a35_sx_167600_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d23f42774b4c9575859e3fc09ef16a35_sx_167600_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色冬季穿搭黑色立领刺绣珠边气质优雅时尚百搭女士云肩",
@@ -80,7 +80,7 @@
   },
   "aole": {
    "onsale_total": 314,
-   "count": 7,
+   "count": 6,
    "items": [
     {
      "name": "SUSSI古色春季新品商场同款黑色长袖刺绣丝绒连衣裙中长款女",
@@ -130,7 +130,7 @@
      "stock": 37,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_4f922476776cf1f605c7086d38243811_sx_1312902_www1013-1013~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_4f922476776cf1f605c7086d38243811_sx_1312902_www1013-1013~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色红色提花羊毛大衣女装1894D2270",
@@ -141,16 +141,6 @@
      "sales": 0,
      "status": "售卖中",
      "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7185e04e25dbc1a65c73c193cee891e9_sx_90871_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-    },
-    {
-     "name": "SUSSI/古色冬季新品璀璨盛世袖子钻饰大衣女装",
-     "id": "3860109962168631746",
-     "sku": "8194D6801",
-     "price": 699,
-     "stock": 81,
-     "sales": 0,
-     "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_b666978998a15555989fa9644b070a7d_sx_57929_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   },
@@ -196,7 +186,7 @@
      "stock": 0,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d23f42774b4c9575859e3fc09ef16a35_sx_167600_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d23f42774b4c9575859e3fc09ef16a35_sx_167600_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色冬季穿搭黑色立领刺绣珠边气质优雅时尚百搭女士云肩",
@@ -216,7 +206,7 @@
      "stock": 11,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_e00d318e730054dcb5ec2b7e7b949139_sx_106339_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_e00d318e730054dcb5ec2b7e7b949139_sx_106339_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色冬季蓝色粗花呢小香风短款外套大衣毛呢短外套气质名媛",
@@ -308,7 +298,7 @@
   },
   "jingxuan": {
    "onsale_total": 489,
-   "count": 6,
+   "count": 7,
    "items": [
     {
      "name": "SUSSI/古色【墨影知韵】秋冬新款出席正式场合女士服装假兩件连衣裙",
@@ -358,7 +348,7 @@
      "stock": 129,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_a3467edbe36a4e603277815afd178996_sx_107858_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_a3467edbe36a4e603277815afd178996_sx_107858_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色商场同款黑色拼蕾丝商务通勤直身西裙半身裙女裙女装",
@@ -368,7 +358,17 @@
      "stock": 49,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d4bc9d0b59120cf58e04be43d72110f6_sx_47569_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d4bc9d0b59120cf58e04be43d72110f6_sx_47569_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+    },
+    {
+     "name": "SUSSI/古色25夏商场同款黑色V领收腰显瘦百搭刺绣烫钻短袖上衣女",
+     "id": "3861029686356345047",
+     "sku": "912AX204137",
+     "price": 877,
+     "stock": 52,
+     "sales": 0,
+     "status": "售卖中",
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_f41ff2408135bbbf356ede7332e98132_sx_292461_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   }
