@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23 21:09",
+ "generated_at": "2026-12-23 21:18",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
    "label": "官方店",
-   "shop": "SUSSI古色官方旗舰店",
+   "shop": "SUSSI/古色【黑珍珠】秋冬黑色气质显瘦毛呢长款大衣女装外套",
    "today": {
     "gmv": 20900,
     "gmv_trend": 15.05,
@@ -61,8 +61,8 @@
     "cost": 1052.24,
     "ad_cost": 245.29,
     "ad_ratio": 4.32,
-    "exposure_uv": 3488,
-    "click_uv": 368,
+    "exposure_uv": 3524,
+    "click_uv": 370,
     "pay_uv": 15,
     "roi": 9.79
    },
@@ -142,13 +142,13 @@
     "aov": 2463.17,
     "settled": 17200,
     "refund_pay_time": 34700,
-    "cost": 10300,
-    "ad_cost": 388.24,
-    "ad_ratio": 2.25,
-    "exposure_uv": 3813,
-    "click_uv": 600,
+    "cost": 11400,
+    "ad_cost": 399.03,
+    "ad_ratio": 2.32,
+    "exposure_uv": 4124,
+    "click_uv": 643,
     "pay_uv": 21,
-    "roi": 5.38
+    "roi": 4.86
    },
    "raw_titles": [
     "成交金额",
@@ -174,23 +174,23 @@
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 25100,
-    "gmv_trend": 61.58,
+    "gmv": 31100,
+    "gmv_trend": 52.36,
     "gmv_dir": "down",
-    "orders": 16,
-    "orders_trend": 60.98,
+    "orders": 19,
+    "orders_trend": 53.66,
     "orders_dir": "down",
-    "pay_amount": 23400,
-    "aov": 1670.47,
-    "settled": 10700,
-    "refund_pay_time": 13100,
-    "cost": 2485.65,
-    "ad_cost": 127.01,
-    "ad_ratio": 1.19,
-    "exposure_uv": 2526,
-    "click_uv": 217,
-    "pay_uv": 14,
-    "roi": 10.1
+    "pay_amount": 29100,
+    "aov": 1709.49,
+    "settled": 14900,
+    "refund_pay_time": 14700,
+    "cost": 3068.26,
+    "ad_cost": 147.2,
+    "ad_ratio": 0.99,
+    "exposure_uv": 3666,
+    "click_uv": 326,
+    "pay_uv": 17,
+    "roi": 10.14
    },
    "raw_titles": [
     "成交金额",
