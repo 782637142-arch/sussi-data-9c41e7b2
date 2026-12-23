@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23 11:12",
+ "generated_at": "2026-12-23 11:22",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-23 11:10",
+   "generated_at": "2026-12-23 11:20",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -18,7 +18,7 @@
     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
     "start": "2026-12-23 08:35",
     "end": "",
-    "duration": "2小时34分19秒",
+    "duration": "2小时44分39秒",
     "pay": 10900,
     "views": null
    },
@@ -28,7 +28,7 @@
      "account": "SUSSI古色官方旗舰店",
      "start": "2026-12-23 08:35",
      "end": "",
-     "duration": "2小时34分19秒",
+     "duration": "2小时44分39秒",
      "gmv": 11000,
      "pay": 10900,
      "coupon": 842,
@@ -44,7 +44,7 @@
      "live_now": 1,
      "start": "2026-12-23 08:35",
      "end": "",
-     "minutes": 154,
+     "minutes": 164,
      "gmv": 11000,
      "pay": 10900,
      "refund": 4101,
@@ -55,8 +55,8 @@
        "account": "SUSSI古色官方旗舰店",
        "start": "2026-12-23 08:35",
        "end": "",
-       "duration": "2小时34分19秒",
-       "minutes": 154,
+       "duration": "2小时44分39秒",
+       "minutes": 164,
        "gmv": 11000,
        "pay": 10900,
        "refund": 4101,
@@ -97,21 +97,21 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-23 11:11",
+   "generated_at": "2026-12-23 11:21",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
     "gmv": 3024,
     "pay": 2864,
     "refund": 2864,
-    "coupon": 196.94,
+    "coupon": 200.23,
     "live_now": 1
    },
    "last_session": {
     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
     "start": "2026-12-23 08:28",
     "end": "",
-    "duration": "2小时41分37秒",
+    "duration": "2小时51分45秒",
     "pay": 2864,
     "views": null
    },
@@ -121,10 +121,10 @@
      "account": "SUSSI古色女装旗舰店官方号",
      "start": "2026-12-23 08:28",
      "end": "",
-     "duration": "2小时41分37秒",
+     "duration": "2小时51分45秒",
      "gmv": 3024,
      "pay": 2864,
-     "coupon": 196.94,
+     "coupon": 200.23,
      "refund": 2864,
      "coupon_rate": 100
     }
@@ -137,23 +137,23 @@
      "live_now": 1,
      "start": "2026-12-23 08:28",
      "end": "",
-     "minutes": 161,
+     "minutes": 171,
      "gmv": 3024,
      "pay": 2864,
      "refund": 2864,
-     "coupon": 196.94,
+     "coupon": 200.23,
      "list": [
       {
        "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
        "account": "SUSSI古色女装旗舰店官方号",
        "start": "2026-12-23 08:28",
        "end": "",
-       "duration": "2小时41分37秒",
-       "minutes": 161,
+       "duration": "2小时51分45秒",
+       "minutes": 171,
        "gmv": 3024,
        "pay": 2864,
        "refund": 2864,
-       "coupon": 196.94,
+       "coupon": 200.23,
        "parts": 1
       }
      ]
@@ -190,21 +190,21 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-23 11:11",
+   "generated_at": "2026-12-23 11:21",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
     "gmv": 14736,
     "pay": 14456,
     "refund": 6611.6,
-    "coupon": 301.48,
+    "coupon": 309.37,
     "live_now": 1
    },
    "last_session": {
     "title": "古色邀您共赏东西方美学",
     "start": "2026-12-23 10:04",
     "end": "",
-    "duration": "1小时6分20秒",
+    "duration": "1小时16分29秒",
     "pay": 4356,
     "views": null
    },
@@ -226,10 +226,10 @@
      "account": "古色女装旗舰店直播间",
      "start": "2026-12-23 10:04",
      "end": "",
-     "duration": "1小时6分20秒",
+     "duration": "1小时16分29秒",
      "gmv": 4436,
      "pay": 4356,
-     "coupon": 158.93,
+     "coupon": 166.82,
      "refund": 1614,
      "coupon_rate": 37.05
     }
@@ -242,11 +242,11 @@
      "live_now": 1,
      "start": "2026-12-23 08:18",
      "end": "",
-     "minutes": 152,
+     "minutes": 162,
      "gmv": 14736,
      "pay": 14456,
      "refund": 6611.6,
-     "coupon": 301.48,
+     "coupon": 309.37,
      "list": [
       {
        "title": "古色邀您共赏东西方美学",
@@ -254,11 +254,11 @@
        "start": "2026-12-23 08:18",
        "end": "",
        "duration": "1小时26分46秒",
-       "minutes": 152,
+       "minutes": 162,
        "gmv": 14736,
        "pay": 14456,
        "refund": 6611.6,
-       "coupon": 301.48,
+       "coupon": 309.37,
        "parts": 2
       }
      ]
@@ -295,7 +295,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-23 11:12",
+   "generated_at": "2026-12-23 11:22",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -309,7 +309,7 @@
     "title": "把一件中华文化底蕴穿在身上~",
     "start": "2026-12-23 08:07",
     "end": "2026-12-23 11:08",
-    "duration": "3小时4分22秒",
+    "duration": "3小时1分2秒",
     "pay": 6621.44,
     "views": null
    },
@@ -319,7 +319,7 @@
      "account": "古色精选",
      "start": "2026-12-23 08:07",
      "end": "2026-12-23 11:08",
-     "duration": "3小时4分22秒",
+     "duration": "3小时1分2秒",
      "gmv": 6741.44,
      "pay": 6621.44,
      "coupon": 241.52,
@@ -347,7 +347,7 @@
      "live_now": 0,
      "start": "2026-12-23 08:00",
      "end": "2026-12-23 11:08",
-     "minutes": 184,
+     "minutes": 181,
      "gmv": 6741.44,
      "pay": 6621.44,
      "refund": 2390.44,
@@ -359,7 +359,7 @@
        "start": "2026-12-23 08:00",
        "end": "2026-12-23 11:08",
        "duration": "",
-       "minutes": 184,
+       "minutes": 181,
        "gmv": 6741.44,
        "pay": 6621.44,
        "refund": 2390.44,
