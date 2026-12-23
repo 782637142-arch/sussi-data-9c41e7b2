@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-23 11:43",
+ "generated_at": "2026-12-23 11:54",
  "source": "巨量千川 · 店铺视图（本机会话取数）",
  "scope_note": "店铺下千川账户汇总（乘方+全域），可能含非本店商品成交",
  "today": {
-  "cost": 494.4,
-  "cost_trend": 48.58,
+  "cost": 502.75,
+  "cost_trend": 51.09,
   "net_gmv": 6891,
   "net_gmv_trend": -44.62,
   "net_orders": 6,
-  "roi": 13.94,
-  "roi_trend": -62.72,
+  "roi": 13.71,
+  "roi_trend": -63.33,
   "settle_rate": 62.46,
   "refund_1h": 4141,
-  "order_cost": 82.4,
+  "order_cost": 83.79,
   "total_cost": null
  },
  "assets": {
-  "available": 55929.85,
-  "balance": 14509.95,
+  "available": 55921.69,
+  "balance": 14501.79,
   "shop_balance": 41419.9,
   "goods_rate": "42/802",
   "live_rate": "1/1"
