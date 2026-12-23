@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23 20:49",
+ "generated_at": "2026-12-23 21:00",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-23 20:48",
+   "generated_at": "2026-12-23 20:58",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -97,7 +97,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-23 20:48",
+   "generated_at": "2026-12-23 20:59",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -190,7 +190,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-23 20:49",
+   "generated_at": "2026-12-23 20:59",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -283,7 +283,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-23 20:49",
+   "generated_at": "2026-12-23 20:59",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 4,
@@ -439,14 +439,14 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-23 20:49",
+   "generated_at": "2026-12-23 21:00",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
-    "gmv": 8833.44,
-    "pay": 8633.44,
-    "refund": 4402.44,
-    "coupon": 274.64,
+    "gmv": 10955.44,
+    "pay": 10675.44,
+    "refund": 6444.44,
+    "coupon": 294.96,
     "live_now": 1
    },
    "last_session": {
@@ -454,7 +454,7 @@
     "start": "2026-12-23 20:21",
     "end": "",
     "duration": "直播中",
-    "pay": 2012,
+    "pay": 4054,
     "views": null
    },
    "sessions": [
@@ -476,10 +476,10 @@
      "start": "2026-12-23 20:21",
      "end": "",
      "duration": "",
-     "gmv": 2092,
-     "pay": 2012,
-     "coupon": 33.12,
-     "refund": 2012,
+     "gmv": 4214,
+     "pay": 4054,
+     "coupon": 53.44,
+     "refund": 4054,
      "coupon_rate": 100
     }
    ],
@@ -534,10 +534,10 @@
      "start": "2026-12-23 20:21",
      "end": "",
      "minutes": 0,
-     "gmv": 2092,
-     "pay": 2012,
-     "refund": 2012,
-     "coupon": 33.12,
+     "gmv": 4214,
+     "pay": 4054,
+     "refund": 4054,
+     "coupon": 53.44,
      "list": [
       {
        "title": "把一件中华文化底蕴穿在身上~",
@@ -546,10 +546,10 @@
        "end": "",
        "duration": "",
        "minutes": 0,
-       "gmv": 2092,
-       "pay": 2012,
-       "refund": 2012,
-       "coupon": 33.12,
+       "gmv": 4214,
+       "pay": 4054,
+       "refund": 4054,
+       "coupon": 53.44,
        "parts": 1
       }
      ]
