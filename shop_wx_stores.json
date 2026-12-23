@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 18:50",
+ "generated_at": "2026-12-23 19:27",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -12,7 +12,7 @@
     "orders": 4,
     "pay_uv": 4,
     "refund": 1680,
-    "click_uv": 57,
+    "click_uv": 59,
     "aov": 2126.75
    },
    "yesterday": {
@@ -43,6 +43,46 @@
     }
    ]
   },
+  "jingxuan": {
+   "label": "精选店",
+   "shop": null,
+   "ok": true,
+   "today": {
+    "gmv": 7638,
+    "orders": 5,
+    "pay_uv": 4,
+    "refund": 3327,
+    "click_uv": 56,
+    "aov": 1527.6
+   },
+   "yesterday": {
+    "gmv": 12152,
+    "orders": 9,
+    "pay_uv": 9,
+    "refund": 1730,
+    "click_uv": 115
+   },
+   "hourly": [
+    {
+     "hour": "08",
+     "gmv": 2092,
+     "orders": 1,
+     "refund": 2092
+    },
+    {
+     "hour": "09",
+     "gmv": 4338,
+     "orders": 3,
+     "refund": 0
+    },
+    {
+     "hour": "10",
+     "gmv": 1208,
+     "orders": 1,
+     "refund": 1235
+    }
+   ]
+  },
   "yuxiang": {
    "label": "豫象店",
    "shop": null,
@@ -52,7 +92,7 @@
     "orders": 3,
     "pay_uv": 2,
     "refund": 6980,
-    "click_uv": 80,
+    "click_uv": 82,
     "aov": 3123.33
    },
    "yesterday": {
@@ -116,10 +156,77 @@
      "refund": 0
     }
    ]
+  },
+  "aole": {
+   "label": "奥莱",
+   "shop": null,
+   "ok": true,
+   "today": {
+    "gmv": 11389,
+    "orders": 21,
+    "pay_uv": 16,
+    "refund": 557,
+    "click_uv": 167,
+    "aov": 542.33
+   },
+   "yesterday": {
+    "gmv": 12193,
+    "orders": 31,
+    "pay_uv": 26,
+    "refund": 4313,
+    "click_uv": 209
+   },
+   "hourly": [
+    {
+     "hour": "07",
+     "gmv": 567,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "10",
+     "gmv": 979,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "14",
+     "gmv": 3107,
+     "orders": 5,
+     "refund": 0
+    },
+    {
+     "hour": "15",
+     "gmv": 2259,
+     "orders": 4,
+     "refund": 0
+    },
+    {
+     "hour": "16",
+     "gmv": 3135,
+     "orders": 7,
+     "refund": 0
+    },
+    {
+     "hour": "17",
+     "gmv": 670,
+     "orders": 1,
+     "refund": 557
+    },
+    {
+     "hour": "18",
+     "gmv": 179,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "19",
+     "gmv": 493,
+     "orders": 1,
+     "refund": 0
+    }
+   ]
   }
  },
- "errors": {
-  "jingxuan": "未捕获实时经营数据",
-  "aole": "未捕获实时经营数据"
- }
+ "errors": {}
 }
