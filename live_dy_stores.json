@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23 13:33",
+ "generated_at": "2026-12-23 13:52",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-23 13:31",
+   "generated_at": "2026-12-23 13:50",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -97,7 +97,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-23 13:31",
+   "generated_at": "2026-12-23 13:51",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -190,22 +190,22 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-23 13:32",
+   "generated_at": "2026-12-23 13:52",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
     "gmv": 14736,
     "pay": 14456,
     "refund": 6611.6,
-    "coupon": 354.78,
-    "live_now": 1
+    "coupon": 375.19,
+    "live_now": 0
    },
    "last_session": {
     "title": "古色邀您共赏东西方美学",
-    "start": "2026-12-23 12:50",
-    "end": "",
-    "duration": "直播中",
-    "pay": 0,
+    "start": "2026-12-23 08:18",
+    "end": "2026-12-23 09:44",
+    "duration": "1小时26分46秒",
+    "pay": 10100,
     "views": null
    },
    "sessions": [
@@ -237,11 +237,11 @@
      "title": "古色邀您共赏东西方美学",
      "account": "古色女装旗舰店直播间",
      "start": "2026-12-23 12:50",
-     "end": "",
+     "end": "2026-12-23 13:45",
      "duration": "",
      "gmv": 0,
      "pay": 0,
-     "coupon": 18.56,
+     "coupon": 38.97,
      "refund": null,
      "coupon_rate": null
     }
@@ -251,14 +251,14 @@
      "label": "早场",
      "range": "07:00-13:00",
      "sessions": 2,
-     "live_now": 1,
+     "live_now": 0,
      "start": "2026-12-23 08:18",
-     "end": "",
+     "end": "2026-12-23 13:45",
      "minutes": 181,
      "gmv": 14736,
      "pay": 14456,
      "refund": 6611.6,
-     "coupon": 354.78,
+     "coupon": 375.19,
      "list": [
       {
        "title": "古色邀您共赏东西方美学",
@@ -277,13 +277,13 @@
        "title": "古色邀您共赏东西方美学",
        "account": "古色女装旗舰店直播间",
        "start": "2026-12-23 12:50",
-       "end": "",
+       "end": "2026-12-23 13:45",
        "duration": "",
        "minutes": 0,
        "gmv": 0,
        "pay": 0,
        "refund": null,
-       "coupon": 18.56,
+       "coupon": 38.97,
        "parts": 1
       }
      ]
@@ -320,7 +320,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-23 13:33",
+   "generated_at": "2026-12-23 13:52",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
