@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 12:08",
+ "generated_at": "2026-12-23 12:18",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1408.92,
     "settled": 10400,
     "refund_pay_time": 4101,
-    "cost": 2380.52,
-    "ad_cost": 455.02,
-    "ad_ratio": 4.38,
-    "exposure_uv": 2222,
-    "click_uv": 249,
+    "cost": 2398.7,
+    "ad_cost": 473.2,
+    "ad_ratio": 4.55,
+    "exposure_uv": 2291,
+    "click_uv": 251,
     "pay_uv": 10,
-    "roi": 6.09
+    "roi": 6.04
    },
    "raw_titles": [
     "成交金额",
@@ -58,13 +58,13 @@
     "aov": 1711.25,
     "settled": 2631,
     "refund_pay_time": 4007.9,
-    "cost": 884.58,
-    "ad_cost": 183.18,
-    "ad_ratio": 6.96,
-    "exposure_uv": 1094,
-    "click_uv": 119,
+    "cost": 885.9,
+    "ad_cost": 184.5,
+    "ad_ratio": 7.01,
+    "exposure_uv": 1102,
+    "click_uv": 120,
     "pay_uv": 4,
-    "roi": 7.92
+    "roi": 7.91
    },
    "raw_titles": [
     "成交金额",
@@ -100,13 +100,13 @@
     "aov": 2402.05,
     "settled": 12600,
     "refund_pay_time": 16500,
-    "cost": 4790.11,
-    "ad_cost": 246.8,
-    "ad_ratio": 1.96,
-    "exposure_uv": 1980,
-    "click_uv": 270,
+    "cost": 5083.71,
+    "ad_cost": 247.3,
+    "ad_ratio": 1.97,
+    "exposure_uv": 2004,
+    "click_uv": 274,
     "pay_uv": 12,
-    "roi": 6.3
+    "roi": 5.94
    },
    "raw_titles": [
     "成交金额",
@@ -132,23 +132,23 @@
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 16900,
-    "gmv_trend": 74.1,
+    "gmv": 18700,
+    "gmv_trend": 71.34,
     "gmv_dir": "down",
-    "orders": 11,
-    "orders_trend": 73.17,
+    "orders": 12,
+    "orders_trend": 70.73,
     "orders_dir": "down",
-    "pay_amount": 16000,
-    "aov": 1775.09,
+    "pay_amount": 17600,
+    "aov": 1759.67,
     "settled": 9734.44,
-    "refund_pay_time": 6627.73,
-    "cost": 1672.04,
-    "ad_cost": 122.42,
+    "refund_pay_time": 8248.63,
+    "cost": 1834.21,
+    "ad_cost": 122.5,
     "ad_ratio": 1.26,
-    "exposure_uv": 1705,
+    "exposure_uv": 1718,
     "click_uv": 180,
-    "pay_uv": 9,
-    "roi": 10.11
+    "pay_uv": 10,
+    "roi": 10.2
    },
    "raw_titles": [
     "成交金额",
