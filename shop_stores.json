@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 09:47",
+ "generated_at": "2026-12-23 09:57",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1338.03,
     "settled": 8470,
     "refund_pay_time": 1299,
-    "cost": 1379.92,
-    "ad_cost": 174.17,
-    "ad_ratio": 2.06,
-    "exposure_uv": 1258,
-    "click_uv": 133,
+    "cost": 1424.99,
+    "ad_cost": 219.24,
+    "ad_ratio": 2.59,
+    "exposure_uv": 1316,
+    "click_uv": 140,
     "pay_uv": 7,
-    "roi": 7.08
+    "roi": 6.86
    },
    "raw_titles": [
     "成交金额",
@@ -58,13 +58,13 @@
     "aov": 1432,
     "settled": 1512,
     "refund_pay_time": 1432,
-    "cost": 342.62,
-    "ad_cost": 48.32,
-    "ad_ratio": 3.2,
-    "exposure_uv": 692,
-    "click_uv": 60,
+    "cost": 343.81,
+    "ad_cost": 49.51,
+    "ad_ratio": 3.27,
+    "exposure_uv": 729,
+    "click_uv": 62,
     "pay_uv": 2,
-    "roi": 8.83
+    "roi": 8.8
    },
    "raw_titles": [
     "成交金额",
@@ -100,11 +100,11 @@
     "aov": 2564.84,
     "settled": 6684,
     "refund_pay_time": 16500,
-    "cost": 3904.21,
-    "ad_cost": 95.6,
-    "ad_ratio": 1.43,
-    "exposure_uv": 1129,
-    "click_uv": 147,
+    "cost": 3907.48,
+    "ad_cost": 98.87,
+    "ad_ratio": 1.48,
+    "exposure_uv": 1167,
+    "click_uv": 154,
     "pay_uv": 9,
     "roi": 6.22
    },
@@ -130,27 +130,45 @@
   },
   "jingxuan": {
    "label": "精选店",
-   "shop": null,
+   "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": null,
-    "gmv_trend": null,
-    "gmv_dir": null,
-    "orders": null,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": null,
-    "aov": null,
-    "settled": null,
-    "refund_pay_time": null,
-    "cost": null,
-    "ad_cost": null,
-    "ad_ratio": null,
-    "exposure_uv": null,
-    "click_uv": null,
-    "pay_uv": null,
-    "roi": null
+    "gmv": 6845,
+    "gmv_trend": 89.51,
+    "gmv_dir": "down",
+    "orders": 4,
+    "orders_trend": 90.24,
+    "orders_dir": "down",
+    "pay_amount": 6538.72,
+    "aov": 1634.68,
+    "settled": 3284,
+    "refund_pay_time": 3340.9,
+    "cost": 729.7,
+    "ad_cost": 108.03,
+    "ad_ratio": 3.29,
+    "exposure_uv": 1375,
+    "click_uv": 142,
+    "pay_uv": 4,
+    "roi": 9.38
    },
-   "raw_titles": []
+   "raw_titles": [
+    "成交金额",
+    "成交订单数",
+    "支出金额",
+    "退款金额支付时间",
+    "商品曝光人数",
+    "商品点击人数",
+    "投放费比",
+    "成交人数",
+    "用户支付金额",
+    "客单价",
+    "投放消耗店铺被投",
+    "退款金额退款时间",
+    "退款订单数退款时",
+    "退款订单数支付时",
+    "商品曝光-点击转化率",
+    "商品点击-成交转化率",
+    "结算金额"
+   ]
   }
  },
  "errors": {
