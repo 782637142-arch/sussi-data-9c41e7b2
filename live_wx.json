@@ -1,9 +1,37 @@
 {
- "generated_at": "2026-12-23 11:36",
+ "generated_at": "2026-12-23 11:46",
  "source": "视频号助手 · 直播数据（本机会话取数）",
  "today": "2026-12-23",
- "today_agg": null,
- "today_sessions": [],
+ "today_agg": {
+  "live_count": 1,
+  "watch_uv": 274,
+  "max_online": 6,
+  "avg_watch_s": 89,
+  "gmv": 3928,
+  "orders": 2,
+  "aov": 1964,
+  "gpm": 14335.77,
+  "interact_rate": 9.49,
+  "duration_min": 181,
+  "comment_uv": 26,
+  "follow_uv": 1,
+  "refund": null,
+  "sex": null
+ },
+ "today_sessions": [
+  {
+   "start": "08:35",
+   "live_id": "15082600988795608466",
+   "title": "欢迎来到我的直播间",
+   "watch_uv": 274,
+   "gmv": 3928,
+   "orders": 2,
+   "max_online": 6,
+   "minutes": 181,
+   "avg_watch_s": 89,
+   "live_end": true
+  }
+ ],
  "yesterday_agg": {
   "live_count": 2,
   "watch_uv": 291,
@@ -15,7 +43,7 @@
  },
  "yesterday_sessions": [],
  "cross_check": {
-  "total_data_gmv": null,
-  "single_sum_gmv": 0
+  "total_data_gmv": 3928,
+  "single_sum_gmv": 3928
  }
 }
