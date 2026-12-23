@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 19:16",
+ "generated_at": "2026-12-23 19:36",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,7 +8,7 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 677.49,
+    "cost": 677.51,
     "net_gmv": 6891,
     "net_orders": 6,
     "roi": 10.17,
@@ -36,11 +36,11 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 219.34,
+    "cost": 219.35,
     "net_gmv": 2811,
     "net_orders": 2,
     "roi": 12.82,
-    "order_cost": 109.67,
+    "order_cost": 109.68,
     "refund_1h": 1512
    }
   },
@@ -50,12 +50,12 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 522.72,
+    "cost": 523.94,
     "net_gmv": 21066,
     "net_orders": 11,
-    "roi": 40.3,
-    "order_cost": 47.52,
-    "refund_1h": 23480
+    "roi": 40.21,
+    "order_cost": 47.63,
+    "refund_1h": 26411
    }
   },
   "jingxuan": {
@@ -64,11 +64,11 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 251.01,
+    "cost": 252.29,
     "net_gmv": 9504.44,
     "net_orders": 7,
-    "roi": 30.95,
-    "order_cost": 35.86,
+    "roi": 30.82,
+    "order_cost": 36.04,
     "refund_1h": 1760
    }
   }
