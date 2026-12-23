@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 00:46",
+ "generated_at": "2026-12-24 01:04",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -16,27 +16,13 @@
     "refund_1h": 2981
    }
   },
-  "aole": {
-   "account": "SUSSI古色惠城女装专卖店",
-   "account_id": "1832514626225292",
-   "qc_shop": "古色服饰服装专卖店",
-   "qc_shop_id": "102511144",
-   "today": {
-    "cost": null,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": null,
-    "order_cost": null,
-    "refund_1h": 0
-   }
-  },
   "yuxiang": {
    "account": "SUSSI",
    "account_id": "1733312431384580",
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 0.28,
+    "cost": 0.29,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -50,7 +36,7 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 1.08,
+    "cost": 1.42,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -64,7 +50,7 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 1.12,
+    "cost": 1.38,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -73,5 +59,7 @@
    }
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "connect ECONNREFUSED 127.0.0.1:9338"
+ }
 }
