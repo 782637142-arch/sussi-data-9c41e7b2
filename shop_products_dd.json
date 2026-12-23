@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 21:37",
+ "generated_at": "2026-12-23 21:58",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 808,
  "pages": 3,
- "count": 7,
+ "count": 6,
  "items": [
   {
    "name": "SUSSI/古色“双面王系列”冬季黑色撞墨绿色束腰绣花连帽羽绒服女款",
@@ -51,7 +51,7 @@
    "score": 92,
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7e87d2067b137075aee2d2f1178b0e7c_sx_52743_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7e87d2067b137075aee2d2f1178b0e7c_sx_52743_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色26黑色国风原创网纱中腰刺绣中长半身裙气质优雅新中式",
@@ -63,7 +63,7 @@
    "score": 94,
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_3357b8a545636a669663344eab5c9103_sx_278543_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_3357b8a545636a669663344eab5c9103_sx_278543_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色黑色薄款秋季长袖衬衫独特中长款V领上衣女装收腰修身",
@@ -76,18 +76,6 @@
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
    "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_82605e5646d210c7074ff71a558a2ab9_sx_336019_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色冬季穿搭黑色贴花气质优雅时尚百搭女士围巾2026",
-   "id": "3860288127964938375",
-   "sku": "111B323282",
-   "price": 1380,
-   "stock": 0,
-   "sales": 0,
-   "score": 88,
-   "on_shelf_at": "2026/12/23",
-   "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d23f42774b4c9575859e3fc09ef16a35_sx_167600_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
