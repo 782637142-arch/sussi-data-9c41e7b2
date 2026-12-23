@@ -1,10 +1,22 @@
 {
- "generated_at": "2026-12-24 06:57",
+ "generated_at": "2026-12-24 07:17",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 808,
  "pages": 3,
  "count": 7,
  "items": [
+  {
+   "name": "SUSSI/古色冬季穿搭混色印花流苏优雅气质时尚百搭女士披肩2026",
+   "id": "3860281842422907110",
+   "sku": "111B12329411",
+   "price": 980,
+   "stock": 20,
+   "sales": 0,
+   "score": 92,
+   "on_shelf_at": "2026/12/24",
+   "status": "售卖中",
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_bc64b5fd9a46ec4041c8fb6aab1e9b61_sx_161553_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色秋季高级长袖黑色百搭气质薄款修身外套女装新款",
    "id": "3699002459537145920",
@@ -27,7 +39,7 @@
    "score": 94,
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_261e7dd1e3ba79c87e7d01187c9c5ec0_sx_65381_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_261e7dd1e3ba79c87e7d01187c9c5ec0_sx_65381_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋冬穿搭荷叶领长袖百搭修身毛衣女士秋冬漂亮衣服",
@@ -63,7 +75,7 @@
    "score": 92,
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7e87d2067b137075aee2d2f1178b0e7c_sx_52743_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7e87d2067b137075aee2d2f1178b0e7c_sx_52743_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色26黑色国风原创网纱中腰刺绣中长半身裙气质优雅新中式",
@@ -76,18 +88,6 @@
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
    "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_3357b8a545636a669663344eab5c9103_sx_278543_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色黑色薄款秋季长袖衬衫独特中长款V领上衣女装收腰修身",
-   "id": "3698097969539711103",
-   "sku": "113AX1020641",
-   "price": 1285,
-   "stock": 61,
-   "sales": 34,
-   "score": 94,
-   "on_shelf_at": "2026/12/23",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_82605e5646d210c7074ff71a558a2ab9_sx_336019_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
