@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 00:38",
+ "generated_at": "2026-12-24 00:57",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 2690.65,
     "settled": 0,
     "refund_pay_time": 2690.65,
-    "cost": 149.19,
-    "ad_cost": 0.14,
+    "cost": 149.38,
+    "ad_cost": 0.33,
     "ad_ratio": null,
-    "exposure_uv": 56,
-    "click_uv": 4,
+    "exposure_uv": 81,
+    "click_uv": 6,
     "pay_uv": 1,
-    "roi": 19.98
+    "roi": 19.96
    },
    "raw_titles": [
     "成交金额",
@@ -84,7 +84,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9338"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -100,10 +102,10 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 0.04,
-    "ad_cost": 0.04,
+    "cost": 0.21,
+    "ad_cost": 0.21,
     "ad_ratio": null,
-    "exposure_uv": 9,
+    "exposure_uv": 28,
     "click_uv": 2,
     "pay_uv": 0,
     "roi": null
@@ -132,23 +134,23 @@
    "label": "穿搭店",
    "shop": "古色女装旗舰店",
    "today": {
-    "gmv": 0,
-    "gmv_trend": 100,
+    "gmv": 2931,
+    "gmv_trend": 95.34,
     "gmv_dir": "down",
-    "orders": 0,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 0,
-    "aov": 0,
+    "orders": 1,
+    "orders_trend": 96.55,
+    "orders_dir": "down",
+    "pay_amount": 2637.98,
+    "aov": 2637.98,
     "settled": 0,
-    "refund_pay_time": 0,
-    "cost": 0.08,
-    "ad_cost": 0.08,
+    "refund_pay_time": 2637.98,
+    "cost": 440.72,
+    "ad_cost": 1.07,
     "ad_ratio": null,
-    "exposure_uv": 63,
-    "click_uv": 10,
-    "pay_uv": 0,
-    "roi": null
+    "exposure_uv": 114,
+    "click_uv": 20,
+    "pay_uv": 1,
+    "roi": 6.65
    },
    "raw_titles": [
     "成交金额",
@@ -184,11 +186,11 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "cost": 0.66,
-    "ad_cost": 0.66,
+    "cost": 1.11,
+    "ad_cost": 1.11,
     "ad_ratio": null,
-    "exposure_uv": 102,
-    "click_uv": 3,
+    "exposure_uv": 154,
+    "click_uv": 5,
     "pay_uv": 0,
     "roi": null
    },
@@ -213,5 +215,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "connect ECONNREFUSED 127.0.0.1:9338"
+ }
 }
