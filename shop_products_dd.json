@@ -1,10 +1,22 @@
 {
- "generated_at": "2026-12-24 10:17",
+ "generated_at": "2026-12-24 10:37",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 808,
  "pages": 3,
  "count": 7,
  "items": [
+  {
+   "name": "SUSSI/古色秋季高级长袖黑色百搭气质薄款修身外套女款女装新款",
+   "id": "3699002459537145920",
+   "sku": "113AY316036",
+   "price": 1241,
+   "stock": 9,
+   "sales": 0,
+   "score": 90,
+   "on_shelf_at": "2026/12/24",
+   "status": "售卖中",
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_277e332d7c3c70f095c188787524f4c6_sx_77022_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "秋冬蕾丝黑色显瘦鱼尾中长款裙25厚款气质长裙时尚洋气高级裙子女",
    "id": "3717625650308317574",
@@ -27,19 +39,7 @@
    "score": 92,
    "on_shelf_at": "2026/12/24",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_bc64b5fd9a46ec4041c8fb6aab1e9b61_sx_161553_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色秋季高级长袖黑色百搭气质薄款修身外套女装新款",
-   "id": "3699002459537145920",
-   "sku": "113AY316036",
-   "price": 1241,
-   "stock": 9,
-   "sales": 0,
-   "score": 90,
-   "on_shelf_at": "2026/12/24",
-   "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_277e332d7c3c70f095c188787524f4c6_sx_77022_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_bc64b5fd9a46ec4041c8fb6aab1e9b61_sx_161553_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色“双面王系列”冬季黑色撞墨绿色束腰绣花连帽羽绒服女款",
@@ -75,7 +75,7 @@
    "score": 86,
    "on_shelf_at": "2026/12/23",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_8bf7c5f4884d01a2ec2ff0fa1f54cb8e_sx_1650109_www1728-1728~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_8bf7c5f4884d01a2ec2ff0fa1f54cb8e_sx_1650109_www1728-1728~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色26春新款商场同款V领不规则前摆无袖上衣女装新中式",
