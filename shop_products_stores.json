@@ -1,11 +1,21 @@
 {
- "generated_at": "2026-12-25 05:21",
+ "generated_at": "2026-12-25 05:41",
  "source": "抖店后台 · 各店商品管理（本机会话取数）",
  "stores": {
   "official": {
    "onsale_total": 811,
    "count": 8,
    "items": [
+    {
+     "name": "SUSSI/古色冬季不对称V领钉珠长袖贴花收腰气质优雅中国风连衣裙",
+     "id": "3708841941933359119",
+     "sku": "111AY406138",
+     "price": 2280,
+     "stock": 35,
+     "sales": 12,
+     "status": "售卖中",
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_be09f0593c7a0522007780db866d2194_sx_299952_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+    },
     {
      "name": "SUSSI/古色冬季穿搭中式黑色时尚毛领收腰中长款轻薄羽绒服女款",
      "id": "3861408813764706867",
@@ -44,7 +54,7 @@
      "stock": 34,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_9c1dc8967f6a66e8bf212ba334df8c35_sx_317500_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_9c1dc8967f6a66e8bf212ba334df8c35_sx_317500_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色秋冬新款商场同款微喇裤休闲弹力气质百搭女士牛仔裤",
@@ -54,7 +64,7 @@
      "stock": 15,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5d1c046b4a3e5ea91e61d25334f7d2d9_sx_132247_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5d1c046b4a3e5ea91e61d25334f7d2d9_sx_132247_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色26秋冬款白色小众不撞款轻奢上衣吊带式宽松背心无袖",
@@ -64,7 +74,7 @@
      "stock": 76,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_3b2f35374ffafc274e4352c9e0d8fec0_sx_65331_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_3b2f35374ffafc274e4352c9e0d8fec0_sx_65331_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色26秋冬新款商场同款黑色贴花围巾披肩百搭款2026年秋季",
@@ -75,16 +85,6 @@
      "sales": 0,
      "status": "售卖中",
      "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_81fa3586030a2df992e48637bd6c96cf_sx_63575_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-    },
-    {
-     "name": "SUSSI/古色秋季高级长袖黑色百搭气质薄款修身外套女款女装新款",
-     "id": "3699002459537145920",
-     "sku": "113AY316036",
-     "price": 1241,
-     "stock": 9,
-     "sales": 0,
-     "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_277e332d7c3c70f095c188787524f4c6_sx_77022_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   },
@@ -110,7 +110,7 @@
      "stock": 52,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_6bebd19474305a10c324a5d21f55b960_sx_773501_www637-637~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_6bebd19474305a10c324a5d21f55b960_sx_773501_www637-637~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "冬季新品格纹平驳领双排扣系带收腰显瘦中长款气质大衣",
@@ -130,7 +130,7 @@
      "stock": 198,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_1f0f6dd1e6d304c19de0bcf7fecad8f0_sx_70835_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_1f0f6dd1e6d304c19de0bcf7fecad8f0_sx_70835_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色黑色圆领刺绣毛衣",
@@ -216,7 +216,7 @@
      "stock": 27,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_d9efe587b453156896e3e98084e5aad2_sx_333768_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_d9efe587b453156896e3e98084e5aad2_sx_333768_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色商场同款黑色圆领贴花荷叶袖丝绒连衣裙礼服女",
@@ -226,7 +226,7 @@
      "stock": 40,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_aa5baa228805192228ed3e53f098f9fd_sx_81350_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_aa5baa228805192228ed3e53f098f9fd_sx_81350_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色【26新胶囊系列】V领长袖贴花前开衩连衣裙长袖长裙显瘦",
@@ -236,7 +236,7 @@
      "stock": 88,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_2eb85ce9ffa945d5485857d073957eb8_sx_74580_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_2eb85ce9ffa945d5485857d073957eb8_sx_74580_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色冬季新品粉色轻奢高端喇叭袖羊毛气质女士大衣",
@@ -246,7 +246,7 @@
      "stock": 223,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_0e1f796909a5f4193fa930f907cd2f4e_sx_170240_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_0e1f796909a5f4193fa930f907cd2f4e_sx_170240_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI古色｜女装加绒女士墨绿色立领毛边可拆帽前襟拉链长外套保暖",
@@ -256,7 +256,7 @@
      "stock": 235,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_4095c9c2d7cabc7d7067c98fd7f6293b_sx_133151_www1200-1200~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/sTDjQDrn_m_4095c9c2d7cabc7d7067c98fd7f6293b_sx_133151_www1200-1200~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   },
@@ -332,7 +332,7 @@
      "stock": 8,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_3b214b3738297b53d38957a2d1ff9a0f_sx_1079339_www946-946~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_3b214b3738297b53d38957a2d1ff9a0f_sx_1079339_www946-946~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色秋冬商场同款绿色翻领中长款修身羽绒服衣服薄款外套女",
@@ -342,7 +342,7 @@
      "stock": 6,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_61fa44c7df039694ed31c2a29843e61b_sx_873484_www990-990~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_61fa44c7df039694ed31c2a29843e61b_sx_873484_www990-990~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     }
    ]
   },
@@ -368,7 +368,7 @@
      "stock": 114,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_31f4ac088723c07ae37fa15036915f5a_sx_70277_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_31f4ac088723c07ae37fa15036915f5a_sx_70277_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "【豫象.颐】SUSSI/古色秋季高端新品花色优雅立领烧花长袖连衣裙",
@@ -378,7 +378,7 @@
      "stock": 91,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_eee63014a2085789d339df3e5bcc2ac9_sx_212665_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_eee63014a2085789d339df3e5bcc2ac9_sx_212665_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "【古法蕾丝】SUSSI/古色26秋冬丝绒蕾丝连衣裙立领秋季长袖长裙",
@@ -388,7 +388,7 @@
      "stock": 148,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/EfAfgzEv_m_7f9325d599d8a965efa691f68f6b7498_sx_224567_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/EfAfgzEv_m_7f9325d599d8a965efa691f68f6b7498_sx_224567_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "古色SUSSI丨2026【朱庭雅叙】冬季女装中长款中年气质红色大衣长袖",
@@ -398,7 +398,7 @@
      "stock": 39,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/EfAfgzEv_m_19d463ebb533ae1c4fc7f1d69771567e_sx_198108_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/EfAfgzEv_m_19d463ebb533ae1c4fc7f1d69771567e_sx_198108_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "SUSSI/古色25夏商场同款黑色V领收腰显瘦百搭刺绣烫钻短袖上衣女",
@@ -418,7 +418,7 @@
      "stock": 11,
      "sales": 0,
      "status": "售卖中",
-     "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ad497ca9170a7d4aaa5d5a7aa8c44e3a_sx_82055_www828-828~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+     "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ad497ca9170a7d4aaa5d5a7aa8c44e3a_sx_82055_www828-828~tplv-qzsgku4lz6-fxg-image:480:q75.image"
     },
     {
      "name": "古色商场同款冬季新品蓝色羊毛粗纺呢子大衣通勤长袖中长款外套女",
