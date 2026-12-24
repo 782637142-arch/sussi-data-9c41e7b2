@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 09:26",
+ "generated_at": "2026-12-24 09:47",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -36,12 +36,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": 0,
-    "click_uv": 26,
-    "aov": null
+    "gmv": 1465,
+    "orders": 1,
+    "pay_uv": 1,
+    "refund": 1465,
+    "click_uv": 28,
+    "aov": 1465
    },
    "yesterday": {
     "gmv": 17651,
@@ -50,19 +50,26 @@
     "refund": 10978,
     "click_uv": 128
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "09",
+     "gmv": 1465,
+     "orders": 1,
+     "refund": 1465
+    }
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
+    "gmv": 3045,
+    "orders": 1,
+    "pay_uv": 1,
     "refund": 0,
     "click_uv": 10,
-    "aov": null
+    "aov": 3045
    },
    "yesterday": {
     "gmv": 9370,
@@ -71,7 +78,14 @@
     "refund": 6980,
     "click_uv": 88
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "09",
+     "gmv": 3045,
+     "orders": 1,
+     "refund": 0
+    }
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
@@ -82,7 +96,7 @@
     "orders": 0,
     "pay_uv": 0,
     "refund": 0,
-    "click_uv": 38,
+    "click_uv": 43,
     "aov": null
    },
    "yesterday": {
