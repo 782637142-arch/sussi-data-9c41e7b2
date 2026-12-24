@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 08:37",
+ "generated_at": "2026-12-24 08:57",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 2690.65,
     "settled": 0,
     "refund_pay_time": 5371.38,
-    "cost": 751.4,
-    "ad_cost": 6.15,
+    "cost": 751.84,
+    "ad_cost": 6.59,
     "ad_ratio": null,
-    "exposure_uv": 447,
-    "click_uv": 32,
+    "exposure_uv": 478,
+    "click_uv": 35,
     "pay_uv": 1,
-    "roi": 3.97
+    "roi": 3.96
    },
    "raw_titles": [
     "成交金额",
@@ -144,13 +144,13 @@
     "aov": 2228.42,
     "settled": 680,
     "refund_pay_time": 10500,
-    "cost": 3701.3,
-    "ad_cost": 3.55,
-    "ad_ratio": 0.52,
-    "exposure_uv": 544,
-    "click_uv": 112,
+    "cost": 3853.88,
+    "ad_cost": 3.63,
+    "ad_ratio": 0.53,
+    "exposure_uv": 623,
+    "click_uv": 125,
     "pay_uv": 5,
-    "roi": 3.35
+    "roi": 3.22
    },
    "raw_titles": [
     "成交金额",
@@ -176,23 +176,23 @@
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 3606,
-    "gmv_trend": 91.48,
+    "gmv": 5409,
+    "gmv_trend": 87.21,
     "gmv_dir": "down",
-    "orders": 2,
-    "orders_trend": 93.33,
+    "orders": 3,
+    "orders_trend": 90,
     "orders_dir": "down",
-    "pay_amount": 3606,
+    "pay_amount": 5409,
     "aov": 1803,
-    "settled": 3606,
+    "settled": 5409,
     "refund_pay_time": 0,
-    "cost": 502.63,
-    "ad_cost": 19.27,
-    "ad_ratio": 0.53,
-    "exposure_uv": 753,
-    "click_uv": 67,
-    "pay_uv": 2,
-    "roi": 7.17
+    "cost": 701.89,
+    "ad_cost": 47.25,
+    "ad_ratio": 0.87,
+    "exposure_uv": 893,
+    "click_uv": 89,
+    "pay_uv": 3,
+    "roi": 7.71
    },
    "raw_titles": [
     "成交金额",
