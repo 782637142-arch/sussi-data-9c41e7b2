@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 23:18",
+ "generated_at": "2026-12-24 23:38",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,11 +19,11 @@
     "refund_time": 21800,
     "refund_orders_pay": 4,
     "refund_orders_time": 14,
-    "cost": 4170.1,
-    "ad_cost": 676.6,
+    "cost": 4170.37,
+    "ad_cost": 676.87,
     "ad_ratio": 5.84,
-    "exposure_uv": 4609,
-    "click_uv": 406,
+    "exposure_uv": 4687,
+    "click_uv": 416,
     "pay_uv": 11,
     "roi": 5.42
    },
@@ -67,7 +67,7 @@
     "cost": 1057.52,
     "ad_cost": 188.57,
     "ad_ratio": 1.83,
-    "exposure_uv": 2724,
+    "exposure_uv": 2752,
     "click_uv": 412,
     "pay_uv": 28,
     "roi": 15.22
@@ -109,13 +109,13 @@
     "refund_time": 11100,
     "refund_orders_pay": 2,
     "refund_orders_time": 6,
-    "cost": 1850.85,
-    "ad_cost": 229.05,
-    "ad_ratio": 5,
-    "exposure_uv": 2368,
-    "click_uv": 307,
+    "cost": 1851.29,
+    "ad_cost": 229.49,
+    "ad_ratio": 5.01,
+    "exposure_uv": 2399,
+    "click_uv": 308,
     "pay_uv": 5,
-    "roi": 4.4
+    "roi": 4.39
    },
    "raw_titles": [
     "成交金额",
@@ -180,32 +180,34 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "页面未渲染经营指标"
   },
   "jingxuan": {
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 36600,
-    "gmv_trend": 13.52,
+    "gmv": 38100,
+    "gmv_trend": 9.85,
     "gmv_dir": "down",
-    "orders": 25,
-    "orders_trend": 16.67,
+    "orders": 26,
+    "orders_trend": 13.33,
     "orders_dir": "down",
-    "pay_amount": 34500,
-    "aov": 1501.41,
-    "settled": 20600,
+    "pay_amount": 36100,
+    "aov": 1503.6,
+    "settled": 22100,
     "refund_pay_time": 14800,
     "refund_time": 32200,
     "refund_orders_pay": 9,
     "refund_orders_time": 21,
-    "cost": 4729.49,
-    "ad_cost": 278.66,
+    "cost": 4896.86,
+    "ad_cost": 298.4,
     "ad_ratio": 1.35,
-    "exposure_uv": 4589,
-    "click_uv": 447,
-    "pay_uv": 23,
-    "roi": 7.74
+    "exposure_uv": 4804,
+    "click_uv": 482,
+    "pay_uv": 24,
+    "roi": 7.78
    },
    "raw_titles": [
     "成交金额",
@@ -228,5 +230,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "chuanda": "页面未渲染经营指标"
+ }
 }
