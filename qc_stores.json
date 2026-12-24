@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 15:02",
+ "generated_at": "2026-12-24 15:03",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": null,
-    "mktg_cost": null,
-    "net_gmv": null,
-    "net_orders": null,
-    "roi": null,
-    "order_cost": null,
-    "refund_1h": null
+    "cost": 200.04,
+    "mktg_cost": 200.04,
+    "net_gmv": 7192,
+    "net_orders": 20,
+    "roi": 35.95,
+    "order_cost": 10,
+    "refund_1h": 1773
    }
   },
   "yuxiang": {
