@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 14:17",
+ "generated_at": "2026-12-24 14:42",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -14,15 +14,18 @@
     "orders_dir": "down",
     "pay_amount": 9827.64,
     "aov": 1965.52,
-    "settled": 1473,
-    "refund_pay_time": 8054.37,
-    "cost": 1829.46,
-    "ad_cost": 162.31,
-    "ad_ratio": 11.02,
-    "exposure_uv": 1705,
-    "click_uv": 125,
+    "settled": 0,
+    "refund_pay_time": 10100,
+    "refund_time": 19400,
+    "refund_orders_pay": 4,
+    "refund_orders_time": 11,
+    "cost": 1850.07,
+    "ad_cost": 182.92,
+    "ad_ratio": null,
+    "exposure_uv": 1825,
+    "click_uv": 131,
     "pay_uv": 5,
-    "roi": 5.68
+    "roi": 5.62
    },
    "raw_titles": [
     "成交金额",
@@ -58,10 +61,13 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
+    "refund_time": 0,
+    "refund_orders_pay": 0,
+    "refund_orders_time": 0,
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 23,
+    "exposure_uv": 37,
     "click_uv": 2,
     "pay_uv": 0,
     "roi": null
@@ -84,31 +90,32 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9338"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 1242,
-    "gmv_trend": 86.35,
+    "gmv": 2483,
+    "gmv_trend": 72.7,
     "gmv_dir": "down",
-    "orders": 1,
-    "orders_trend": 83.33,
+    "orders": 2,
+    "orders_trend": 66.67,
     "orders_dir": "down",
-    "pay_amount": 1212,
-    "aov": 1212,
-    "settled": 1242,
+    "pay_amount": 2436,
+    "aov": 1218,
+    "settled": 2483,
     "refund_pay_time": 0,
-    "cost": 734.32,
-    "ad_cost": 23.62,
-    "ad_ratio": 1.9,
-    "exposure_uv": 846,
-    "click_uv": 88,
-    "pay_uv": 1,
-    "roi": 1.69
+    "refund_time": 6286,
+    "refund_orders_pay": 0,
+    "refund_orders_time": 3,
+    "cost": 954.88,
+    "ad_cost": 41.03,
+    "ad_ratio": 1.65,
+    "exposure_uv": 958,
+    "click_uv": 102,
+    "pay_uv": 2,
+    "roi": 2.6
    },
    "raw_titles": [
     "成交金额",
@@ -134,23 +141,26 @@
    "label": "穿搭店",
    "shop": "古色女装旗舰店",
    "today": {
-    "gmv": 50300,
-    "gmv_trend": 19.98,
+    "gmv": 62600,
+    "gmv_trend": 0.49,
     "gmv_dir": "down",
-    "orders": 21,
-    "orders_trend": 27.59,
+    "orders": 27,
+    "orders_trend": 6.9,
     "orders_dir": "down",
-    "pay_amount": 46200,
-    "aov": 2432.28,
-    "settled": 0,
-    "refund_pay_time": 46500,
-    "cost": 9139.66,
-    "ad_cost": 452,
-    "ad_ratio": null,
-    "exposure_uv": 2747,
-    "click_uv": 552,
-    "pay_uv": 19,
-    "roi": 5.5
+    "pay_amount": 57800,
+    "aov": 2313.37,
+    "settled": 6812,
+    "refund_pay_time": 50700,
+    "refund_time": 62900,
+    "refund_orders_pay": 21,
+    "refund_orders_time": 28,
+    "cost": 10500,
+    "ad_cost": 489.92,
+    "ad_ratio": 7.19,
+    "exposure_uv": 3034,
+    "click_uv": 615,
+    "pay_uv": 25,
+    "roi": 5.96
    },
    "raw_titles": [
     "成交金额",
@@ -186,11 +196,14 @@
     "aov": 1527.11,
     "settled": 9592.44,
     "refund_pay_time": 2938.44,
-    "cost": 1836.08,
-    "ad_cost": 173.11,
-    "ad_ratio": 1.8,
-    "exposure_uv": 2125,
-    "click_uv": 216,
+    "refund_time": 15500,
+    "refund_orders_pay": 2,
+    "refund_orders_time": 11,
+    "cost": 1836.75,
+    "ad_cost": 173.78,
+    "ad_ratio": 1.81,
+    "exposure_uv": 2187,
+    "click_uv": 217,
     "pay_uv": 8,
     "roi": 6.86
    },
@@ -215,7 +228,5 @@
    ]
   }
  },
- "errors": {
-  "aole": "connect ECONNREFUSED 127.0.0.1:9338"
- }
+ "errors": {}
 }
