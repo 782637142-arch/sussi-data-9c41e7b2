@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 01:18",
+ "generated_at": "2026-12-25 01:38",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,11 +19,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 151.81,
-    "ad_cost": 2.76,
+    "cost": 450.27,
+    "ad_cost": 3.12,
     "ad_ratio": null,
-    "exposure_uv": 121,
-    "click_uv": 9,
+    "exposure_uv": 139,
+    "click_uv": 14,
     "pay_uv": 0,
     "roi": null
    },
@@ -52,8 +52,8 @@
    "shop": "古色服饰服装专卖店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -67,7 +67,7 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 52,
+    "exposure_uv": 62,
     "click_uv": 2,
     "pay_uv": 0,
     "roi": null
@@ -109,11 +109,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 1.41,
-    "ad_cost": 1.41,
+    "cost": 1.47,
+    "ad_cost": 1.47,
     "ad_ratio": null,
-    "exposure_uv": 64,
-    "click_uv": 10,
+    "exposure_uv": 78,
+    "click_uv": 11,
     "pay_uv": 0,
     "roi": null
    },
@@ -157,8 +157,8 @@
     "cost": 439.65,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 135,
-    "click_uv": 29,
+    "exposure_uv": 153,
+    "click_uv": 30,
     "pay_uv": 0,
     "roi": null
    },
@@ -202,7 +202,7 @@
     "cost": 180.27,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 60,
+    "exposure_uv": 69,
     "click_uv": 2,
     "pay_uv": 1,
     "roi": 11.11
