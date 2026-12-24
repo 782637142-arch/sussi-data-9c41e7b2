@@ -1,10 +1,52 @@
 {
- "generated_at": "2026-12-25 00:08",
+ "generated_at": "2026-12-25 00:28",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
   "official": {
    "label": "官方店",
+   "shop": null,
+   "ok": true,
+   "today": {
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 2,
+    "aov": null
+   },
+   "yesterday": {
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 0
+   },
+   "hourly": []
+  },
+  "jingxuan": {
+   "label": "精选店",
+   "shop": null,
+   "ok": true,
+   "today": {
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 0,
+    "aov": null
+   },
+   "yesterday": {
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 0
+   },
+   "hourly": []
+  },
+  "yuxiang": {
+   "label": "豫象店",
    "shop": null,
    "ok": true,
    "today": {
@@ -24,58 +66,16 @@
    },
    "hourly": []
   },
-  "jingxuan": {
-   "label": "精选店",
-   "shop": null,
-   "ok": true,
-   "today": {
-    "gmv": null,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": null,
-    "click_uv": 0,
-    "aov": null
-   },
-   "yesterday": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": 0,
-    "click_uv": 0
-   },
-   "hourly": []
-  },
-  "yuxiang": {
-   "label": "豫象店",
-   "shop": null,
-   "ok": true,
-   "today": {
-    "gmv": null,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": null,
-    "click_uv": 0,
-    "aov": null
-   },
-   "yesterday": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": 0,
-    "click_uv": 0
-   },
-   "hourly": []
-  },
   "chuanda": {
    "label": "穿搭店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": null,
+    "gmv": 0,
     "orders": 0,
     "pay_uv": 0,
-    "refund": null,
-    "click_uv": 0,
+    "refund": 0,
+    "click_uv": 1,
     "aov": null
    },
    "yesterday": {
@@ -96,7 +96,7 @@
     "orders": 0,
     "pay_uv": 0,
     "refund": 0,
-    "click_uv": 1,
+    "click_uv": 2,
     "aov": null
    },
    "yesterday": {
