@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 15:11",
+ "generated_at": "2026-12-24 15:31",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -74,7 +74,7 @@
     "orders": 1,
     "pay_uv": 1,
     "refund": 0,
-    "click_uv": 37,
+    "click_uv": 40,
     "aov": 3045
    },
    "yesterday": {
@@ -102,7 +102,7 @@
     "orders": 2,
     "pay_uv": 2,
     "refund": 0,
-    "click_uv": 110,
+    "click_uv": 111,
     "aov": 1374
    },
    "yesterday": {
@@ -132,12 +132,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 15501,
-    "orders": 43,
-    "pay_uv": 30,
+    "gmv": 16202,
+    "orders": 44,
+    "pay_uv": 31,
     "refund": 1607,
-    "click_uv": 238,
-    "aov": 360.49
+    "click_uv": 242,
+    "aov": 368.23
    },
    "yesterday": {
     "gmv": 12799,
@@ -188,13 +188,15 @@
      "gmv": 179,
      "orders": 1,
      "refund": 0
+    },
+    {
+     "hour": "15",
+     "gmv": 701,
+     "orders": 1,
+     "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（ERR Failed to fetch）"
+   ]
   }
  },
- "errors": {
-  "aole": "未捕获实时经营数据（ERR Failed to fetch）"
- }
+ "errors": {}
 }
