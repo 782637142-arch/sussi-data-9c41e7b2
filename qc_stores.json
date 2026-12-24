@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 23:45",
+ "generated_at": "2026-12-25 00:07",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,13 +8,13 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 1590.92,
-    "mktg_cost": 1590.92,
-    "net_gmv": 28930,
-    "net_orders": 16,
-    "roi": 18.18,
-    "order_cost": 99.43,
-    "refund_1h": 13212
+    "cost": 0,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "aole": {
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 200.04,
-    "mktg_cost": 200.04,
-    "net_gmv": 7192,
-    "net_orders": 20,
-    "roi": 35.95,
-    "order_cost": 10,
-    "refund_1h": 1773
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "yuxiang": {
@@ -38,13 +38,13 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 267.54,
-    "mktg_cost": 267.54,
-    "net_gmv": 3852,
-    "net_orders": 3,
-    "roi": 14.4,
-    "order_cost": 89.18,
-    "refund_1h": 2142
+    "cost": 0.21,
+    "mktg_cost": 0.21,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "chuanda": {
@@ -53,13 +53,13 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 39.96,
-    "mktg_cost": 39.96,
-    "net_gmv": 8793,
-    "net_orders": 3,
-    "roi": 220.05,
-    "order_cost": 13.32,
-    "refund_1h": 67413
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "jingxuan": {
@@ -68,13 +68,13 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 575.83,
-    "mktg_cost": 796.94,
-    "net_gmv": 23378.44,
-    "net_orders": 18,
-    "roi": 29.34,
-    "order_cost": 31.99,
-    "refund_1h": 8219.44
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   }
  },
