@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 15:59",
+ "generated_at": "2026-12-24 16:20",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,13 +19,13 @@
     "refund_time": 19400,
     "refund_orders_pay": 4,
     "refund_orders_time": 11,
-    "cost": 2545.1,
-    "ad_cost": 281.75,
+    "cost": 2573.42,
+    "ad_cost": 310.07,
     "ad_ratio": null,
-    "exposure_uv": 2477,
-    "click_uv": 147,
+    "exposure_uv": 2682,
+    "click_uv": 154,
     "pay_uv": 5,
-    "roi": 4.09
+    "roi": 4.04
    },
    "raw_titles": [
     "成交金额",
@@ -67,8 +67,8 @@
     "cost": 926.72,
     "ad_cost": 188.57,
     "ad_ratio": 2.33,
-    "exposure_uv": 1980,
-    "click_uv": 353,
+    "exposure_uv": 2009,
+    "click_uv": 354,
     "pay_uv": 25,
     "roi": 14.57
    },
@@ -141,26 +141,26 @@
    "label": "穿搭店",
    "shop": "古色女装旗舰店",
    "today": {
-    "gmv": 65400,
-    "gmv_trend": 4.01,
+    "gmv": 68200,
+    "gmv_trend": 8.45,
     "gmv_dir": "up",
-    "orders": 29,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 60600,
-    "aov": 2244.09,
-    "settled": 3881,
+    "orders": 30,
+    "orders_trend": 3.45,
+    "orders_dir": "up",
+    "pay_amount": 63400,
+    "aov": 2263.65,
+    "settled": 6673,
     "refund_pay_time": 56100,
     "refund_time": 68300,
     "refund_orders_pay": 24,
     "refund_orders_time": 31,
-    "cost": 11200,
-    "ad_cost": 632.04,
-    "ad_ratio": 16.29,
-    "exposure_uv": 3418,
-    "click_uv": 699,
-    "pay_uv": 27,
-    "roi": 5.84
+    "cost": 11400,
+    "ad_cost": 667.75,
+    "ad_ratio": 10.01,
+    "exposure_uv": 3548,
+    "click_uv": 727,
+    "pay_uv": 28,
+    "roi": 5.98
    },
    "raw_titles": [
     "成交金额",
@@ -199,13 +199,13 @@
     "refund_time": 15500,
     "refund_orders_pay": 2,
     "refund_orders_time": 11,
-    "cost": 1837.07,
-    "ad_cost": 174.1,
-    "ad_ratio": 1.81,
-    "exposure_uv": 2399,
-    "click_uv": 227,
+    "cost": 1999.22,
+    "ad_cost": 174.16,
+    "ad_ratio": 1.82,
+    "exposure_uv": 2464,
+    "click_uv": 228,
     "pay_uv": 8,
-    "roi": 6.86
+    "roi": 6.3
    },
    "raw_titles": [
     "成交金额",
