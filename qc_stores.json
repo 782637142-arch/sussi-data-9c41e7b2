@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 14:43",
+ "generated_at": "2026-12-24 15:02",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,12 +8,12 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 759.44,
-    "mktg_cost": 759.44,
-    "net_gmv": 15116,
-    "net_orders": 9,
-    "roi": 19.9,
-    "order_cost": 84.38,
+    "cost": 817.79,
+    "mktg_cost": 817.79,
+    "net_gmv": 16659,
+    "net_orders": 10,
+    "roi": 20.37,
+    "order_cost": 81.78,
     "refund_1h": 11919
    }
   },
@@ -22,21 +22,6 @@
    "account_id": "1832514626225292",
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
-   "today": {
-    "cost": 200.04,
-    "mktg_cost": 200.04,
-    "net_gmv": 7192,
-    "net_orders": 20,
-    "roi": 35.95,
-    "order_cost": 10,
-    "refund_1h": 1773
-   }
-  },
-  "yuxiang": {
-   "account": "SUSSI",
-   "account_id": "1733312431384580",
-   "qc_shop": "SUSSI古色女装旗舰店",
-   "qc_shop_id": "48438123",
    "today": {
     "cost": null,
     "mktg_cost": null,
@@ -47,19 +32,34 @@
     "refund_1h": null
    }
   },
+  "yuxiang": {
+   "account": "SUSSI",
+   "account_id": "1733312431384580",
+   "qc_shop": "SUSSI古色女装旗舰店",
+   "qc_shop_id": "48438123",
+   "today": {
+    "cost": 131.19,
+    "mktg_cost": 131.19,
+    "net_gmv": 2483,
+    "net_orders": 20,
+    "roi": 18.93,
+    "order_cost": 65.6,
+    "refund_1h": 0
+   }
+  },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
    "account_id": "1800642510809091",
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 23.92,
-    "mktg_cost": 23.92,
-    "net_gmv": 5862,
-    "net_orders": 2,
-    "roi": 245.07,
-    "order_cost": 11.96,
-    "refund_1h": 38103
+    "cost": 25.21,
+    "mktg_cost": 25.21,
+    "net_gmv": 2931,
+    "net_orders": 1,
+    "roi": 116.26,
+    "order_cost": 25.21,
+    "refund_1h": 41034
    }
   },
   "jingxuan": {
@@ -68,12 +68,12 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 298.11,
-    "mktg_cost": 401.5,
+    "cost": 298.35,
+    "mktg_cost": 401.74,
     "net_gmv": 9592.44,
     "net_orders": 7,
-    "roi": 23.89,
-    "order_cost": 42.59,
+    "roi": 23.88,
+    "order_cost": 42.62,
     "refund_1h": 3018.44
    }
   }
