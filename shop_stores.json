@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 12:38",
+ "generated_at": "2026-12-24 12:57",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,13 +16,13 @@
     "aov": 1941.91,
     "settled": 0,
     "refund_pay_time": 8054.37,
-    "cost": 1294.7,
-    "ad_cost": 131.65,
+    "cost": 1450.64,
+    "ad_cost": 138.54,
     "ad_ratio": null,
-    "exposure_uv": 1343,
-    "click_uv": 95,
+    "exposure_uv": 1373,
+    "click_uv": 100,
     "pay_uv": 4,
-    "roi": 6.45
+    "roi": 5.76
    },
    "raw_titles": [
     "成交金额",
@@ -92,23 +92,23 @@
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 0,
-    "gmv_trend": 100,
+    "gmv": 1242,
+    "gmv_trend": 86.35,
     "gmv_dir": "down",
-    "orders": 0,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 0,
-    "aov": 0,
-    "settled": 0,
+    "orders": 1,
+    "orders_trend": 83.33,
+    "orders_dir": "down",
+    "pay_amount": 1212,
+    "aov": 1212,
+    "settled": 1242,
     "refund_pay_time": 0,
-    "cost": 380.17,
-    "ad_cost": 13.77,
-    "ad_ratio": null,
-    "exposure_uv": 459,
-    "click_uv": 42,
-    "pay_uv": 0,
-    "roi": null
+    "cost": 443.17,
+    "ad_cost": 14.67,
+    "ad_ratio": 1.18,
+    "exposure_uv": 516,
+    "click_uv": 49,
+    "pay_uv": 1,
+    "roi": 2.8
    },
    "raw_titles": [
     "成交金额",
@@ -144,13 +144,13 @@
     "aov": 2408.28,
     "settled": 1960,
     "refund_pay_time": 38600,
-    "cost": 7957.67,
-    "ad_cost": 442.41,
-    "ad_ratio": 22.57,
-    "exposure_uv": 2195,
-    "click_uv": 448,
+    "cost": 8251.04,
+    "ad_cost": 442.68,
+    "ad_ratio": 22.59,
+    "exposure_uv": 2249,
+    "click_uv": 460,
     "pay_uv": 17,
-    "roi": 5.59
+    "roi": 5.39
    },
    "raw_titles": [
     "成交金额",
@@ -186,10 +186,10 @@
     "aov": 1527.11,
     "settled": 9592.44,
     "refund_pay_time": 2938.44,
-    "cost": 1835.12,
-    "ad_cost": 172.15,
+    "cost": 1835.15,
+    "ad_cost": 172.18,
     "ad_ratio": 1.79,
-    "exposure_uv": 1695,
+    "exposure_uv": 1757,
     "click_uv": 199,
     "pay_uv": 8,
     "roi": 6.87
