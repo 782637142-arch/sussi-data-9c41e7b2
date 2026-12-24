@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 14:26",
+ "generated_at": "2026-12-24 14:45",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -12,7 +12,7 @@
     "orders": 1,
     "pay_uv": 1,
     "refund": 0,
-    "click_uv": 29,
+    "click_uv": 30,
     "aov": 1580
    },
    "yesterday": {
@@ -40,7 +40,7 @@
     "orders": 2,
     "pay_uv": 1,
     "refund": 1465,
-    "click_uv": 49,
+    "click_uv": 51,
     "aov": 1506.5
    },
    "yesterday": {
@@ -74,7 +74,7 @@
     "orders": 1,
     "pay_uv": 1,
     "refund": 0,
-    "click_uv": 33,
+    "click_uv": 36,
     "aov": 3045
    },
    "yesterday": {
@@ -102,7 +102,7 @@
     "orders": 2,
     "pay_uv": 2,
     "refund": 0,
-    "click_uv": 101,
+    "click_uv": 107,
     "aov": 1374
    },
    "yesterday": {
@@ -132,26 +132,65 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": 0,
-    "click_uv": 4,
-    "aov": null
+    "gmv": 15501,
+    "orders": 43,
+    "pay_uv": 30,
+    "refund": 1607,
+    "click_uv": 238,
+    "aov": 360.49
    },
    "yesterday": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
-    "refund": 0,
-    "click_uv": 0
+    "gmv": 12799,
+    "orders": 24,
+    "pay_uv": 18,
+    "refund": 557,
+    "click_uv": 201
    },
-   "hourly": [],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9338"
+   "hourly": [
+    {
+     "hour": "07",
+     "gmv": 914,
+     "orders": 2,
+     "refund": 0
+    },
+    {
+     "hour": "08",
+     "gmv": 3111,
+     "orders": 9,
+     "refund": 0
+    },
+    {
+     "hour": "09",
+     "gmv": 6045,
+     "orders": 19,
+     "refund": 849
+    },
+    {
+     "hour": "10",
+     "gmv": 937,
+     "orders": 3,
+     "refund": 758
+    },
+    {
+     "hour": "11",
+     "gmv": 3078,
+     "orders": 6,
+     "refund": 0
+    },
+    {
+     "hour": "12",
+     "gmv": 1237,
+     "orders": 3,
+     "refund": 0
+    },
+    {
+     "hour": "14",
+     "gmv": 179,
+     "orders": 1,
+     "refund": 0
+    }
+   ]
   }
  },
- "errors": {
-  "aole": "connect ECONNREFUSED 127.0.0.1:9338"
- }
+ "errors": {}
 }
