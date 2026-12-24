@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 18:46",
+ "generated_at": "2026-12-24 19:06",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -12,7 +12,7 @@
     "orders": 1,
     "pay_uv": 1,
     "refund": 0,
-    "click_uv": 37,
+    "click_uv": 38,
     "aov": 1580
    },
    "yesterday": {
@@ -63,9 +63,7 @@
      "orders": 1,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "微信小店标签未就绪"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -156,7 +154,7 @@
     "orders": 45,
     "pay_uv": 32,
     "refund": 1607,
-    "click_uv": 257,
+    "click_uv": 258,
     "aov": 374.33
    },
    "yesterday": {
@@ -218,7 +216,5 @@
    ]
   }
  },
- "errors": {
-  "jingxuan": "微信小店标签未就绪"
- }
+ "errors": {}
 }
