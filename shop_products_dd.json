@@ -1,10 +1,34 @@
 {
- "generated_at": "2026-12-24 18:37",
+ "generated_at": "2026-12-24 18:57",
  "source": "抖店后台 · 商品管理（本机会话取数）",
- "onsale_total": 808,
+ "onsale_total": 810,
  "pages": 3,
- "count": 7,
+ "count": 8,
  "items": [
+  {
+   "name": "SUSSI/古色冬季穿搭黑色薄款时尚毛领收腰中长款轻薄羽绒服女款",
+   "id": "3861407817432957566",
+   "sku": "18AW4129680",
+   "price": 1630,
+   "stock": 5,
+   "sales": 0,
+   "score": 85,
+   "on_shelf_at": "2026/12/24",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_696498fe7ceb5ff093a1b46fbea57824_sx_1166348_www2000-2000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色冬季新品商场同款红色褶褶摆短外套",
+   "id": "3803100836188520570",
+   "sku": "12AV4146150",
+   "price": 1512,
+   "stock": 36,
+   "sales": 0,
+   "score": 88,
+   "on_shelf_at": "2026/12/24",
+   "status": "售卖中",
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_9c1dc8967f6a66e8bf212ba334df8c35_sx_317500_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色秋冬新款商场同款微喇裤休闲弹力气质百搭女士牛仔裤",
    "id": "3856558180947591527",
@@ -15,7 +39,7 @@
    "score": 96,
    "on_shelf_at": "2026/12/24",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5d1c046b4a3e5ea91e61d25334f7d2d9_sx_132247_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5d1c046b4a3e5ea91e61d25334f7d2d9_sx_132247_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色26秋冬款白色小众不撞款轻奢上衣吊带式宽松背心无袖",
@@ -75,19 +99,7 @@
    "score": 92,
    "on_shelf_at": "2026/12/24",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_bc64b5fd9a46ec4041c8fb6aab1e9b61_sx_161553_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色“双面王系列”冬季黑色撞墨绿色束腰绣花连帽羽绒服女款",
-   "id": "3719799661972815889",
-   "sku": "11AV4121781",
-   "price": 3312,
-   "stock": 175,
-   "sales": 2,
-   "score": 94,
-   "on_shelf_at": "2026/12/23",
-   "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_261e7dd1e3ba79c87e7d01187c9c5ec0_sx_65381_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_bc64b5fd9a46ec4041c8fb6aab1e9b61_sx_161553_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
