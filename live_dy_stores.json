@@ -1,162 +1,35 @@
 {
- "generated_at": "2026-12-25 23:54",
+ "generated_at": "2026-12-26 00:11",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-25 23:52",
+   "generated_at": "2026-12-26 00:10",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 1,
-    "gmv": 12700,
-    "pay": 12700,
-    "refund": 4411,
-    "coupon": 317.41,
-    "live_now": 0
-   },
-   "last_session": {
-    "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
-    "start": "2026-12-25 20:04",
-    "end": "2026-12-25 23:06",
-    "duration": "3小时1分39秒",
-    "pay": 12700,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
-     "account": "SUSSI古色官方旗舰店",
-     "start": "2026-12-25 20:04",
-     "end": "2026-12-25 23:06",
-     "duration": "3小时1分39秒",
-     "gmv": 12700,
-     "pay": 12700,
-     "coupon": 317.41,
-     "refund": 4411,
-     "coupon_rate": 52.06
-    }
-   ],
-   "slots": {
-    "early": {
-     "label": "早场",
-     "range": "07:00-13:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    },
-    "mid": {
-     "label": "中场",
-     "range": "13:00-18:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    },
-    "late": {
-     "label": "晚场",
-     "range": "18:00-02:00",
-     "sessions": 1,
-     "live_now": 0,
-     "start": "2026-12-25 20:04",
-     "end": "2026-12-25 23:06",
-     "minutes": 181,
-     "gmv": 12700,
-     "pay": 12700,
-     "refund": 4411,
-     "coupon": 317.41,
-     "list": [
-      {
-       "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
-       "account": "SUSSI古色官方旗舰店",
-       "start": "2026-12-25 20:04",
-       "end": "2026-12-25 23:06",
-       "duration": "3小时1分39秒",
-       "minutes": 181,
-       "gmv": 12700,
-       "pay": 12700,
-       "refund": 4411,
-       "coupon": 317.41,
-       "parts": 1
-      }
-     ]
-    }
-   }
-  },
-  "yuxiang": {
-   "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-25 23:53",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 1,
-    "gmv": 8151,
-    "pay": 8151,
-    "refund": 8151,
+    "sessions": 0,
+    "gmv": 0,
+    "pay": 0,
+    "refund": 0,
     "coupon": 0,
     "live_now": 0
    },
-   "last_session": {
-    "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
-    "start": "2026-12-25 09:02",
-    "end": "2026-12-25 12:33",
-    "duration": "3小时30分39秒",
-    "pay": 8151,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
-     "account": "SUSSI古色女装旗舰店官方号",
-     "start": "2026-12-25 09:02",
-     "end": "2026-12-25 12:33",
-     "duration": "3小时30分39秒",
-     "gmv": 8151,
-     "pay": 8151,
-     "coupon": 0,
-     "refund": 8151,
-     "coupon_rate": 46.71
-    }
-   ],
+   "last_session": null,
+   "sessions": [],
    "slots": {
     "early": {
      "label": "早场",
      "range": "07:00-13:00",
-     "sessions": 1,
+     "sessions": 0,
      "live_now": 0,
-     "start": "2026-12-25 09:02",
-     "end": "2026-12-25 12:33",
-     "minutes": 210,
-     "gmv": 8151,
-     "pay": 8151,
-     "refund": 8151,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
      "coupon": 0,
-     "list": [
-      {
-       "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
-       "account": "SUSSI古色女装旗舰店官方号",
-       "start": "2026-12-25 09:02",
-       "end": "2026-12-25 12:33",
-       "duration": "3小时30分39秒",
-       "minutes": 210,
-       "gmv": 8151,
-       "pay": 8151,
-       "refund": 8151,
-       "coupon": 0,
-       "parts": 1
-      }
-     ]
+     "list": []
     },
     "mid": {
      "label": "中场",
@@ -185,286 +58,14 @@
      "refund": 0,
      "coupon": 0,
      "list": []
-    }
-   }
-  },
-  "chuanda": {
-   "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-25 23:53",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 3,
-    "gmv": 22975,
-    "pay": 22195,
-    "refund": 9667,
-    "coupon": 0,
-    "live_now": 0
-   },
-   "last_session": {
-    "title": "古色邀您共赏东西方美学",
-    "start": "2026-12-25 08:38",
-    "end": "2026-12-25 11:50",
-    "duration": "3小时11分36秒",
-    "pay": 14700,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "古色邀您共赏东西方美学",
-     "account": "古色女装旗舰店直播间",
-     "start": "2026-12-25 08:38",
-     "end": "2026-12-25 11:50",
-     "duration": "3小时11分36秒",
-     "gmv": 15400,
-     "pay": 14700,
-     "coupon": 0,
-     "refund": 8735,
-     "coupon_rate": 59.39
-    },
-    {
-     "title": "古色邀您共赏东西方美学",
-     "account": "古色女装旗舰店直播间",
-     "start": "2026-12-25 14:19",
-     "end": "2026-12-25 16:23",
-     "duration": "2小时4分",
-     "gmv": 7575,
-     "pay": 7495,
-     "coupon": 0,
-     "refund": 932,
-     "coupon_rate": 12.43
-    },
-    {
-     "title": "古色邀您共赏东西方美学",
-     "account": "古色女装旗舰店直播间",
-     "start": "2026-12-25 12:52",
-     "end": "2026-12-25 13:43",
-     "duration": "",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 0,
-     "refund": 0,
-     "coupon_rate": 31.94
-    }
-   ],
-   "slots": {
-    "early": {
-     "label": "早场",
-     "range": "07:00-13:00",
-     "sessions": 2,
-     "live_now": 0,
-     "start": "2026-12-25 08:38",
-     "end": "2026-12-25 13:43",
-     "minutes": 191,
-     "gmv": 15400,
-     "pay": 14700,
-     "refund": 8735,
-     "coupon": 0,
-     "list": [
-      {
-       "title": "古色邀您共赏东西方美学",
-       "account": "古色女装旗舰店直播间",
-       "start": "2026-12-25 08:38",
-       "end": "2026-12-25 11:50",
-       "duration": "3小时11分36秒",
-       "minutes": 191,
-       "gmv": 15400,
-       "pay": 14700,
-       "refund": 8735,
-       "coupon": 0,
-       "parts": 1
-      },
-      {
-       "title": "古色邀您共赏东西方美学",
-       "account": "古色女装旗舰店直播间",
-       "start": "2026-12-25 12:52",
-       "end": "2026-12-25 13:43",
-       "duration": "",
-       "minutes": 0,
-       "gmv": 0,
-       "pay": 0,
-       "refund": 0,
-       "coupon": 0,
-       "parts": 1
-      }
-     ]
-    },
-    "mid": {
-     "label": "中场",
-     "range": "13:00-18:00",
-     "sessions": 1,
-     "live_now": 0,
-     "start": "2026-12-25 14:19",
-     "end": "2026-12-25 16:23",
-     "minutes": 124,
-     "gmv": 7575,
-     "pay": 7495,
-     "refund": 932,
-     "coupon": 0,
-     "list": [
-      {
-       "title": "古色邀您共赏东西方美学",
-       "account": "古色女装旗舰店直播间",
-       "start": "2026-12-25 14:19",
-       "end": "2026-12-25 16:23",
-       "duration": "2小时4分",
-       "minutes": 124,
-       "gmv": 7575,
-       "pay": 7495,
-       "refund": 932,
-       "coupon": 0,
-       "parts": 1
-      }
-     ]
-    },
-    "late": {
-     "label": "晚场",
-     "range": "18:00-02:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    }
-   }
-  },
-  "jingxuan": {
-   "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-25 23:54",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 3,
-    "gmv": 47691,
-    "pay": 46531,
-    "refund": 9244,
-    "coupon": 679.25,
-    "live_now": 0
-   },
-   "last_session": {
-    "title": "把一件中华文化底蕴穿在身上~",
-    "start": "2026-12-25 22:09",
-    "end": "2026-12-25 23:40",
-    "duration": "1小时31分1秒",
-    "pay": 23300,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "把一件中华文化底蕴穿在身上~",
-     "account": "古色精选",
-     "start": "2026-12-25 22:09",
-     "end": "2026-12-25 23:40",
-     "duration": "1小时31分1秒",
-     "gmv": 23800,
-     "pay": 23300,
-     "coupon": 318.09,
-     "refund": 3181,
-     "coupon_rate": 13.63
-    },
-    {
-     "title": "把一件中华文化底蕴穿在身上~",
-     "account": "古色精选",
-     "start": "2026-12-25 20:19",
-     "end": "2026-12-25 21:55",
-     "duration": "1小时36分52秒",
-     "gmv": 17500,
-     "pay": 17100,
-     "coupon": 230.85,
-     "refund": 3630,
-     "coupon_rate": 21.28
-    },
-    {
-     "title": "把一件中华文化底蕴穿在身上~",
-     "account": "古色精选",
-     "start": "2026-12-25 08:52",
-     "end": "2026-12-25 10:27",
-     "duration": "1小时35分2秒",
-     "gmv": 6391,
-     "pay": 6131,
-     "coupon": 130.31,
-     "refund": 2433,
-     "coupon_rate": 39.68
-    }
-   ],
-   "slots": {
-    "early": {
-     "label": "早场",
-     "range": "07:00-13:00",
-     "sessions": 1,
-     "live_now": 0,
-     "start": "2026-12-25 08:52",
-     "end": "2026-12-25 10:27",
-     "minutes": 95,
-     "gmv": 6391,
-     "pay": 6131,
-     "refund": 2433,
-     "coupon": 130.31,
-     "list": [
-      {
-       "title": "把一件中华文化底蕴穿在身上~",
-       "account": "古色精选",
-       "start": "2026-12-25 08:52",
-       "end": "2026-12-25 10:27",
-       "duration": "1小时35分2秒",
-       "minutes": 95,
-       "gmv": 6391,
-       "pay": 6131,
-       "refund": 2433,
-       "coupon": 130.31,
-       "parts": 1
-      }
-     ]
-    },
-    "mid": {
-     "label": "中场",
-     "range": "13:00-18:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    },
-    "late": {
-     "label": "晚场",
-     "range": "18:00-02:00",
-     "sessions": 1,
-     "live_now": 0,
-     "start": "2026-12-25 20:19",
-     "end": "2026-12-25 23:40",
-     "minutes": 187,
-     "gmv": 41300,
-     "pay": 40400,
-     "refund": 6811,
-     "coupon": 548.94,
-     "list": [
-      {
-       "title": "把一件中华文化底蕴穿在身上~",
-       "account": "古色精选",
-       "start": "2026-12-25 20:19",
-       "end": "2026-12-25 23:40",
-       "duration": "1小时36分52秒",
-       "minutes": 187,
-       "gmv": 41300,
-       "pay": 40400,
-       "refund": 6811,
-       "coupon": 548.94,
-       "parts": 2
-      }
-     ]
     }
    }
   }
  },
  "errors": {
-  "aole": "connect ECONNREFUSED 127.0.0.1:9222"
+  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
+  "yuxiang": "单店超时 75s",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
  }
 }
