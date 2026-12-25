@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 23:48",
+ "generated_at": "2026-12-26 00:06",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,11 +19,11 @@
     "refund_time": 34300,
     "refund_orders_pay": 3,
     "refund_orders_time": 22,
-    "cost": 3302.72,
-    "ad_cost": 540.32,
+    "cost": 3302.73,
+    "ad_cost": 540.33,
     "ad_ratio": 4.45,
-    "exposure_uv": 3541,
-    "click_uv": 327,
+    "exposure_uv": 3570,
+    "click_uv": 329,
     "pay_uv": 9,
     "roi": 5.21
    },
@@ -90,7 +90,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9222"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -109,13 +111,13 @@
     "refund_time": 10700,
     "refund_orders_pay": 2,
     "refund_orders_time": 5,
-    "cost": 1781.51,
-    "ad_cost": 253.26,
-    "ad_ratio": 2.4,
-    "exposure_uv": 1702,
-    "click_uv": 272,
+    "cost": 1924.64,
+    "ad_cost": 253.29,
+    "ad_ratio": 2.41,
+    "exposure_uv": 1728,
+    "click_uv": 276,
     "pay_uv": 8,
-    "roi": 9.15
+    "roi": 8.47
    },
    "raw_titles": [
     "成交金额",
@@ -180,7 +182,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9233"
   },
   "jingxuan": {
    "label": "精选店",
@@ -225,8 +229,14 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9234"
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
+ }
 }
