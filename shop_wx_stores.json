@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 08:48",
+ "generated_at": "2026-12-25 09:07",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -12,7 +12,7 @@
     "orders": 0,
     "pay_uv": 0,
     "refund": 0,
-    "click_uv": 9,
+    "click_uv": 10,
     "aov": null
    },
    "yesterday": {
@@ -33,7 +33,7 @@
     "orders": 0,
     "pay_uv": 0,
     "refund": 0,
-    "click_uv": 14,
+    "click_uv": 18,
     "aov": null
    },
    "yesterday": {
@@ -78,12 +78,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
+    "gmv": 3086,
+    "orders": 2,
+    "pay_uv": 2,
     "refund": 0,
-    "click_uv": 7,
-    "aov": null
+    "click_uv": 17,
+    "aov": 1543
    },
    "yesterday": {
     "gmv": 14620,
@@ -92,19 +92,26 @@
     "refund": 4359,
     "click_uv": 138
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "09",
+     "gmv": 3086,
+     "orders": 2,
+     "refund": 0
+    }
+   ]
   },
   "aole": {
    "label": "奥莱",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 1158,
-    "orders": 2,
-    "pay_uv": 2,
-    "refund": 0,
-    "click_uv": 46,
-    "aov": 579
+    "gmv": 2037,
+    "orders": 3,
+    "pay_uv": 3,
+    "refund": 579,
+    "click_uv": 58,
+    "aov": 679
    },
    "yesterday": {
     "gmv": 17467,
@@ -116,8 +123,8 @@
    "hourly": [
     {
      "hour": "08",
-     "gmv": 1158,
-     "orders": 2,
+     "gmv": 2037,
+     "orders": 3,
      "refund": 579
     }
    ]
