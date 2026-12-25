@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 09:26",
+ "generated_at": "2026-12-25 09:45",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,12 +8,12 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 113.89,
-    "mktg_cost": 113.89,
+    "cost": 166.23,
+    "mktg_cost": 166.23,
     "net_gmv": 3136,
     "net_orders": 2,
-    "roi": 27.54,
-    "order_cost": 56.95,
+    "roi": 18.87,
+    "order_cost": 83.12,
     "refund_1h": 0
    }
   },
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 55.1,
-    "mktg_cost": 55.1,
-    "net_gmv": 2554,
-    "net_orders": 6,
-    "roi": 46.35,
-    "order_cost": 9.18,
-    "refund_1h": 0
+    "cost": null,
+    "mktg_cost": null,
+    "net_gmv": null,
+    "net_orders": null,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": null
    }
   },
   "yuxiang": {
@@ -38,12 +38,12 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 19.29,
-    "mktg_cost": 19.29,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": 0,
-    "order_cost": null,
+    "cost": 46.53,
+    "mktg_cost": 46.53,
+    "net_gmv": 2574,
+    "net_orders": 2,
+    "roi": 55.32,
+    "order_cost": 23.27,
     "refund_1h": 0
    }
   },
@@ -53,13 +53,13 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 0,
-    "mktg_cost": 0,
-    "net_gmv": 2931,
-    "net_orders": 10,
+    "cost": null,
+    "mktg_cost": null,
+    "net_gmv": null,
+    "net_orders": null,
     "roi": null,
     "order_cost": null,
-    "refund_1h": 4274
+    "refund_1h": null
    }
   },
   "jingxuan": {
@@ -68,12 +68,12 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 176.07,
-    "mktg_cost": 188.13,
+    "cost": 196.44,
+    "mktg_cost": 259.11,
     "net_gmv": 6391,
     "net_orders": 3,
-    "roi": 33.97,
-    "order_cost": 58.69,
+    "roi": 24.67,
+    "order_cost": 65.48,
     "refund_1h": 1465
    }
   }
