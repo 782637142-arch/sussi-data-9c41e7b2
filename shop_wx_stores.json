@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 22:12",
+ "generated_at": "2026-12-25 23:04",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -8,12 +8,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
+    "gmv": 1380,
+    "orders": 1,
+    "pay_uv": 1,
     "refund": 0,
-    "click_uv": 58,
-    "aov": null
+    "click_uv": 77,
+    "aov": 1380
    },
    "yesterday": {
     "gmv": 11681,
@@ -22,19 +22,26 @@
     "refund": 3111,
     "click_uv": 119
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "22",
+     "gmv": 1380,
+     "orders": 1,
+     "refund": 0
+    }
+   ]
   },
   "jingxuan": {
    "label": "精选店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
+    "gmv": 1130,
+    "orders": 1,
+    "pay_uv": 1,
     "refund": 0,
-    "click_uv": 99,
-    "aov": null
+    "click_uv": 114,
+    "aov": 1130
    },
    "yesterday": {
     "gmv": 9075,
@@ -43,7 +50,14 @@
     "refund": 1465,
     "click_uv": 129
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "22",
+     "gmv": 1130,
+     "orders": 1,
+     "refund": 0
+    }
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -54,7 +68,7 @@
     "orders": 5,
     "pay_uv": 4,
     "refund": 0,
-    "click_uv": 75,
+    "click_uv": 79,
     "aov": 1409
    },
    "yesterday": {
@@ -106,7 +120,7 @@
     "orders": 8,
     "pay_uv": 6,
     "refund": 5064,
-    "click_uv": 119,
+    "click_uv": 120,
     "aov": 1353
    },
    "yesterday": {
@@ -142,12 +156,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 13836,
-    "orders": 31,
-    "pay_uv": 23,
+    "gmv": 14147,
+    "orders": 32,
+    "pay_uv": 24,
     "refund": 3778,
-    "click_uv": 193,
-    "aov": 446.32
+    "click_uv": 197,
+    "aov": 442.09
    },
    "yesterday": {
     "gmv": 17467,
@@ -202,6 +216,12 @@
     {
      "hour": "18",
      "gmv": 179,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "22",
+     "gmv": 311,
      "orders": 1,
      "refund": 0
     }
