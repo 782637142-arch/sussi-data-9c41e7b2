@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 10:23",
+ "generated_at": "2026-12-25 10:42",
  "source": "抖店后台 · 今日经营数据（本机会话取数）",
  "shop": "SUSSI古色官方旗舰店",
  "today": {
@@ -13,13 +13,13 @@
   "aov": 0,
   "settled": 0,
   "refund_pay_time": 0,
-  "cost": 1449.23,
-  "cost_trend": 2.83,
-  "ad_cost": 107.78,
-  "ad_cost_trend": 84.82,
+  "cost": 1488.36,
+  "cost_trend": 0.21,
+  "ad_cost": 146.91,
+  "ad_cost_trend": 79.3,
   "ad_ratio": null,
-  "exposure_uv": 1152,
-  "click_uv": 72,
+  "exposure_uv": 1243,
+  "click_uv": 78,
   "pay_uv": 0,
   "roi": null
  },
