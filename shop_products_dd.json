@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-25 20:18",
+ "generated_at": "2026-12-25 20:47",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 274,
  "pages": 3,
  "count": 8,
  "items": [
+  {
+   "name": "SUSSI/古色冬季穿搭黑色薄款时尚毛领收腰中长款轻薄羽绒服女款",
+   "id": "3709986419637354762",
+   "sku": "91AW4120400",
+   "price": 2412,
+   "stock": 2412,
+   "sales": 128,
+   "sell_src": "header",
+   "sell_head": "总销量",
+   "score": 95,
+   "on_shelf_at": "2026/12/25",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_143e3ca4724759628f96d1605bca71e1_sx_392591_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色冬季穿搭中国风刺绣丝绒花鸟刺绣鱼尾裙气质女士直筒裙",
    "id": "3858569432645370029",
@@ -31,7 +45,7 @@
    "score": 100,
    "on_shelf_at": "2026/12/25",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色复古赫本风千鸟格粗纺羊毛收腰大摆长款蕾丝拼接大衣女",
@@ -46,20 +60,6 @@
    "on_shelf_at": "2026/12/25",
    "status": "售卖中",
    "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_6087320e00211fb9c0ce04284531ec16_sx_825261_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色冬季穿搭黑色薄款时尚毛领收腰中长款轻薄羽绒服女款",
-   "id": "3709986419637354762",
-   "sku": "91AW4120400",
-   "price": 2412,
-   "stock": 2412,
-   "sales": 128,
-   "sell_src": "header",
-   "sell_head": "总销量",
-   "score": 95,
-   "on_shelf_at": "2026/12/25",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_143e3ca4724759628f96d1605bca71e1_sx_392591_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色冬黑色狐狸毛立领拉链设计感小众中长款高端大衣加绒",
@@ -87,7 +87,7 @@
    "score": 87,
    "on_shelf_at": "2026/12/25",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_17f77b57ea2d5b16428d6740be22fb2e_sx_39674_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_17f77b57ea2d5b16428d6740be22fb2e_sx_39674_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋冬款黑色百搭针织毛衣女装舒适小众不撞款轻奢上衣",
@@ -115,7 +115,7 @@
    "score": 94,
    "on_shelf_at": "2026/12/25",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5728f9f2838acd1eedec4eb607bc468a_sx_222997_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5728f9f2838acd1eedec4eb607bc468a_sx_222997_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
