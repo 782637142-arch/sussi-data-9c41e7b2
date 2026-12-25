@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 18:46",
+ "generated_at": "2026-12-25 19:07",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -15,7 +15,9 @@
     "roi": 18.92,
     "order_cost": 75.55,
     "refund_1h": 5047
-   }
+   },
+   "today_stale_at": "2026-12-25T11:06:13.449Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -38,8 +40,8 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 277.25,
-    "mktg_cost": 277.25,
+    "cost": 277.29,
+    "mktg_cost": 277.29,
     "net_gmv": 10531,
     "net_orders": 7,
     "roi": 37.98,
@@ -75,8 +77,13 @@
     "roi": 22.57,
     "order_cost": 67.97,
     "refund_1h": 1465
-   }
+   },
+   "today_stale_at": "2026-12-25T11:07:30.563Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   }
  },
- "errors": {}
+ "errors": {
+  "official": "empty-extract：页面未读到指标，已保留旧值",
+  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+ }
 }
