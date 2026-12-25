@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 18:58",
+ "generated_at": "2026-12-25 19:18",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,14 +16,14 @@
     "aov": 1413.33,
     "settled": 2380,
     "refund_pay_time": 680,
-    "refund_time": 26800,
+    "refund_time": 29900,
     "refund_orders_pay": 1,
-    "refund_orders_time": 17,
-    "cost": 2306.46,
-    "ad_cost": 252.26,
+    "refund_orders_time": 20,
+    "cost": 2306.55,
+    "ad_cost": 252.35,
     "ad_ratio": 10.6,
-    "exposure_uv": 2225,
-    "click_uv": 140,
+    "exposure_uv": 2259,
+    "click_uv": 145,
     "pay_uv": 2,
     "roi": 1.33
    },
@@ -45,9 +45,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "页面未渲染经营指标"
+   ]
   },
   "aole": {
    "label": "奥莱店",
@@ -63,14 +61,14 @@
     "aov": 767.57,
     "settled": 14300,
     "refund_pay_time": 4405,
-    "refund_time": 11000,
+    "refund_time": 11400,
     "refund_orders_pay": 9,
-    "refund_orders_time": 20,
+    "refund_orders_time": 22,
     "cost": 1219.15,
     "ad_cost": 226.4,
     "ad_ratio": 1.58,
-    "exposure_uv": 2597,
-    "click_uv": 388,
+    "exposure_uv": 2621,
+    "click_uv": 390,
     "pay_uv": 24,
     "roi": 15.42
    },
@@ -108,13 +106,13 @@
     "aov": 1960.36,
     "settled": 10500,
     "refund_pay_time": 5151.88,
-    "refund_time": 8346.88,
+    "refund_time": 10700,
     "refund_orders_pay": 2,
-    "refund_orders_time": 4,
-    "cost": 1350.51,
-    "ad_cost": 251.56,
+    "refund_orders_time": 5,
+    "cost": 1350.55,
+    "ad_cost": 251.6,
     "ad_ratio": 2.39,
-    "exposure_uv": 1561,
+    "exposure_uv": 1569,
     "click_uv": 256,
     "pay_uv": 8,
     "roi": 12.07
@@ -151,18 +149,18 @@
     "orders_dir": "down",
     "pay_amount": 51200,
     "aov": 2225.35,
-    "settled": 12200,
-    "refund_pay_time": 38800,
-    "refund_time": 46900,
-    "refund_orders_pay": 19,
-    "refund_orders_time": 23,
-    "cost": 11700,
+    "settled": 7679,
+    "refund_pay_time": 43000,
+    "refund_time": 53800,
+    "refund_orders_pay": 21,
+    "refund_orders_time": 27,
+    "cost": 12100,
     "ad_cost": 556.92,
-    "ad_ratio": 4.56,
-    "exposure_uv": 3724,
-    "click_uv": 772,
+    "ad_ratio": 7.25,
+    "exposure_uv": 3771,
+    "click_uv": 782,
     "pay_uv": 23,
-    "roi": 4.69
+    "roi": 4.54
    },
    "raw_titles": [
     "成交金额",
@@ -201,13 +199,13 @@
     "refund_time": 61800,
     "refund_orders_pay": 29,
     "refund_orders_time": 40,
-    "cost": 6178.52,
-    "ad_cost": 178.59,
-    "ad_ratio": 3.6,
-    "exposure_uv": 3725,
-    "click_uv": 244,
+    "cost": 6179.77,
+    "ad_cost": 179.84,
+    "ad_ratio": 3.63,
+    "exposure_uv": 3775,
+    "click_uv": 245,
     "pay_uv": 30,
-    "roi": 9.44
+    "roi": 9.43
    },
    "raw_titles": [
     "成交金额",
@@ -230,7 +228,5 @@
    ]
   }
  },
- "errors": {
-  "official": "页面未渲染经营指标"
- }
+ "errors": {}
 }
