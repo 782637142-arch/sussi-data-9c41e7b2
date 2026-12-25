@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 23:56",
+ "generated_at": "2026-12-26 00:13",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -29,7 +29,9 @@
      "orders": 1,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9231"
   },
   "jingxuan": {
    "label": "精选店",
@@ -63,7 +65,9 @@
      "orders": 3,
      "refund": 2321
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9234"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -115,7 +119,9 @@
      "orders": 1,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9232"
   },
   "chuanda": {
    "label": "穿搭店",
@@ -155,7 +161,9 @@
      "orders": 2,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9233"
   },
   "aole": {
    "label": "奥莱",
@@ -237,6 +245,10 @@
   }
  },
  "errors": {
+  "official": "connect ECONNREFUSED 127.0.0.1:9231",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234",
+  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
   "aole": "connect ECONNREFUSED 127.0.0.1:9222"
  }
 }
