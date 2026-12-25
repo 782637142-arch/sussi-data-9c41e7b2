@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-25 20:25",
+ "generated_at": "2026-12-25 20:54",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-25 20:23",
+   "generated_at": "2026-12-25 20:52",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
-    "gmv": 0,
-    "pay": 0,
+    "gmv": 2412,
+    "pay": 2412,
     "refund": 0,
-    "coupon": 14.71,
+    "coupon": 69.43,
     "live_now": 1
    },
    "last_session": {
@@ -19,7 +19,7 @@
     "start": "2026-12-25 20:04",
     "end": "",
     "duration": "直播中",
-    "pay": 0,
+    "pay": 2412,
     "views": null
    },
    "sessions": [
@@ -29,11 +29,11 @@
      "start": "2026-12-25 20:04",
      "end": "",
      "duration": "",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 14.71,
+     "gmv": 2412,
+     "pay": 2412,
+     "coupon": 69.43,
      "refund": 0,
-     "coupon_rate": 44.77
+     "coupon_rate": 39.86
     }
    ],
    "slots": {
@@ -73,10 +73,10 @@
      "start": "2026-12-25 20:04",
      "end": "",
      "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
+     "gmv": 2412,
+     "pay": 2412,
      "refund": 0,
-     "coupon": 14.71,
+     "coupon": 69.43,
      "list": [
       {
        "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
@@ -85,10 +85,10 @@
        "end": "",
        "duration": "",
        "minutes": 0,
-       "gmv": 0,
-       "pay": 0,
+       "gmv": 2412,
+       "pay": 2412,
        "refund": 0,
-       "coupon": 14.71,
+       "coupon": 69.43,
        "parts": 1
       }
      ]
@@ -97,7 +97,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-25 20:24",
+   "generated_at": "2026-12-25 20:53",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -215,7 +215,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-25 20:24",
+   "generated_at": "2026-12-25 20:53",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -308,7 +308,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-25 20:24",
+   "generated_at": "2026-12-25 20:53",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
@@ -452,22 +452,22 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-25 20:25",
+   "generated_at": "2026-12-25 20:54",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 2,
-    "gmv": 7856,
-    "pay": 7596,
+    "sessions": 3,
+    "gmv": 9077,
+    "pay": 8817,
     "refund": 3898,
-    "coupon": 249.44,
-    "live_now": 0
+    "coupon": 295.24,
+    "live_now": 1
    },
    "last_session": {
     "title": "把一件中华文化底蕴穿在身上~",
-    "start": "2026-12-25 08:52",
-    "end": "2026-12-25 10:27",
-    "duration": "1小时35分2秒",
-    "pay": 6131,
+    "start": "2026-12-25 20:19",
+    "end": "",
+    "duration": "直播中",
+    "pay": 1221,
     "views": null
    },
    "sessions": [
@@ -494,6 +494,18 @@
      "coupon": 119.13,
      "refund": 1465,
      "coupon_rate": 24.24
+    },
+    {
+     "title": "把一件中华文化底蕴穿在身上~",
+     "account": "古色精选",
+     "start": "2026-12-25 20:19",
+     "end": "",
+     "duration": "",
+     "gmv": 1221,
+     "pay": 1221,
+     "coupon": 45.8,
+     "refund": 0,
+     "coupon_rate": 33.59
     }
    ],
    "slots": {
@@ -542,16 +554,30 @@
     "late": {
      "label": "晚场",
      "range": "18:00-02:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
+     "sessions": 1,
+     "live_now": 1,
+     "start": "2026-12-25 20:19",
+     "end": "",
      "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
+     "gmv": 1221,
+     "pay": 1221,
      "refund": 0,
-     "coupon": 0,
-     "list": []
+     "coupon": 45.8,
+     "list": [
+      {
+       "title": "把一件中华文化底蕴穿在身上~",
+       "account": "古色精选",
+       "start": "2026-12-25 20:19",
+       "end": "",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 1221,
+       "pay": 1221,
+       "refund": 0,
+       "coupon": 45.8,
+       "parts": 1
+      }
+     ]
     }
    }
   }
