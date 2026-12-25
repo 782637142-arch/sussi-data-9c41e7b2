@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 23:55",
+ "generated_at": "2026-12-26 00:12",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -89,10 +89,10 @@
   }
  },
  "errors": {
-  "official": "empty-extract：页面未读到指标，已保留旧值",
+  "official": "connect ECONNREFUSED 127.0.0.1:9231",
   "aole": "connect ECONNREFUSED 127.0.0.1:9222",
-  "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
  }
 }
