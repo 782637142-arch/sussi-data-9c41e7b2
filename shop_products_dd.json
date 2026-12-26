@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26 13:39",
+ "generated_at": "2026-12-26 14:39",
  "source": "抖店后台 · 商品管理（本机会话取数）",
- "onsale_total": 273,
+ "onsale_total": 272,
  "pages": 3,
  "count": 8,
  "items": [
@@ -31,7 +31,7 @@
    "score": 98,
    "on_shelf_at": "2026/12/26",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ba09b71467c45581bc2c2103483fe09a_sx_297658_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ba09b71467c45581bc2c2103483fe09a_sx_297658_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋季穿搭“星夜雅韵”厚款秋冬小香风气质百搭修身外套",
@@ -59,21 +59,7 @@
    "score": 96,
    "on_shelf_at": "2026/12/26",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_950fad9cd723d7de847a87157b6e93f5_sx_321238_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "古色SUSSI【官店】\"橙郁香影\"黑色百搭刺绣双排扣毛呢长款外套大衣",
-   "id": "3860022379287806167",
-   "sku": "18AW4148500",
-   "price": 1512,
-   "stock": 1512,
-   "sales": 30,
-   "sell_src": "header",
-   "sell_head": "总销量",
-   "score": 94,
-   "on_shelf_at": "2026/12/25",
-   "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_5728f9f2838acd1eedec4eb607bc468a_sx_222997_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_950fad9cd723d7de847a87157b6e93f5_sx_321238_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色冬季穿搭黑色薄款时尚毛领收腰中长款轻薄羽绒服女款",
@@ -115,7 +101,21 @@
    "score": 100,
    "on_shelf_at": "2026/12/25",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_c9ea2d04a8ba9739e21fc801398b9fd4_sx_116954_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_c9ea2d04a8ba9739e21fc801398b9fd4_sx_116954_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
+  {
+   "name": "SUSSI/古色冬季穿搭鹅绒黑色收腰显瘦通勤风中长款羽绒服女款",
+   "id": "3709985831327498689",
+   "sku": "92AV4146350，8204Y6350",
+   "price": 2329,
+   "stock": 2329,
+   "sales": 23,
+   "sell_src": "header",
+   "sell_head": "总销量",
+   "score": 100,
+   "on_shelf_at": "2026/12/25",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
