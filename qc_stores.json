@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 20:02",
+ "generated_at": "2026-12-26 20:34",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,16 +8,14 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 734.38,
-    "mktg_cost": 734.38,
+    "cost": 820.88,
+    "mktg_cost": 820.88,
     "net_gmv": 12477,
     "net_orders": 6,
-    "roi": 16.99,
-    "order_cost": 122.4,
+    "roi": 15.2,
+    "order_cost": 136.81,
     "refund_1h": 7384
-   },
-   "today_stale_at": "2026-12-26T09:22:45.440Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -42,16 +40,14 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 274.99,
-    "mktg_cost": 274.99,
+    "cost": 275,
+    "mktg_cost": 275,
     "net_gmv": 2882,
     "net_orders": 2,
     "roi": 10.48,
     "order_cost": 137.5,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-26T12:01:22.176Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
@@ -66,9 +62,7 @@
     "roi": null,
     "order_cost": null,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-26T12:01:54.927Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -76,23 +70,17 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 375.26,
-    "mktg_cost": 487.52,
-    "net_gmv": 8909,
-    "net_orders": 7,
-    "roi": 18.27,
-    "order_cost": 53.61,
+    "cost": 392.46,
+    "mktg_cost": 504.72,
+    "net_gmv": 10124.44,
+    "net_orders": 8,
+    "roi": 20.06,
+    "order_cost": 49.06,
     "refund_1h": 7374
-   },
-   "today_stale_at": "2026-12-26T12:02:26.462Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   }
  },
  "errors": {
-  "official": "empty-extract：页面未读到指标，已保留旧值",
-  "aole": "empty-extract：页面未读到指标，已保留旧值",
-  "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "aole": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
