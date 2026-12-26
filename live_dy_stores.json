@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26 16:27",
+ "generated_at": "2026-12-26 17:14",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-26 16:23",
+   "generated_at": "2026-12-26 17:10",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -63,7 +63,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-26 16:24",
+   "generated_at": "2026-12-26 17:11",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -165,11 +165,173 @@
      "list": []
     }
    }
+  },
+  "yuxiang": {
+   "shop": null,
+   "generated_at": "2026-12-26 17:12",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 2,
+    "gmv": 2882,
+    "pay": 2882,
+    "refund": 2882,
+    "coupon": 0,
+    "live_now": 0
+   },
+   "last_session": {
+    "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+    "start": "2026-12-26 10:07",
+    "end": "2026-12-26 12:41",
+    "duration": "2小时34分7秒",
+    "pay": 2882,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+     "account": "SUSSI古色女装旗舰店官方号",
+     "start": "2026-12-26 10:07",
+     "end": "2026-12-26 12:41",
+     "duration": "2小时34分7秒",
+     "gmv": 2882,
+     "pay": 2882,
+     "coupon": 0,
+     "refund": 2882,
+     "coupon_rate": 36.64
+    },
+    {
+     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+     "account": "SUSSI古色女装旗舰店官方号",
+     "start": "2026-12-26 08:52",
+     "end": "2026-12-26 09:50",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": 0,
+     "coupon_rate": 36.27
+    }
+   ],
+   "slots": {
+    "early": {
+     "label": "早场",
+     "range": "07:00-13:00",
+     "sessions": 1,
+     "live_now": 0,
+     "start": "2026-12-26 08:52",
+     "end": "2026-12-26 12:41",
+     "minutes": 154,
+     "gmv": 2882,
+     "pay": 2882,
+     "refund": 2882,
+     "coupon": 0,
+     "list": [
+      {
+       "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+       "account": "SUSSI古色女装旗舰店官方号",
+       "start": "2026-12-26 08:52",
+       "end": "2026-12-26 12:41",
+       "duration": "",
+       "minutes": 154,
+       "gmv": 2882,
+       "pay": 2882,
+       "refund": 2882,
+       "coupon": 0,
+       "parts": 2
+      }
+     ]
+    },
+    "mid": {
+     "label": "中场",
+     "range": "13:00-18:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "late": {
+     "label": "晚场",
+     "range": "18:00-02:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    }
+   }
+  },
+  "chuanda": {
+   "shop": "古色女装旗舰店",
+   "generated_at": "2026-12-26 17:13",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 0,
+    "gmv": 0,
+    "pay": 0,
+    "refund": 0,
+    "coupon": 0,
+    "live_now": 0
+   },
+   "last_session": null,
+   "sessions": [],
+   "slots": {
+    "early": {
+     "label": "早场",
+     "range": "07:00-13:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "mid": {
+     "label": "中场",
+     "range": "13:00-18:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "late": {
+     "label": "晚场",
+     "range": "18:00-02:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    }
+   }
   }
  },
  "errors": {
-  "yuxiang": "罗盘页面无数据（未登录或加载失败）",
-  "chuanda": "单店超时 75s",
-  "jingxuan": "罗盘页面无数据（未登录或加载失败）"
+  "jingxuan": "单店超时 75s"
  }
 }
