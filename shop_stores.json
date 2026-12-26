@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 16:15",
+ "generated_at": "2026-12-26 17:14",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,13 +19,13 @@
     "refund_time": 14200,
     "refund_orders_pay": 0,
     "refund_orders_time": 12,
-    "cost": 227.89,
-    "ad_cost": 98.34,
-    "ad_ratio": 3.8,
-    "exposure_uv": 1111,
-    "click_uv": 65,
+    "cost": 255.76,
+    "ad_cost": 126.21,
+    "ad_ratio": 4.87,
+    "exposure_uv": 1292,
+    "click_uv": 83,
     "pay_uv": 2,
-    "roi": 11.37
+    "roi": 10.13
    },
    "raw_titles": [
     "成交金额",
@@ -51,26 +51,26 @@
    "label": "奥莱店",
    "shop": "古色服饰服装专卖店",
    "today": {
-    "gmv": 13500,
-    "gmv_trend": 29.82,
+    "gmv": 14800,
+    "gmv_trend": 22.91,
     "gmv_dir": "down",
-    "orders": 27,
-    "orders_trend": 37.21,
+    "orders": 28,
+    "orders_trend": 34.88,
     "orders_dir": "down",
-    "pay_amount": 13100,
-    "aov": 725.94,
-    "settled": 9464,
+    "pay_amount": 14300,
+    "aov": 753.52,
+    "settled": 10800,
     "refund_pay_time": 3868,
-    "refund_time": 4067,
+    "refund_time": 4935,
     "refund_orders_pay": 6,
-    "refund_orders_time": 7,
-    "cost": 934.98,
+    "refund_orders_time": 10,
+    "cost": 1001.48,
     "ad_cost": 190.08,
-    "ad_ratio": 2.01,
-    "exposure_uv": 2029,
-    "click_uv": 326,
-    "pay_uv": 18,
-    "roi": 14.44
+    "ad_ratio": 1.76,
+    "exposure_uv": 2330,
+    "click_uv": 351,
+    "pay_uv": 19,
+    "roi": 14.78
    },
    "raw_titles": [
     "成交金额",
@@ -90,9 +90,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "页面未渲染经营指标"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -159,8 +157,8 @@
     "cost": 1667.89,
     "ad_cost": 409.84,
     "ad_ratio": 2.39,
-    "exposure_uv": 1798,
-    "click_uv": 256,
+    "exposure_uv": 1817,
+    "click_uv": 258,
     "pay_uv": 10,
     "roi": 11.57
    },
@@ -201,11 +199,11 @@
     "refund_time": 31800,
     "refund_orders_pay": 12,
     "refund_orders_time": 23,
-    "cost": 2160.65,
-    "ad_cost": 239.51,
+    "cost": 2160.68,
+    "ad_cost": 239.54,
     "ad_ratio": 3.67,
-    "exposure_uv": 2393,
-    "click_uv": 220,
+    "exposure_uv": 2404,
+    "click_uv": 221,
     "pay_uv": 12,
     "roi": 9.95
    },
@@ -230,7 +228,5 @@
    ]
   }
  },
- "errors": {
-  "aole": "页面未渲染经营指标"
- }
+ "errors": {}
 }
