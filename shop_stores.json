@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-26 11:15",
+ "generated_at": "2026-12-26 11:26",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
    "label": "官方店",
    "shop": "SUSSI古色官方旗舰店",
    "today": {
-    "gmv": 17200,
-    "gmv_trend": 32.65,
+    "gmv": 1079,
+    "gmv_trend": 93.74,
     "gmv_dir": "down",
-    "orders": 12,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 17000,
-    "aov": 1887.85,
-    "settled": 12100,
-    "refund_pay_time": 5091,
-    "refund_time": 34300,
-    "refund_orders_pay": 3,
-    "refund_orders_time": 22,
-    "cost": 3302.73,
-    "ad_cost": 540.33,
-    "ad_ratio": 4.45,
-    "exposure_uv": 3570,
-    "click_uv": 329,
-    "pay_uv": 9,
-    "roi": 5.21
+    "orders": 1,
+    "orders_trend": 91.67,
+    "orders_dir": "down",
+    "pay_amount": 1079,
+    "aov": 1079,
+    "settled": 1079,
+    "refund_pay_time": 0,
+    "refund_time": 8767,
+    "refund_orders_pay": 0,
+    "refund_orders_time": 6,
+    "cost": 86.43,
+    "ad_cost": 32.48,
+    "ad_ratio": 3.01,
+    "exposure_uv": 581,
+    "click_uv": 33,
+    "pay_uv": 1,
+    "roi": 12.48
    },
    "raw_titles": [
     "成交金额",
@@ -45,9 +45,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9231"
+   ]
   },
   "aole": {
    "label": "奥莱店",
@@ -69,8 +67,8 @@
     "cost": 1240.05,
     "ad_cost": 226.4,
     "ad_ratio": 1.54,
-    "exposure_uv": 3092,
-    "click_uv": 420,
+    "exposure_uv": 3114,
+    "click_uv": 421,
     "pay_uv": 24,
     "roi": 15.48
    },
@@ -92,34 +90,32 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9222"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 16300,
-    "gmv_trend": 171.19,
-    "gmv_dir": "up",
-    "orders": 9,
-    "orders_trend": 125,
-    "orders_dir": "up",
-    "pay_amount": 15700,
-    "aov": 1960.36,
-    "settled": 10500,
-    "refund_pay_time": 5151.88,
-    "refund_time": 10700,
-    "refund_orders_pay": 2,
-    "refund_orders_time": 5,
-    "cost": 1924.64,
-    "ad_cost": 253.29,
-    "ad_ratio": 2.41,
-    "exposure_uv": 1728,
-    "click_uv": 276,
-    "pay_uv": 8,
-    "roi": 8.47
+    "gmv": 0,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
+    "orders": 0,
+    "orders_trend": null,
+    "orders_dir": null,
+    "pay_amount": 0,
+    "aov": 0,
+    "settled": 0,
+    "refund_pay_time": 0,
+    "refund_time": 1419,
+    "refund_orders_pay": 0,
+    "refund_orders_time": 1,
+    "cost": 48.67,
+    "ad_cost": 48.67,
+    "ad_ratio": null,
+    "exposure_uv": 721,
+    "click_uv": 96,
+    "pay_uv": 0,
+    "roi": null
    },
    "raw_titles": [
     "成交金额",
@@ -139,9 +135,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9232"
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
@@ -239,9 +233,6 @@
   }
  },
  "errors": {
-  "official": "connect ECONNREFUSED 127.0.0.1:9231",
-  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
-  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
   "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
   "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
  }
