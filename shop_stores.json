@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 03:57",
+ "generated_at": "2026-12-27 04:18",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,7 +22,7 @@
     "cost": 4.64,
     "ad_cost": 4.64,
     "ad_ratio": null,
-    "exposure_uv": 151,
+    "exposure_uv": 153,
     "click_uv": 8,
     "pay_uv": 0,
     "roi": null
@@ -97,8 +97,8 @@
    "shop": "SUSSI古色女装旗舰店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -112,8 +112,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 35,
-    "click_uv": 6,
+    "exposure_uv": 49,
+    "click_uv": 7,
     "pay_uv": 0,
     "roi": null
    },
@@ -142,8 +142,8 @@
    "shop": "古色女装旗舰店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -154,11 +154,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0,
+    "cost": 293.1,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 84,
-    "click_uv": 5,
+    "exposure_uv": 127,
+    "click_uv": 9,
     "pay_uv": 0,
     "roi": null
    },
