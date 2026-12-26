@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 21:10",
+ "generated_at": "2026-12-26 22:00",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -45,7 +45,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9231"
   },
   "aole": {
    "label": "奥莱店",
@@ -90,7 +92,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9222"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -135,7 +139,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9232"
   },
   "chuanda": {
    "label": "穿搭店",
@@ -180,7 +186,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9233"
   },
   "jingxuan": {
    "label": "精选店",
@@ -225,8 +233,16 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9234"
   }
  },
- "errors": {}
+ "errors": {
+  "official": "connect ECONNREFUSED 127.0.0.1:9231",
+  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
+  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
+ }
 }
