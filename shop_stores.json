@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-26 22:00",
+ "generated_at": "2026-12-26 22:18",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
    "label": "官方店",
    "shop": "SUSSI古色官方旗舰店",
    "today": {
-    "gmv": 2591,
-    "gmv_trend": 84.96,
+    "gmv": 9133,
+    "gmv_trend": 46.98,
     "gmv_dir": "down",
-    "orders": 2,
-    "orders_trend": 83.33,
+    "orders": 5,
+    "orders_trend": 58.33,
     "orders_dir": "down",
-    "pay_amount": 2416.73,
-    "aov": 1208.36,
-    "settled": 2591,
+    "pay_amount": 8958.73,
+    "aov": 1791.74,
+    "settled": 9133,
     "refund_pay_time": 0,
     "refund_time": 22600,
     "refund_orders_pay": 0,
     "refund_orders_time": 18,
-    "cost": 307.32,
-    "ad_cost": 177.77,
-    "ad_ratio": 6.86,
-    "exposure_uv": 2093,
-    "click_uv": 149,
-    "pay_uv": 2,
-    "roi": 8.43
+    "cost": 883.46,
+    "ad_cost": 426.81,
+    "ad_ratio": 4.67,
+    "exposure_uv": 2588,
+    "click_uv": 234,
+    "pay_uv": 5,
+    "roi": 10.34
    },
    "raw_titles": [
     "成交金额",
@@ -45,9 +45,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9231"
+   ]
   },
   "aole": {
    "label": "奥莱店",
@@ -69,8 +67,8 @@
     "cost": 1053.48,
     "ad_cost": 190.08,
     "ad_ratio": 1.61,
-    "exposure_uv": 2707,
-    "click_uv": 382,
+    "exposure_uv": 2905,
+    "click_uv": 395,
     "pay_uv": 21,
     "roi": 15.09
    },
@@ -92,9 +90,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9222"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -113,13 +109,13 @@
     "refund_time": 1419,
     "refund_orders_pay": 0,
     "refund_orders_time": 1,
-    "cost": 316.85,
-    "ad_cost": 172.75,
-    "ad_ratio": 5.99,
-    "exposure_uv": 1175,
-    "click_uv": 178,
+    "cost": 317.07,
+    "ad_cost": 172.97,
+    "ad_ratio": 6,
+    "exposure_uv": 1217,
+    "click_uv": 182,
     "pay_uv": 2,
-    "roi": 9.1
+    "roi": 9.09
    },
    "raw_titles": [
     "成交金额",
@@ -139,9 +135,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9232"
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
@@ -163,8 +157,8 @@
     "cost": 2584.5,
     "ad_cost": 434.2,
     "ad_ratio": 2.41,
-    "exposure_uv": 2433,
-    "click_uv": 338,
+    "exposure_uv": 2530,
+    "click_uv": 347,
     "pay_uv": 13,
     "roi": 9.83
    },
@@ -186,34 +180,32 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9233"
+   ]
   },
   "jingxuan": {
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 23900,
-    "gmv_trend": 81.37,
+    "gmv": 27600,
+    "gmv_trend": 78.46,
     "gmv_dir": "down",
-    "orders": 19,
-    "orders_trend": 76.54,
+    "orders": 22,
+    "orders_trend": 72.84,
     "orders_dir": "down",
-    "pay_amount": 22500,
-    "aov": 1733.25,
-    "settled": 7742.44,
-    "refund_pay_time": 14900,
-    "refund_time": 35800,
-    "refund_orders_pay": 13,
-    "refund_orders_time": 26,
-    "cost": 2350.64,
-    "ad_cost": 257.94,
-    "ad_ratio": 3.33,
-    "exposure_uv": 3438,
-    "click_uv": 292,
-    "pay_uv": 13,
-    "roi": 10.17
+    "pay_amount": 26100,
+    "aov": 1740.48,
+    "settled": 10200,
+    "refund_pay_time": 16100,
+    "refund_time": 37000,
+    "refund_orders_pay": 14,
+    "refund_orders_time": 27,
+    "cost": 2745.98,
+    "ad_cost": 298.47,
+    "ad_ratio": 2.91,
+    "exposure_uv": 4247,
+    "click_uv": 407,
+    "pay_uv": 15,
+    "roi": 10.05
    },
    "raw_titles": [
     "成交金额",
@@ -233,16 +225,8 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9234"
+   ]
   }
  },
- "errors": {
-  "official": "connect ECONNREFUSED 127.0.0.1:9231",
-  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
-  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
-  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
-  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
- }
+ "errors": {}
 }
