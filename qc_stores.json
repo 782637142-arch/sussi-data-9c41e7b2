@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 12:56",
+ "generated_at": "2026-12-26 13:20",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,16 +8,14 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 389.09,
-    "mktg_cost": 389.09,
+    "cost": 405.06,
+    "mktg_cost": 405.06,
     "net_gmv": 11609,
     "net_orders": 5,
-    "roi": 29.84,
-    "order_cost": 77.82,
+    "roi": 28.66,
+    "order_cost": 81.01,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-26T04:55:55.770Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -32,7 +30,9 @@
     "roi": 37.88,
     "order_cost": 12.02,
     "refund_1h": 1052
-   }
+   },
+   "today_stale_at": "2026-12-26T05:19:06.112Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -81,12 +81,15 @@
     "roi": 18.9,
     "order_cost": 51.29,
     "refund_1h": 6332
-   }
+   },
+   "today_stale_at": "2026-12-26T05:20:43.606Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   }
  },
  "errors": {
-  "official": "empty-extract：页面未读到指标，已保留旧值",
+  "aole": "empty-extract：页面未读到指标，已保留旧值",
   "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
+  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
