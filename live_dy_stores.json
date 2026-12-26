@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-26 22:44",
+ "generated_at": "2026-12-26 23:10",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-26 22:43",
+   "generated_at": "2026-12-26 23:08",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
     "gmv": 11700,
     "pay": 11700,
     "refund": 0,
-    "coupon": 327.9,
+    "coupon": 386.09,
     "live_now": 1
    },
    "last_session": {
     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
     "start": "2026-12-26 20:06",
     "end": "",
-    "duration": "2小时36分41秒",
+    "duration": "3小时2分9秒",
     "pay": 11700,
     "views": null
    },
@@ -28,12 +28,12 @@
      "account": "SUSSI古色官方旗舰店",
      "start": "2026-12-26 20:06",
      "end": "",
-     "duration": "2小时36分41秒",
+     "duration": "3小时2分9秒",
      "gmv": 11700,
      "pay": 11700,
-     "coupon": 327.9,
+     "coupon": 386.09,
      "refund": 0,
-     "coupon_rate": 45.62
+     "coupon_rate": 47.03
     }
    ],
    "slots": {
@@ -72,23 +72,23 @@
      "live_now": 1,
      "start": "2026-12-26 20:06",
      "end": "",
-     "minutes": 156,
+     "minutes": 182,
      "gmv": 11700,
      "pay": 11700,
      "refund": 0,
-     "coupon": 327.9,
+     "coupon": 386.09,
      "list": [
       {
        "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
        "account": "SUSSI古色官方旗舰店",
        "start": "2026-12-26 20:06",
        "end": "",
-       "duration": "2小时36分41秒",
-       "minutes": 156,
+       "duration": "3小时2分9秒",
+       "minutes": 182,
        "gmv": 11700,
        "pay": 11700,
        "refund": 0,
-       "coupon": 327.9,
+       "coupon": 386.09,
        "parts": 1
       }
      ]
@@ -97,7 +97,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-26 22:43",
+   "generated_at": "2026-12-26 23:08",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -202,7 +202,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-26 22:43",
+   "generated_at": "2026-12-26 23:09",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -307,7 +307,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-26 22:44",
+   "generated_at": "2026-12-26 23:09",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
@@ -451,22 +451,22 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-26 22:44",
+   "generated_at": "2026-12-26 23:10",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
-    "gmv": 21550.44,
-    "pay": 20810.44,
+    "gmv": 25015.44,
+    "pay": 24302.44,
     "refund": 9342.44,
-    "coupon": 548.89,
+    "coupon": 580.73,
     "live_now": 1
    },
    "last_session": {
     "title": "把一件中华文化底蕴穿在身上~",
     "start": "2026-12-26 21:21",
     "end": "",
-    "duration": "1小时23分15秒",
-    "pay": 6375,
+    "duration": "1小时48分27秒",
+    "pay": 9867,
     "views": null
    },
    "sessions": [
@@ -487,12 +487,12 @@
      "account": "古色精选",
      "start": "2026-12-26 21:21",
      "end": "",
-     "duration": "1小时23分15秒",
-     "gmv": 6535,
-     "pay": 6375,
-     "coupon": 149.09,
+     "duration": "1小时48分27秒",
+     "gmv": 10000,
+     "pay": 9867,
+     "coupon": 180.93,
      "refund": 1155,
-     "coupon_rate": 18.12
+     "coupon_rate": 11.71
     },
     {
      "title": "把一件中华文化底蕴穿在身上~",
@@ -557,11 +557,11 @@
      "live_now": 1,
      "start": "2026-12-26 20:09",
      "end": "",
-     "minutes": 83,
-     "gmv": 7750.44,
-     "pay": 7510.44,
+     "minutes": 108,
+     "gmv": 11215.44,
+     "pay": 11002.44,
      "refund": 2290.44,
-     "coupon": 193.46,
+     "coupon": 225.3,
      "list": [
       {
        "title": "把一件中华文化底蕴穿在身上~",
@@ -569,11 +569,11 @@
        "start": "2026-12-26 20:09",
        "end": "",
        "duration": "",
-       "minutes": 83,
-       "gmv": 7750.44,
-       "pay": 7510.44,
+       "minutes": 108,
+       "gmv": 11215.44,
+       "pay": 11002.44,
        "refund": 2290.44,
-       "coupon": 193.46,
+       "coupon": 225.3,
        "parts": 2
       }
      ]
