@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26 14:22",
+ "generated_at": "2026-12-26 14:47",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-26 14:20",
+   "generated_at": "2026-12-26 14:46",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -63,7 +63,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-26 14:20",
+   "generated_at": "2026-12-26 14:46",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -167,8 +167,8 @@
    }
   },
   "yuxiang": {
-   "shop": null,
-   "generated_at": "2026-12-26 14:21",
+   "shop": "SUSSI古色女装旗舰店",
+   "generated_at": "2026-12-26 14:46",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -273,7 +273,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-26 14:22",
+   "generated_at": "2026-12-26 14:47",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -287,7 +287,7 @@
     "title": "古色邀您共赏东西方美学",
     "start": "2026-12-26 13:16",
     "end": "",
-    "duration": "1小时5分43秒",
+    "duration": "1小时30分50秒",
     "pay": 2131,
     "views": null
    },
@@ -309,12 +309,12 @@
      "account": "古色女装旗舰店直播间",
      "start": "2026-12-26 13:16",
      "end": "",
-     "duration": "1小时5分43秒",
+     "duration": "1小时30分50秒",
      "gmv": 2131,
      "pay": 2131,
      "coupon": 0,
      "refund": 2131,
-     "coupon_rate": 30.11
+     "coupon_rate": 32.73
     }
    ],
    "slots": {
@@ -353,7 +353,7 @@
      "live_now": 1,
      "start": "2026-12-26 13:16",
      "end": "",
-     "minutes": 65,
+     "minutes": 90,
      "gmv": 2131,
      "pay": 2131,
      "refund": 2131,
@@ -364,8 +364,8 @@
        "account": "古色女装旗舰店直播间",
        "start": "2026-12-26 13:16",
        "end": "",
-       "duration": "1小时5分43秒",
-       "minutes": 65,
+       "duration": "1小时30分50秒",
+       "minutes": 90,
        "gmv": 2131,
        "pay": 2131,
        "refund": 2131,
@@ -391,8 +391,8 @@
    }
   },
   "jingxuan": {
-   "shop": null,
-   "generated_at": "2026-12-26 14:22",
+   "shop": "SUSSI古色服饰专卖店",
+   "generated_at": "2026-12-26 14:47",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
