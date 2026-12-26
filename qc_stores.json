@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 11:18",
+ "generated_at": "2026-12-26 11:37",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -25,16 +25,14 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 247.78,
-    "mktg_cost": 247.78,
-    "net_gmv": 13074,
-    "net_orders": 29,
-    "roi": 52.76,
-    "order_cost": 8.54,
-    "refund_1h": 3606
-   },
-   "today_stale_at": "2026-12-25T15:37:25.809Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 158.68,
+    "mktg_cost": 158.68,
+    "net_gmv": 6239,
+    "net_orders": 14,
+    "roi": 39.32,
+    "order_cost": 11.33,
+    "refund_1h": 1052
+   }
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -42,16 +40,14 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 278.97,
-    "mktg_cost": 278.97,
-    "net_gmv": 10531,
-    "net_orders": 7,
-    "roi": 37.75,
-    "order_cost": 39.85,
-    "refund_1h": 5724
-   },
-   "today_stale_at": "2026-12-25T15:37:58.500Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 173.57,
+    "mktg_cost": 173.57,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
+   }
   },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
@@ -76,23 +72,18 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 598.77,
-    "mktg_cost": 799.81,
-    "net_gmv": 25709,
-    "net_orders": 18,
-    "roi": 32.14,
-    "order_cost": 33.27,
-    "refund_1h": 6465
-   },
-   "today_stale_at": "2026-12-25T14:59:46.325Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 358.3,
+    "mktg_cost": 470.56,
+    "net_gmv": 10144,
+    "net_orders": 8,
+    "roi": 21.56,
+    "order_cost": 44.79,
+    "refund_1h": 5097
+   }
   }
  },
  "errors": {
-  "official": "connect ECONNREFUSED 127.0.0.1:9231",
-  "aole": "connect ECONNREFUSED 127.0.0.1:9222",
-  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
-  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
-  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234"
+  "official": "empty-extract：页面未读到指标，已保留旧值",
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
