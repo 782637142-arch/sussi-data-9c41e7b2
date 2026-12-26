@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 11:18",
+ "generated_at": "2026-12-26 11:41",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -8,247 +8,194 @@
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 13,
+    "aov": null
+   },
+   "yesterday": {
     "gmv": 1380,
     "orders": 1,
     "pay_uv": 1,
     "refund": 0,
-    "click_uv": 81,
-    "aov": 1380
+    "click_uv": 81
    },
-   "yesterday": {
-    "gmv": 11681,
-    "orders": 7,
-    "pay_uv": 6,
-    "refund": 3111,
-    "click_uv": 119
-   },
-   "hourly": [
-    {
-     "hour": "22",
-     "gmv": 1380,
-     "orders": 1,
-     "refund": 0
-    }
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9231"
+   "hourly": []
   },
   "jingxuan": {
    "label": "精选店",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 6401,
+    "orders": 5,
+    "pay_uv": 4,
+    "refund": 2426,
+    "click_uv": 38,
+    "aov": 1280.2
+   },
+   "yesterday": {
     "gmv": 4573,
     "orders": 4,
     "pay_uv": 3,
     "refund": 2321,
-    "click_uv": 121,
-    "aov": 1143.25
-   },
-   "yesterday": {
-    "gmv": 9075,
-    "orders": 7,
-    "pay_uv": 6,
-    "refund": 1465,
-    "click_uv": 129
+    "click_uv": 120
    },
    "hourly": [
     {
-     "hour": "22",
-     "gmv": 1130,
+     "hour": "08",
+     "gmv": 1191,
      "orders": 1,
      "refund": 0
     },
     {
-     "hour": "23",
-     "gmv": 3443,
-     "orders": 3,
-     "refund": 2321
+     "hour": "09",
+     "gmv": 2740,
+     "orders": 2,
+     "refund": 1191
+    },
+    {
+     "hour": "10",
+     "gmv": 1235,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "11",
+     "gmv": 1235,
+     "orders": 1,
+     "refund": 1235
     }
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9234"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 2881,
+    "orders": 2,
+    "pay_uv": 2,
+    "refund": 1512,
+    "click_uv": 60,
+    "aov": 1440.5
+   },
+   "yesterday": {
     "gmv": 7045,
     "orders": 5,
     "pay_uv": 4,
     "refund": 0,
-    "click_uv": 80,
-    "aov": 1409
-   },
-   "yesterday": {
-    "gmv": 3045,
-    "orders": 1,
-    "pay_uv": 1,
-    "refund": 0,
-    "click_uv": 69
+    "click_uv": 80
    },
    "hourly": [
-    {
-     "hour": "02",
-     "gmv": 680,
-     "orders": 1,
-     "refund": 0
-    },
     {
      "hour": "09",
      "gmv": 1512,
      "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "10",
-     "gmv": 1512,
-     "orders": 1,
-     "refund": 0
+     "refund": 1512
     },
     {
      "hour": "11",
-     "gmv": 2142,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "12",
-     "gmv": 1199,
+     "gmv": 1369,
      "orders": 1,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9232"
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 2084,
+    "orders": 2,
+    "pay_uv": 2,
+    "refund": 1235,
+    "click_uv": 62,
+    "aov": 1042
+   },
+   "yesterday": {
     "gmv": 10824,
     "orders": 8,
     "pay_uv": 6,
     "refund": 5064,
-    "click_uv": 122,
-    "aov": 1353
-   },
-   "yesterday": {
-    "gmv": 14620,
-    "orders": 8,
-    "pay_uv": 5,
-    "refund": 4359,
-    "click_uv": 138
+    "click_uv": 118
    },
    "hourly": [
     {
      "hour": "09",
-     "gmv": 3086,
-     "orders": 2,
-     "refund": 0
+     "gmv": 1235,
+     "orders": 1,
+     "refund": 1235
     },
     {
      "hour": "10",
-     "gmv": 5896,
-     "orders": 4,
-     "refund": 3521
-    },
-    {
-     "hour": "14",
-     "gmv": 1842,
-     "orders": 2,
+     "gmv": 849,
+     "orders": 1,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9233"
+   ]
   },
   "aole": {
    "label": "奥莱",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 10719,
+    "orders": 28,
+    "pay_uv": 21,
+    "refund": 1572,
+    "click_uv": 140,
+    "aov": 382.82
+   },
+   "yesterday": {
     "gmv": 14147,
     "orders": 32,
     "pay_uv": 24,
     "refund": 3778,
-    "click_uv": 198,
-    "aov": 442.09
-   },
-   "yesterday": {
-    "gmv": 17467,
-    "orders": 47,
-    "pay_uv": 34,
-    "refund": 2050,
-    "click_uv": 274
+    "click_uv": 198
    },
    "hourly": [
     {
-     "hour": "08",
-     "gmv": 2037,
-     "orders": 3,
-     "refund": 579
-    },
-    {
-     "hour": "09",
-     "gmv": 2874,
-     "orders": 6,
-     "refund": 0
-    },
-    {
-     "hour": "10",
-     "gmv": 1018,
-     "orders": 2,
-     "refund": 679
-    },
-    {
-     "hour": "11",
-     "gmv": 3869,
-     "orders": 11,
-     "refund": 0
-    },
-    {
-     "hour": "12",
-     "gmv": 2907,
-     "orders": 5,
-     "refund": 2520
-    },
-    {
-     "hour": "13",
-     "gmv": 612,
-     "orders": 2,
-     "refund": 0
-    },
-    {
-     "hour": "16",
-     "gmv": 340,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "18",
+     "hour": "00",
      "gmv": 179,
      "orders": 1,
      "refund": 0
     },
     {
-     "hour": "22",
-     "gmv": 311,
+     "hour": "07",
+     "gmv": 479,
      "orders": 1,
      "refund": 0
+    },
+    {
+     "hour": "08",
+     "gmv": 2049,
+     "orders": 3,
+     "refund": 0
+    },
+    {
+     "hour": "09",
+     "gmv": 537,
+     "orders": 3,
+     "refund": 0
+    },
+    {
+     "hour": "10",
+     "gmv": 2063,
+     "orders": 5,
+     "refund": 1014
+    },
+    {
+     "hour": "11",
+     "gmv": 5412,
+     "orders": 15,
+     "refund": 558
     }
-   ],
-   "stale": true,
-   "reason": "connect ECONNREFUSED 127.0.0.1:9222"
+   ]
   }
  },
- "errors": {
-  "official": "connect ECONNREFUSED 127.0.0.1:9231",
-  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9234",
-  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9232",
-  "chuanda": "connect ECONNREFUSED 127.0.0.1:9233",
-  "aole": "connect ECONNREFUSED 127.0.0.1:9222"
- }
+ "errors": {}
 }
