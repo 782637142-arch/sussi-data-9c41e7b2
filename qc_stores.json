@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 04:27",
+ "generated_at": "2026-12-27 11:38",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -15,7 +15,9 @@
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-27T03:36:56.214Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -30,13 +32,30 @@
     "roi": null,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-27T03:37:28.410Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "yuxiang": {
    "account": "SUSSI",
    "account_id": "1733312431384580",
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
+   "today": {
+    "cost": 190.1,
+    "mktg_cost": 190.1,
+    "net_gmv": 1683,
+    "net_orders": 1,
+    "roi": 8.85,
+    "order_cost": 190.1,
+    "refund_1h": 1512
+   }
+  },
+  "chuanda": {
+   "account": "sussi穿搭号青岛分公司",
+   "account_id": "1800642510809091",
+   "qc_shop": "古色女装旗舰店",
+   "qc_shop_id": "175217122",
    "today": {
     "cost": 0,
     "mktg_cost": 0,
@@ -47,43 +66,24 @@
     "refund_1h": 0
    }
   },
-  "chuanda": {
-   "account": "sussi穿搭号青岛分公司",
-   "account_id": "1800642510809091",
-   "qc_shop": "古色女装旗舰店",
-   "qc_shop_id": "175217122",
-   "today": {
-    "cost": null,
-    "mktg_cost": 0,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": null,
-    "order_cost": null,
-    "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-26T20:27:37.497Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
-  },
   "jingxuan": {
    "account": "SUSSI古色精选1",
    "account_id": "1805353135896858",
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 3.49,
-    "mktg_cost": 3.49,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": 0,
-    "order_cost": null,
-    "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-26T20:27:46.139Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 342.02,
+    "mktg_cost": 459.39,
+    "net_gmv": 14338,
+    "net_orders": 12,
+    "roi": 31.21,
+    "order_cost": 28.5,
+    "refund_1h": 1191
+   }
   }
  },
  "errors": {
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "official": "empty-extract：页面未读到指标，已保留旧值",
+  "aole": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
