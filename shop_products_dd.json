@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 03:08",
+ "generated_at": "2026-12-28 03:37",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 270,
  "pages": 3,
@@ -87,7 +87,7 @@
    "score": 95,
    "on_shelf_at": "2026/12/26",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_143e3ca4724759628f96d1605bca71e1_sx_392591_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_143e3ca4724759628f96d1605bca71e1_sx_392591_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋冬穿搭宽松黑色时尚洋气百搭小众遮肉背心女装上衣",
@@ -109,7 +109,7 @@
    "sku": "111A419069",
    "price": 1062,
    "stock": 1062,
-   "sales": 86,
+   "sales": 85,
    "sell_src": "header",
    "sell_head": "总销量",
    "score": 98,
