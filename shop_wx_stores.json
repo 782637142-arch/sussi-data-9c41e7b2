@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 03:44",
+ "generated_at": "2026-12-27 11:46",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -8,192 +8,136 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 2742,
-    "orders": 2,
-    "pay_uv": 2,
-    "refund": 1680,
-    "click_uv": 73,
-    "aov": 1371
-   },
-   "yesterday": {
-    "gmv": 1380,
+    "gmv": 1118,
     "orders": 1,
     "pay_uv": 1,
-    "refund": 0,
-    "click_uv": 81
+    "refund": 1118,
+    "click_uv": 17,
+    "aov": 1118
+   },
+   "yesterday": {
+    "gmv": 8662,
+    "orders": 6,
+    "pay_uv": 4,
+    "refund": 1680,
+    "click_uv": 93
    },
    "hourly": [
     {
-     "hour": "21",
-     "gmv": 2742,
-     "orders": 2,
-     "refund": 1680
+     "hour": "06",
+     "gmv": 1118,
+     "orders": 1,
+     "refund": 1118
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（页内请求超时）"
+   ]
   },
   "jingxuan": {
    "label": "精选店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 11282.32,
-    "orders": 9,
-    "pay_uv": 8,
-    "refund": 2426,
-    "click_uv": 101,
-    "aov": 1253.59
+    "gmv": 4119,
+    "orders": 4,
+    "pay_uv": 4,
+    "refund": 0,
+    "click_uv": 67,
+    "aov": 1029.75
    },
    "yesterday": {
-    "gmv": 4573,
-    "orders": 4,
-    "pay_uv": 3,
-    "refund": 2321,
-    "click_uv": 120
+    "gmv": 14485.32,
+    "orders": 11,
+    "pay_uv": 10,
+    "refund": 3641.44,
+    "click_uv": 126
    },
    "hourly": [
     {
      "hour": "08",
-     "gmv": 1191,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "09",
-     "gmv": 2740,
-     "orders": 2,
-     "refund": 1191
-    },
-    {
-     "hour": "10",
-     "gmv": 1235,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "11",
-     "gmv": 1235,
-     "orders": 1,
-     "refund": 1235
-    },
-    {
-     "hour": "20",
-     "gmv": 3646.32,
-     "orders": 3,
-     "refund": 0
-    },
-    {
-     "hour": "22",
-     "gmv": 1235,
-     "orders": 1,
+     "gmv": 4119,
+     "orders": 4,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（ERR Failed to fetch）"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 9558,
+    "orders": 4,
+    "pay_uv": 4,
+    "refund": 0,
+    "click_uv": 72,
+    "aov": 2389.5
+   },
+   "yesterday": {
     "gmv": 5905,
     "orders": 4,
     "pay_uv": 4,
     "refund": 3024,
-    "click_uv": 100,
-    "aov": 1476.25
-   },
-   "yesterday": {
-    "gmv": 7045,
-    "orders": 5,
-    "pay_uv": 4,
-    "refund": 0,
-    "click_uv": 80
+    "click_uv": 103
    },
    "hourly": [
     {
-     "hour": "09",
-     "gmv": 1512,
-     "orders": 1,
-     "refund": 1512
-    },
-    {
-     "hour": "11",
-     "gmv": 4393,
-     "orders": 3,
+     "hour": "10",
+     "gmv": 9558,
+     "orders": 4,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（ERR Failed to fetch）"
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
    "shop": null,
    "ok": true,
    "today": {
+    "gmv": 13992,
+    "orders": 11,
+    "pay_uv": 10,
+    "refund": 1462,
+    "click_uv": 112,
+    "aov": 1272
+   },
+   "yesterday": {
     "gmv": 6666,
     "orders": 5,
     "pay_uv": 5,
     "refund": 2778,
-    "click_uv": 131,
-    "aov": 1333.2
-   },
-   "yesterday": {
-    "gmv": 10824,
-    "orders": 8,
-    "pay_uv": 6,
-    "refund": 5064,
-    "click_uv": 118
+    "click_uv": 135
    },
    "hourly": [
     {
+     "hour": "08",
+     "gmv": 6293,
+     "orders": 5,
+     "refund": 1462
+    },
+    {
      "hour": "09",
-     "gmv": 1235,
-     "orders": 1,
-     "refund": 1235
+     "gmv": 1736,
+     "orders": 2,
+     "refund": 0
     },
     {
      "hour": "10",
-     "gmv": 849,
-     "orders": 1,
+     "gmv": 5963,
+     "orders": 4,
      "refund": 0
-    },
-    {
-     "hour": "13",
-     "gmv": 1667,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "14",
-     "gmv": 1372,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "17",
-     "gmv": 1543,
-     "orders": 1,
-     "refund": 1543
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（ERR Failed to fetch）"
+   ]
   },
   "aole": {
    "label": "奥莱",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 0,
-    "orders": 0,
-    "pay_uv": 0,
+    "gmv": 4509,
+    "orders": 12,
+    "pay_uv": 10,
     "refund": 0,
-    "click_uv": 1,
-    "aov": null
+    "click_uv": 131,
+    "aov": 375.75
    },
    "yesterday": {
     "gmv": 14654,
@@ -202,13 +146,33 @@
     "refund": 3088,
     "click_uv": 233
    },
-   "hourly": []
+   "hourly": [
+    {
+     "hour": "06",
+     "gmv": 358,
+     "orders": 2,
+     "refund": 0
+    },
+    {
+     "hour": "08",
+     "gmv": 1295,
+     "orders": 5,
+     "refund": 0
+    },
+    {
+     "hour": "09",
+     "gmv": 646,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "10",
+     "gmv": 2210,
+     "orders": 4,
+     "refund": 0
+    }
+   ]
   }
  },
- "errors": {
-  "official": "未捕获实时经营数据（页内请求超时）",
-  "jingxuan": "未捕获实时经营数据（ERR Failed to fetch）",
-  "yuxiang": "未捕获实时经营数据（ERR Failed to fetch）",
-  "chuanda": "未捕获实时经营数据（ERR Failed to fetch）"
- }
+ "errors": {}
 }
