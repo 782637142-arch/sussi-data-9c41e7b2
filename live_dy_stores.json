@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27 16:15",
+ "generated_at": "2026-12-27 16:29",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-27 16:13",
+   "generated_at": "2026-12-27 16:26",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -63,7 +63,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-27 16:14",
+   "generated_at": "2026-12-27 16:27",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -156,7 +156,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-27 16:14",
+   "generated_at": "2026-12-27 16:28",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -249,13 +249,13 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-27 16:14",
+   "generated_at": "2026-12-27 16:28",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
-    "gmv": 22730,
-    "pay": 21210,
-    "refund": 13013.6,
+    "gmv": 24118,
+    "pay": 22545,
+    "refund": 14348.6,
     "coupon": 0,
     "live_now": 1
    },
@@ -263,8 +263,8 @@
     "title": "古色邀您共赏东西方美学",
     "start": "2026-12-27 15:24",
     "end": "",
-    "duration": "直播中",
-    "pay": 8272,
+    "duration": "1小时4分11秒",
+    "pay": 9607,
     "views": null
    },
    "sessions": [
@@ -285,12 +285,12 @@
      "account": "古色女装旗舰店直播间",
      "start": "2026-12-27 15:24",
      "end": "",
-     "duration": "",
-     "gmv": 8812,
-     "pay": 8272,
+     "duration": "1小时4分11秒",
+     "gmv": 10200,
+     "pay": 9607,
      "coupon": 0,
-     "refund": 6044,
-     "coupon_rate": 73.07
+     "refund": 7379,
+     "coupon_rate": 76.81
     },
     {
      "title": "古色邀您共赏东西方美学",
@@ -341,10 +341,10 @@
      "live_now": 1,
      "start": "2026-12-27 13:08",
      "end": "",
-     "minutes": 94,
-     "gmv": 9630,
-     "pay": 9010,
-     "refund": 6782,
+     "minutes": 158,
+     "gmv": 11018,
+     "pay": 10345,
+     "refund": 8117,
      "coupon": 0,
      "list": [
       {
@@ -365,11 +365,11 @@
        "account": "古色女装旗舰店直播间",
        "start": "2026-12-27 15:24",
        "end": "",
-       "duration": "",
-       "minutes": 0,
-       "gmv": 8812,
-       "pay": 8272,
-       "refund": 6044,
+       "duration": "1小时4分11秒",
+       "minutes": 64,
+       "gmv": 10200,
+       "pay": 9607,
+       "refund": 7379,
        "coupon": 0,
        "parts": 1
       }
@@ -390,100 +390,9 @@
      "list": []
     }
    }
-  },
-  "jingxuan": {
-   "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-27 16:15",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 1,
-    "gmv": 15500,
-    "pay": 15300,
-    "refund": 2063,
-    "coupon": 334.52,
-    "live_now": 0
-   },
-   "last_session": {
-    "title": "把一件中华文化底蕴穿在身上~",
-    "start": "2026-12-27 07:39",
-    "end": "2026-12-27 10:40",
-    "duration": "",
-    "pay": 15300,
-    "views": null
-   },
-   "sessions": [
-    {
-     "title": "把一件中华文化底蕴穿在身上~",
-     "account": "古色精选",
-     "start": "2026-12-27 07:39",
-     "end": "2026-12-27 10:40",
-     "duration": "",
-     "gmv": 15500,
-     "pay": 15300,
-     "coupon": 334.52,
-     "refund": 2063,
-     "coupon_rate": 13.46
-    }
-   ],
-   "slots": {
-    "early": {
-     "label": "早场",
-     "range": "07:00-13:00",
-     "sessions": 1,
-     "live_now": 0,
-     "start": "2026-12-27 07:39",
-     "end": "2026-12-27 10:40",
-     "minutes": 0,
-     "gmv": 15500,
-     "pay": 15300,
-     "refund": 2063,
-     "coupon": 334.52,
-     "list": [
-      {
-       "title": "把一件中华文化底蕴穿在身上~",
-       "account": "古色精选",
-       "start": "2026-12-27 07:39",
-       "end": "2026-12-27 10:40",
-       "duration": "",
-       "minutes": 0,
-       "gmv": 15500,
-       "pay": 15300,
-       "refund": 2063,
-       "coupon": 334.52,
-       "parts": 1
-      }
-     ]
-    },
-    "mid": {
-     "label": "中场",
-     "range": "13:00-18:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    },
-    "late": {
-     "label": "晚场",
-     "range": "18:00-02:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    }
-   }
   }
  },
- "errors": {}
+ "errors": {
+  "jingxuan": "单店超时 75s"
+ }
 }
