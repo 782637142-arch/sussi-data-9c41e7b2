@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27 17:16",
+ "generated_at": "2026-12-27 17:32",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-27 17:14",
+   "generated_at": "2026-12-27 17:31",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -96,8 +96,8 @@
    }
   },
   "yuxiang": {
-   "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-27 17:15",
+   "shop": null,
+   "generated_at": "2026-12-27 17:31",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -190,7 +190,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-27 17:15",
+   "generated_at": "2026-12-27 17:32",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 3,
@@ -331,10 +331,102 @@
      "list": []
     }
    }
+  },
+  "jingxuan": {
+   "shop": "SUSSI古色服饰专卖店",
+   "generated_at": "2026-12-27 17:32",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 1,
+    "gmv": 15500,
+    "pay": 15300,
+    "refund": 2063,
+    "coupon": 334.52,
+    "live_now": 0
+   },
+   "last_session": {
+    "title": "把一件中华文化底蕴穿在身上~",
+    "start": "2026-12-27 07:39",
+    "end": "2026-12-27 10:40",
+    "duration": "",
+    "pay": 15300,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "把一件中华文化底蕴穿在身上~",
+     "account": "古色精选",
+     "start": "2026-12-27 07:39",
+     "end": "2026-12-27 10:40",
+     "duration": "",
+     "gmv": 15500,
+     "pay": 15300,
+     "coupon": 334.52,
+     "refund": 2063,
+     "coupon_rate": 13.46
+    }
+   ],
+   "slots": {
+    "early": {
+     "label": "早场",
+     "range": "07:00-13:00",
+     "sessions": 1,
+     "live_now": 0,
+     "start": "2026-12-27 07:39",
+     "end": "2026-12-27 10:40",
+     "minutes": 0,
+     "gmv": 15500,
+     "pay": 15300,
+     "refund": 2063,
+     "coupon": 334.52,
+     "list": [
+      {
+       "title": "把一件中华文化底蕴穿在身上~",
+       "account": "古色精选",
+       "start": "2026-12-27 07:39",
+       "end": "2026-12-27 10:40",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 15500,
+       "pay": 15300,
+       "refund": 2063,
+       "coupon": 334.52,
+       "parts": 1
+      }
+     ]
+    },
+    "mid": {
+     "label": "中场",
+     "range": "13:00-18:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "late": {
+     "label": "晚场",
+     "range": "18:00-02:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    }
+   }
   }
  },
  "errors": {
-  "official": "单店超时 75s",
-  "jingxuan": "罗盘页面无数据（未登录或加载失败）"
+  "official": "罗盘页面无数据（未登录或加载失败）"
  }
 }
