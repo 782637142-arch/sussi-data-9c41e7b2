@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 11:38",
+ "generated_at": "2026-12-27 12:48",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,16 +8,14 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 4.74,
-    "mktg_cost": 4.74,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": 0,
-    "order_cost": null,
-    "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-27T03:36:56.214Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 531.93,
+    "mktg_cost": 531.93,
+    "net_gmv": 6384,
+    "net_orders": 6,
+    "roi": 12,
+    "order_cost": 88.66,
+    "refund_1h": 6688
+   }
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -25,16 +23,14 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": null,
-    "mktg_cost": 0,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": null,
-    "order_cost": null,
-    "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-27T03:37:28.410Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 158.81,
+    "mktg_cost": 158.81,
+    "net_gmv": 5393,
+    "net_orders": 12,
+    "roi": 33.96,
+    "order_cost": 13.23,
+    "refund_1h": 1647
+   }
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -42,12 +38,12 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 190.1,
-    "mktg_cost": 190.1,
-    "net_gmv": 1683,
-    "net_orders": 1,
-    "roi": 8.85,
-    "order_cost": 190.1,
+    "cost": 241.98,
+    "mktg_cost": 241.98,
+    "net_gmv": 3282,
+    "net_orders": 20,
+    "roi": 13.56,
+    "order_cost": 120.99,
     "refund_1h": 1512
    }
   },
@@ -72,18 +68,15 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 342.02,
-    "mktg_cost": 459.39,
+    "cost": 342.3,
+    "mktg_cost": 459.67,
     "net_gmv": 14338,
     "net_orders": 12,
-    "roi": 31.21,
-    "order_cost": 28.5,
+    "roi": 31.19,
+    "order_cost": 28.53,
     "refund_1h": 1191
    }
   }
  },
- "errors": {
-  "official": "empty-extract：页面未读到指标，已保留旧值",
-  "aole": "empty-extract：页面未读到指标，已保留旧值"
- }
+ "errors": {}
 }
