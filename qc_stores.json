@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 23:42",
+ "generated_at": "2026-12-28 00:13",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,13 +8,13 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 1492.9,
-    "mktg_cost": 1492.9,
-    "net_gmv": 30177,
-    "net_orders": 19,
-    "roi": 20.21,
-    "order_cost": 78.57,
-    "refund_1h": 13743
+    "cost": 1.98,
+    "mktg_cost": 1.98,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "aole": {
@@ -23,16 +23,14 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 158.81,
-    "mktg_cost": 158.81,
-    "net_gmv": 5393,
-    "net_orders": 12,
-    "roi": 33.96,
-    "order_cost": 13.23,
-    "refund_1h": 1647
-   },
-   "today_stale_at": "2026-12-27T15:41:16.663Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
+   }
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -47,7 +45,9 @@
     "roi": 17.96,
     "order_cost": 86.55,
     "refund_1h": 2893
-   }
+   },
+   "today_stale_at": "2026-12-27T16:12:02.431Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
@@ -55,7 +55,7 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 0,
+    "cost": null,
     "mktg_cost": 0,
     "net_gmv": 0,
     "net_orders": 0,
@@ -70,20 +70,17 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 631.51,
-    "mktg_cost": 843.34,
-    "net_gmv": 25827,
-    "net_orders": 20,
-    "roi": 30.62,
-    "order_cost": 31.58,
-    "refund_1h": 2653
-   },
-   "today_stale_at": "2026-12-27T15:42:59.451Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 0,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
+   }
   }
  },
  "errors": {
-  "aole": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "yuxiang": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
