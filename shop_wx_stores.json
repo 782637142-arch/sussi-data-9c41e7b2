@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 18:37",
+ "generated_at": "2026-12-27 18:47",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -150,12 +150,12 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 4988,
-    "orders": 13,
-    "pay_uv": 11,
+    "gmv": 5667,
+    "orders": 14,
+    "pay_uv": 12,
     "refund": 0,
     "click_uv": 155,
-    "aov": 383.69
+    "aov": 404.79
    },
    "yesterday": {
     "gmv": 14654,
@@ -192,6 +192,12 @@
     {
      "hour": "16",
      "gmv": 479,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "18",
+     "gmv": 679,
      "orders": 1,
      "refund": 0
     }
