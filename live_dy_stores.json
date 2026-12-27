@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28 05:50",
+ "generated_at": "2026-12-28 06:48",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
-  "aole": {
-   "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-28 05:48",
+  "official": {
+   "shop": "SUSSI古色官方旗舰店",
+   "generated_at": "2026-12-28 06:46",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -63,7 +63,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-28 05:48",
+   "generated_at": "2026-12-28 06:47",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -122,7 +122,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-28 05:49",
+   "generated_at": "2026-12-28 06:48",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -181,7 +181,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-28 05:50",
+   "generated_at": "2026-12-28 06:48",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -240,6 +240,6 @@
   }
  },
  "errors": {
-  "official": "罗盘页面无数据（未登录或加载失败）"
+  "aole": "罗盘页面无数据（未登录或加载失败）"
  }
 }
