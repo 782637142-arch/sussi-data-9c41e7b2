@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:17",
+ "generated_at": "2026-12-28 11:40",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -35,7 +35,9 @@
      "orders": 2,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "未捕获实时经营数据（code=undefined）"
   },
   "jingxuan": {
    "label": "精选店",
@@ -63,7 +65,9 @@
      "orders": 4,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "未捕获实时经营数据（code=undefined）"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -103,7 +107,9 @@
      "orders": 1,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "未捕获实时经营数据（code=undefined）"
   },
   "chuanda": {
    "label": "穿搭店",
@@ -167,7 +173,9 @@
      "orders": 1,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "未捕获实时经营数据（code=undefined）"
   },
   "aole": {
    "label": "奥莱",
@@ -225,8 +233,16 @@
      "orders": 1,
      "refund": 0
     }
-   ]
+   ],
+   "stale": true,
+   "reason": "未捕获实时经营数据（code=undefined）"
   }
  },
- "errors": {}
+ "errors": {
+  "official": "未捕获实时经营数据（code=undefined）",
+  "jingxuan": "未捕获实时经营数据（code=undefined）",
+  "yuxiang": "未捕获实时经营数据（code=undefined）",
+  "chuanda": "未捕获实时经营数据（code=undefined）",
+  "aole": "未捕获实时经营数据（code=undefined）"
+ }
 }
