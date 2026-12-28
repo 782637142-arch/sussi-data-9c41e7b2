@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 18:29",
+ "generated_at": "2026-12-28 18:31",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,13 +19,13 @@
     "refund_time": 11400,
     "refund_orders_pay": 1,
     "refund_orders_time": 6,
-    "cost": 800.97,
-    "ad_cost": 182.07,
-    "ad_ratio": 18.54,
-    "exposure_uv": 1578,
-    "click_uv": 103,
+    "cost": 809.4,
+    "ad_cost": 190.5,
+    "ad_ratio": 19.4,
+    "exposure_uv": 1678,
+    "click_uv": 109,
     "pay_uv": 2,
-    "roi": 8.34
+    "roi": 8.25
    },
    "raw_titles": [
     "成交金额",
@@ -51,26 +51,26 @@
    "label": "奥莱店",
    "shop": "古色服饰服装专卖店",
    "today": {
-    "gmv": 3536,
-    "gmv_trend": 74.15,
+    "gmv": 9870,
+    "gmv_trend": 27.84,
     "gmv_dir": "down",
-    "orders": 8,
-    "orders_trend": 75,
+    "orders": 24,
+    "orders_trend": 25,
     "orders_dir": "down",
-    "pay_amount": 3536,
-    "aov": 589.33,
-    "settled": 2500,
-    "refund_pay_time": 1036,
-    "refund_time": 5540,
-    "refund_orders_pay": 2,
-    "refund_orders_time": 12,
-    "cost": 237.8,
-    "ad_cost": 61,
-    "ad_ratio": 2.44,
-    "exposure_uv": 1778,
-    "click_uv": 239,
-    "pay_uv": 6,
-    "roi": 14.87
+    "pay_amount": 9470.9,
+    "aov": 473.54,
+    "settled": 5801,
+    "refund_pay_time": 3939,
+    "refund_time": 10200,
+    "refund_orders_pay": 11,
+    "refund_orders_time": 25,
+    "cost": 897.74,
+    "ad_cost": 375.29,
+    "ad_ratio": 6.47,
+    "exposure_uv": 3463,
+    "click_uv": 531,
+    "pay_uv": 20,
+    "roi": 10.99
    },
    "raw_titles": [
     "成交金额",
@@ -90,9 +90,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "页面未渲染经营指标"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -159,7 +157,7 @@
     "cost": 2994.81,
     "ad_cost": 284.37,
     "ad_ratio": 2.06,
-    "exposure_uv": 2093,
+    "exposure_uv": 2094,
     "click_uv": 276,
     "pay_uv": 11,
     "roi": 7.95
@@ -188,26 +186,26 @@
    "label": "精选店",
    "shop": "SUSSI古色服饰专卖店",
    "today": {
-    "gmv": 16400,
-    "gmv_trend": 54.03,
+    "gmv": 17600,
+    "gmv_trend": 50.53,
     "gmv_dir": "down",
-    "orders": 12,
-    "orders_trend": 55.56,
+    "orders": 13,
+    "orders_trend": 51.85,
     "orders_dir": "down",
-    "pay_amount": 16000,
-    "aov": 1602.67,
+    "pay_amount": 17100,
+    "aov": 1558.87,
     "settled": 8630,
-    "refund_pay_time": 7575.17,
-    "refund_time": 19700,
-    "refund_orders_pay": 6,
-    "refund_orders_time": 14,
-    "cost": 2035.69,
-    "ad_cost": 176.27,
-    "ad_ratio": 2.04,
-    "exposure_uv": 1894,
-    "click_uv": 195,
-    "pay_uv": 10,
-    "roi": 8.06
+    "refund_pay_time": 8696.09,
+    "refund_time": 20800,
+    "refund_orders_pay": 7,
+    "refund_orders_time": 15,
+    "cost": 2155.96,
+    "ad_cost": 178.23,
+    "ad_ratio": 2.07,
+    "exposure_uv": 2072,
+    "click_uv": 211,
+    "pay_uv": 11,
+    "roi": 8.16
    },
    "raw_titles": [
     "成交金额",
@@ -230,7 +228,5 @@
    ]
   }
  },
- "errors": {
-  "aole": "页面未渲染经营指标"
- }
+ "errors": {}
 }
