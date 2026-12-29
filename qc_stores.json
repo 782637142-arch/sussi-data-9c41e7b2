@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 06:09",
+ "generated_at": "2026-12-30 06:34",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -38,16 +38,14 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 0.45,
-    "mktg_cost": 0.45,
+    "cost": 0.49,
+    "mktg_cost": 0.49,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-29T22:08:48.478Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
@@ -70,21 +68,17 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 1.03,
-    "mktg_cost": 1.03,
+    "cost": 1.77,
+    "mktg_cost": 1.77,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-29T22:09:06.262Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   }
  },
  "errors": {
-  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery=",
-  "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery="
  }
 }
