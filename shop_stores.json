@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:31",
+ "generated_at": "2026-12-29 23:51",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,11 +19,11 @@
     "refund_time": 26500,
     "refund_orders_pay": 4,
     "refund_orders_time": 18,
-    "cost": 1220.36,
-    "ad_cost": 443.76,
-    "ad_ratio": 7.6,
-    "exposure_uv": 3157,
-    "click_uv": 300,
+    "cost": 1221,
+    "ad_cost": 444.4,
+    "ad_ratio": 7.61,
+    "exposure_uv": 3166,
+    "click_uv": 301,
     "pay_uv": 7,
     "roi": 10.16
    },
@@ -67,8 +67,8 @@
     "cost": 1003.83,
     "ad_cost": 418.18,
     "ad_ratio": 5.32,
-    "exposure_uv": 3504,
-    "click_uv": 437,
+    "exposure_uv": 3545,
+    "click_uv": 441,
     "pay_uv": 17,
     "roi": 9.5
    },
@@ -112,8 +112,8 @@
     "cost": 1911.97,
     "ad_cost": 202.72,
     "ad_ratio": 1.23,
-    "exposure_uv": 1115,
-    "click_uv": 181,
+    "exposure_uv": 1124,
+    "click_uv": 183,
     "pay_uv": 9,
     "roi": 12.08
    },
@@ -154,13 +154,13 @@
     "refund_time": 20900,
     "refund_orders_pay": 5,
     "refund_orders_time": 12,
-    "cost": 6128,
+    "cost": 6586.78,
     "ad_cost": 381.96,
     "ad_ratio": 1.92,
-    "exposure_uv": 2788,
-    "click_uv": 334,
+    "exposure_uv": 2822,
+    "click_uv": 336,
     "pay_uv": 11,
-    "roi": 4.65
+    "roi": 4.33
    },
    "raw_titles": [
     "成交金额",
@@ -194,18 +194,18 @@
     "orders_dir": "down",
     "pay_amount": 21100,
     "aov": 1621.89,
-    "settled": 16000,
-    "refund_pay_time": 5235.69,
-    "refund_time": 22200,
-    "refund_orders_pay": 3,
-    "refund_orders_time": 17,
-    "cost": 2370.41,
-    "ad_cost": 304.92,
-    "ad_ratio": 1.9,
-    "exposure_uv": 3206,
-    "click_uv": 430,
+    "settled": 14800,
+    "refund_pay_time": 6426.69,
+    "refund_time": 23400,
+    "refund_orders_pay": 4,
+    "refund_orders_time": 18,
+    "cost": 2390.34,
+    "ad_cost": 324.85,
+    "ad_ratio": 2.19,
+    "exposure_uv": 3304,
+    "click_uv": 443,
     "pay_uv": 13,
-    "roi": 9.07
+    "roi": 8.99
    },
    "raw_titles": [
     "成交金额",
