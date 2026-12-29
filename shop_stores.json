@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 00:31",
+ "generated_at": "2026-12-30 00:51",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,10 +19,10 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0,
-    "ad_cost": 0,
+    "cost": 0.1,
+    "ad_cost": 0.1,
     "ad_ratio": null,
-    "exposure_uv": 17,
+    "exposure_uv": 36,
     "click_uv": 0,
     "pay_uv": 0,
     "roi": null
@@ -67,7 +67,7 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 18,
+    "exposure_uv": 39,
     "click_uv": 1,
     "pay_uv": 0,
     "roi": null
@@ -142,8 +142,8 @@
    "shop": "古色女装旗舰店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -154,11 +154,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 146.55,
+    "cost": 439.65,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 19,
-    "click_uv": 2,
+    "exposure_uv": 39,
+    "click_uv": 7,
     "pay_uv": 0,
     "roi": null
    },
@@ -199,10 +199,10 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0.01,
-    "ad_cost": 0.01,
+    "cost": 0.31,
+    "ad_cost": 0.31,
     "ad_ratio": null,
-    "exposure_uv": 24,
+    "exposure_uv": 49,
     "click_uv": 3,
     "pay_uv": 0,
     "roi": null
