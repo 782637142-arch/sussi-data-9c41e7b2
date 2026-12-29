@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 11:48",
+ "generated_at": "2026-12-29 12:09",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -45,7 +45,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "页面未渲染经营指标"
   },
   "aole": {
    "label": "奥莱店",
@@ -61,14 +63,14 @@
     "aov": 558,
     "settled": 558,
     "refund_pay_time": 0,
-    "refund_time": 651,
+    "refund_time": 2863,
     "refund_orders_pay": 0,
-    "refund_orders_time": 2,
+    "refund_orders_time": 6,
     "cost": 27.9,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 794,
-    "click_uv": 69,
+    "exposure_uv": 835,
+    "click_uv": 72,
     "pay_uv": 1,
     "roi": 20
    },
@@ -106,16 +108,16 @@
     "aov": 2919,
     "settled": 13100,
     "refund_pay_time": 1510,
-    "refund_time": 3135,
+    "refund_time": 4534,
     "refund_orders_pay": 1,
-    "refund_orders_time": 2,
-    "cost": 1153.12,
-    "ad_cost": 146.97,
-    "ad_ratio": 1.12,
-    "exposure_uv": 572,
-    "click_uv": 105,
+    "refund_orders_time": 3,
+    "cost": 1161.15,
+    "ad_cost": 155,
+    "ad_ratio": 1.18,
+    "exposure_uv": 604,
+    "click_uv": 110,
     "pay_uv": 5,
-    "roi": 12.66
+    "roi": 12.57
    },
    "raw_titles": [
     "成交金额",
@@ -228,5 +230,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "official": "页面未渲染经营指标"
+ }
 }
