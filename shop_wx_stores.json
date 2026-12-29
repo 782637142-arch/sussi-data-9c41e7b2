@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 11:59",
+ "generated_at": "2026-12-29 11:24",
  "source": "微信小店后台 · 五店首页经营数据（实时）",
  "scope_note": "订单实付口径，全店（含直播/短视频/商品卡/搜索）",
  "stores": {
@@ -44,205 +44,132 @@
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 4119,
-    "orders": 4,
-    "pay_uv": 4,
+    "gmv": 2447,
+    "orders": 2,
+    "pay_uv": 2,
     "refund": 0,
-    "click_uv": 77,
-    "aov": 1029.75
+    "click_uv": 48,
+    "aov": 1223.5
    },
    "yesterday": {
-    "gmv": 14485.32,
+    "gmv": 15372,
     "orders": 11,
-    "pay_uv": 10,
-    "refund": 3641.44,
-    "click_uv": 126
+    "pay_uv": 8,
+    "refund": 4302,
+    "click_uv": 105
    },
    "hourly": [
     {
-     "hour": "08",
-     "gmv": 4119,
-     "orders": 4,
+     "hour": "09",
+     "gmv": 1548,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "10",
+     "gmv": 899,
+     "orders": 1,
      "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（code=undefined）"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 14097,
-    "orders": 7,
-    "pay_uv": 7,
-    "refund": 2682,
-    "click_uv": 92,
-    "aov": 2013.86
+    "gmv": 14426,
+    "orders": 11,
+    "pay_uv": 9,
+    "refund": 0,
+    "click_uv": 73,
+    "aov": 1311.45
    },
    "yesterday": {
-    "gmv": 5905,
-    "orders": 4,
-    "pay_uv": 4,
-    "refund": 3024,
-    "click_uv": 103
+    "gmv": 3204,
+    "orders": 2,
+    "pay_uv": 2,
+    "refund": 0,
+    "click_uv": 58
    },
    "hourly": [
     {
+     "hour": "09",
+     "gmv": 7962,
+     "orders": 6,
+     "refund": 0
+    },
+    {
      "hour": "10",
-     "gmv": 9558,
-     "orders": 4,
+     "gmv": 4272,
+     "orders": 3,
      "refund": 0
     },
     {
      "hour": "11",
-     "gmv": 2797,
+     "gmv": 2192,
      "orders": 2,
      "refund": 0
-    },
-    {
-     "hour": "19",
-     "gmv": 1742,
-     "orders": 1,
-     "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（code=undefined）"
+   ]
   },
   "chuanda": {
    "label": "穿搭店",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 19119,
-    "orders": 16,
-    "pay_uv": 13,
-    "refund": 2330,
-    "click_uv": 162,
-    "aov": 1194.94
+    "gmv": 0,
+    "orders": 0,
+    "pay_uv": 0,
+    "refund": 0,
+    "click_uv": 14,
+    "aov": null
    },
    "yesterday": {
-    "gmv": 6666,
-    "orders": 5,
-    "pay_uv": 5,
-    "refund": 2778,
-    "click_uv": 135
+    "gmv": 5911,
+    "orders": 4,
+    "pay_uv": 3,
+    "refund": 1549,
+    "click_uv": 80
    },
-   "hourly": [
-    {
-     "hour": "08",
-     "gmv": 6293,
-     "orders": 5,
-     "refund": 1462
-    },
-    {
-     "hour": "09",
-     "gmv": 1736,
-     "orders": 2,
-     "refund": 0
-    },
-    {
-     "hour": "10",
-     "gmv": 5963,
-     "orders": 4,
-     "refund": 0
-    },
-    {
-     "hour": "13",
-     "gmv": 1667,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "17",
-     "gmv": 1842,
-     "orders": 2,
-     "refund": 868
-    },
-    {
-     "hour": "18",
-     "gmv": 830,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "19",
-     "gmv": 788,
-     "orders": 1,
-     "refund": 0
-    }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（code=undefined）"
+   "hourly": []
   },
   "aole": {
    "label": "奥莱",
    "shop": null,
    "ok": true,
    "today": {
-    "gmv": 5667,
-    "orders": 14,
-    "pay_uv": 12,
-    "refund": 0,
-    "click_uv": 158,
-    "aov": 404.79
+    "gmv": 537,
+    "orders": 3,
+    "pay_uv": 1,
+    "refund": 179,
+    "click_uv": 25,
+    "aov": 179
    },
    "yesterday": {
-    "gmv": 14654,
-    "orders": 40,
-    "pay_uv": 30,
-    "refund": 3088,
-    "click_uv": 233
+    "gmv": 23179,
+    "orders": 64,
+    "pay_uv": 41,
+    "refund": 5017,
+    "click_uv": 285
    },
    "hourly": [
     {
      "hour": "06",
+     "gmv": 179,
+     "orders": 1,
+     "refund": 0
+    },
+    {
+     "hour": "07",
      "gmv": 358,
      "orders": 2,
      "refund": 0
-    },
-    {
-     "hour": "08",
-     "gmv": 1295,
-     "orders": 5,
-     "refund": 0
-    },
-    {
-     "hour": "09",
-     "gmv": 646,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "10",
-     "gmv": 2210,
-     "orders": 4,
-     "refund": 0
-    },
-    {
-     "hour": "16",
-     "gmv": 479,
-     "orders": 1,
-     "refund": 0
-    },
-    {
-     "hour": "18",
-     "gmv": 679,
-     "orders": 1,
-     "refund": 0
     }
-   ],
-   "stale": true,
-   "reason": "未捕获实时经营数据（code=undefined）"
+   ]
   }
  },
  "errors": {
-  "official": "未捕获实时经营数据（code=undefined）",
-  "jingxuan": "未捕获实时经营数据（code=undefined）",
-  "yuxiang": "未捕获实时经营数据（code=undefined）",
-  "chuanda": "未捕获实时经营数据（code=undefined）",
-  "aole": "未捕获实时经营数据（code=undefined）"
+  "official": "未捕获实时经营数据（code=undefined）"
  }
 }
