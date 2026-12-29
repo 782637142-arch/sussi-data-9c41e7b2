@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 04:31",
+ "generated_at": "2026-12-30 04:52",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -69,8 +69,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 165,
-    "click_uv": 6,
+    "exposure_uv": 177,
+    "click_uv": 8,
     "pay_uv": 0,
     "roi": null
    },
@@ -159,8 +159,8 @@
     "cost": 879.3,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 131,
-    "click_uv": 26,
+    "exposure_uv": 136,
+    "click_uv": 27,
     "pay_uv": 0,
     "roi": null
    },
