@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 05:42",
+ "generated_at": "2026-12-30 05:58",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -47,7 +47,7 @@
     "结算金额"
    ],
    "stale": true,
-   "reason": "页面未渲染经营指标"
+   "reason": "connect ECONNREFUSED 127.0.0.1:9333"
   },
   "aole": {
    "label": "奥莱店",
@@ -69,8 +69,8 @@
     "cost": 66.5,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 195,
-    "click_uv": 10,
+    "exposure_uv": 204,
+    "click_uv": 11,
     "pay_uv": 1,
     "roi": 20
    },
@@ -137,7 +137,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9340"
   },
   "chuanda": {
    "label": "穿搭店",
@@ -182,7 +184,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9336"
   },
   "jingxuan": {
    "label": "精选店",
@@ -227,10 +231,15 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "connect ECONNREFUSED 127.0.0.1:9334"
   }
  },
  "errors": {
-  "official": "页面未渲染经营指标"
+  "official": "connect ECONNREFUSED 127.0.0.1:9333",
+  "yuxiang": "connect ECONNREFUSED 127.0.0.1:9340",
+  "chuanda": "connect ECONNREFUSED 127.0.0.1:9336",
+  "jingxuan": "connect ECONNREFUSED 127.0.0.1:9334"
  }
 }
