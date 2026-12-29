@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-29 17:38",
+ "generated_at": "2026-12-29 17:56",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-29 17:36",
+   "generated_at": "2026-12-29 17:55",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
     "gmv": 8987,
     "pay": 8987,
     "refund": 2849,
-    "coupon": 173.25,
-    "live_now": 1
+    "coupon": 179.05,
+    "live_now": 0
    },
    "last_session": {
     "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
     "start": "2026-12-29 16:01",
-    "end": "",
-    "duration": "1小时35分4秒",
+    "end": "2026-12-29 17:45",
+    "duration": "1小时44分37秒",
     "pay": 6047,
     "views": null
    },
@@ -27,13 +27,13 @@
      "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
      "account": "SUSSI古色官方旗舰店",
      "start": "2026-12-29 16:01",
-     "end": "",
-     "duration": "1小时35分4秒",
+     "end": "2026-12-29 17:45",
+     "duration": "1小时44分37秒",
      "gmv": 6047,
      "pay": 6047,
-     "coupon": 69.97,
+     "coupon": 75.77,
      "refund": 2849,
-     "coupon_rate": 39.15
+     "coupon_rate": 39.86
     },
     {
      "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
@@ -67,14 +67,14 @@
      "label": "中场",
      "range": "13:00-18:00",
      "sessions": 2,
-     "live_now": 1,
+     "live_now": 0,
      "start": "2026-12-29 13:55",
-     "end": "",
-     "minutes": 177,
+     "end": "2026-12-29 17:45",
+     "minutes": 186,
      "gmv": 8987,
      "pay": 8987,
      "refund": 2849,
-     "coupon": 173.25,
+     "coupon": 179.05,
      "list": [
       {
        "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
@@ -93,13 +93,13 @@
        "title": "【SUSSI古色】歲月沉香，衣如其人~新款上新！",
        "account": "SUSSI古色官方旗舰店",
        "start": "2026-12-29 16:01",
-       "end": "",
-       "duration": "1小时35分4秒",
-       "minutes": 95,
+       "end": "2026-12-29 17:45",
+       "duration": "1小时44分37秒",
+       "minutes": 104,
        "gmv": 6047,
        "pay": 6047,
        "refund": 2849,
-       "coupon": 69.97,
+       "coupon": 75.77,
        "parts": 1
       }
      ]
@@ -122,7 +122,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-29 17:36",
+   "generated_at": "2026-12-29 17:55",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -227,7 +227,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-29 17:37",
+   "generated_at": "2026-12-29 17:55",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -320,7 +320,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-29 17:37",
+   "generated_at": "2026-12-29 17:56",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -413,7 +413,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-29 17:38",
+   "generated_at": "2026-12-29 17:56",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
