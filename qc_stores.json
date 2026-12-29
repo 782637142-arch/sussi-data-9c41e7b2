@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:59",
+ "generated_at": "2026-12-30 00:20",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,13 +8,13 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 890.93,
-    "mktg_cost": 890.93,
-    "net_gmv": 17410,
-    "net_orders": 11,
-    "roi": 19.54,
-    "order_cost": 80.99,
-    "refund_1h": 5266
+    "cost": 0,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "aole": {
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 427.93,
-    "mktg_cost": 427.93,
-    "net_gmv": 3795,
-    "net_orders": 12,
-    "roi": 8.87,
-    "order_cost": 35.66,
-    "refund_1h": 1358
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "yuxiang": {
@@ -38,13 +38,13 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 400.53,
-    "mktg_cost": 400.53,
-    "net_gmv": 18211,
-    "net_orders": 11,
-    "roi": 45.47,
-    "order_cost": 36.41,
-    "refund_1h": 3954
+    "cost": 0,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "chuanda": {
@@ -53,7 +53,7 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 0,
+    "cost": null,
     "mktg_cost": 0,
     "net_gmv": 0,
     "net_orders": 0,
@@ -68,13 +68,13 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 506.31,
-    "mktg_cost": 643.57,
-    "net_gmv": 14006,
-    "net_orders": 90,
-    "roi": 21.76,
-    "order_cost": 56.26,
-    "refund_1h": 4264
+    "cost": 0.29,
+    "mktg_cost": 0.29,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
    }
   }
  },
