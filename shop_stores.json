@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 13:29",
+ "generated_at": "2026-12-29 13:47",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,13 +19,13 @@
     "refund_time": 13300,
     "refund_orders_pay": 0,
     "refund_orders_time": 9,
-    "cost": 165.75,
-    "ad_cost": 91.65,
-    "ad_ratio": 6.18,
-    "exposure_uv": 986,
-    "click_uv": 73,
+    "cost": 167.21,
+    "ad_cost": 93.11,
+    "ad_ratio": 6.28,
+    "exposure_uv": 1024,
+    "click_uv": 76,
     "pay_uv": 1,
-    "roi": 8.94
+    "roi": 8.86
    },
    "raw_titles": [
     "成交金额",
@@ -67,8 +67,8 @@
     "cost": 180.3,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 1006,
-    "click_uv": 91,
+    "exposure_uv": 1212,
+    "click_uv": 135,
     "pay_uv": 2,
     "roi": 11.55
    },
@@ -96,26 +96,26 @@
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 22200,
-    "gmv_trend": 591.79,
+    "gmv": 23100,
+    "gmv_trend": 622.13,
     "gmv_dir": "up",
-    "orders": 14,
-    "orders_trend": 600,
+    "orders": 15,
+    "orders_trend": 650,
     "orders_dir": "up",
-    "pay_amount": 22200,
-    "aov": 2770.12,
-    "settled": 18200,
+    "pay_amount": 23100,
+    "aov": 2561.44,
+    "settled": 19200,
     "refund_pay_time": 3952,
     "refund_time": 6976,
     "refund_orders_pay": 3,
     "refund_orders_time": 5,
-    "cost": 1581.55,
-    "ad_cost": 197.1,
-    "ad_ratio": 1.08,
-    "exposure_uv": 717,
-    "click_uv": 137,
-    "pay_uv": 8,
-    "roi": 14.04
+    "cost": 1769.17,
+    "ad_cost": 198.02,
+    "ad_ratio": 1.03,
+    "exposure_uv": 727,
+    "click_uv": 141,
+    "pay_uv": 9,
+    "roi": 13.06
    },
    "raw_titles": [
     "成交金额",
@@ -154,13 +154,13 @@
     "refund_time": 9774,
     "refund_orders_pay": 0,
     "refund_orders_time": 5,
-    "cost": 1334.55,
+    "cost": 1481.1,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 943,
-    "click_uv": 77,
+    "exposure_uv": 1037,
+    "click_uv": 89,
     "pay_uv": 2,
-    "roi": 4.59
+    "roi": 4.14
    },
    "raw_titles": [
     "成交金额",
@@ -199,13 +199,13 @@
     "refund_time": 13000,
     "refund_orders_pay": 3,
     "refund_orders_time": 10,
-    "cost": 1116.03,
-    "ad_cost": 115.13,
+    "cost": 1116.18,
+    "ad_cost": 115.28,
     "ad_ratio": 1.99,
-    "exposure_uv": 1368,
-    "click_uv": 167,
+    "exposure_uv": 1399,
+    "click_uv": 170,
     "pay_uv": 7,
-    "roi": 10.04
+    "roi": 10.03
    },
    "raw_titles": [
     "成交金额",
