@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 04:01",
+ "generated_at": "2026-12-30 04:22",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -68,8 +68,8 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 0.77,
-    "mktg_cost": 0.77,
+    "cost": 0.78,
+    "mktg_cost": 0.78,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -78,5 +78,7 @@
    }
   }
  },
- "errors": {}
+ "errors": {
+  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery="
+ }
 }
