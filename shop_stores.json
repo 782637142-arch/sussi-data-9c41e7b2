@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 04:43",
+ "generated_at": "2026-12-31 05:12",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,7 +22,7 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 164,
+    "exposure_uv": 166,
     "click_uv": 14,
     "pay_uv": 0,
     "roi": null
@@ -51,25 +51,25 @@
    "label": "奥莱店",
    "shop": "古色服饰服装专卖店",
    "today": {
-    "gmv": 524,
-    "gmv_trend": 98.06,
+    "gmv": 991,
+    "gmv_trend": 96.33,
     "gmv_dir": "down",
-    "orders": 1,
-    "orders_trend": 97.14,
+    "orders": 2,
+    "orders_trend": 94.29,
     "orders_dir": "down",
-    "pay_amount": 483.92,
-    "aov": 483.92,
-    "settled": 524,
+    "pay_amount": 910.92,
+    "aov": 455.46,
+    "settled": 991,
     "refund_pay_time": 0,
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 26.2,
+    "cost": 49.55,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 184,
+    "exposure_uv": 195,
     "click_uv": 15,
-    "pay_uv": 1,
+    "pay_uv": 2,
     "roi": 20
    },
    "raw_titles": [
@@ -112,7 +112,7 @@
     "cost": 415.25,
     "ad_cost": 0.95,
     "ad_ratio": null,
-    "exposure_uv": 77,
+    "exposure_uv": 80,
     "click_uv": 18,
     "pay_uv": 0,
     "roi": null
