@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30 14:01",
+ "generated_at": "2026-12-30 14:30",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-30 13:59",
+   "generated_at": "2026-12-30 14:29",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -95,9 +95,139 @@
     }
    }
   },
+  "aole": {
+   "shop": "古色服饰服装专卖店",
+   "generated_at": "2026-12-30 14:29",
+   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
+   "today": {
+    "sessions": 3,
+    "gmv": 12752,
+    "pay": 12549,
+    "refund": 5319,
+    "coupon": 258.88,
+    "live_now": 1
+   },
+   "last_session": {
+    "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+    "start": "2026-12-30 12:58",
+    "end": "",
+    "duration": "1小时31分16秒",
+    "pay": 4150,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+     "account": "古色奥莱服饰",
+     "start": "2026-12-30 10:17",
+     "end": "2026-12-30 12:03",
+     "duration": "1小时46分3秒",
+     "gmv": 5276,
+     "pay": 5274,
+     "coupon": 111.91,
+     "refund": 3553,
+     "coupon_rate": 32.94
+    },
+    {
+     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+     "account": "古色奥莱服饰",
+     "start": "2026-12-30 12:58",
+     "end": "",
+     "duration": "1小时31分16秒",
+     "gmv": 4271,
+     "pay": 4150,
+     "coupon": 93.51,
+     "refund": 694,
+     "coupon_rate": 16.72
+    },
+    {
+     "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+     "account": "古色奥莱服饰",
+     "start": "2026-12-30 08:21",
+     "end": "2026-12-30 09:56",
+     "duration": "1小时35分1秒",
+     "gmv": 3205,
+     "pay": 3125,
+     "coupon": 53.46,
+     "refund": 1072,
+     "coupon_rate": 34.3
+    }
+   ],
+   "slots": {
+    "early": {
+     "label": "早场",
+     "range": "07:00-13:00",
+     "sessions": 2,
+     "live_now": 1,
+     "start": "2026-12-30 08:21",
+     "end": "",
+     "minutes": 292,
+     "gmv": 12752,
+     "pay": 12549,
+     "refund": 5319,
+     "coupon": 258.88,
+     "list": [
+      {
+       "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+       "account": "古色奥莱服饰",
+       "start": "2026-12-30 08:21",
+       "end": "2026-12-30 12:03",
+       "duration": "1小时35分1秒",
+       "minutes": 201,
+       "gmv": 8481,
+       "pay": 8399,
+       "refund": 4625,
+       "coupon": 165.37,
+       "parts": 2
+      },
+      {
+       "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
+       "account": "古色奥莱服饰",
+       "start": "2026-12-30 12:58",
+       "end": "",
+       "duration": "1小时31分16秒",
+       "minutes": 91,
+       "gmv": 4271,
+       "pay": 4150,
+       "refund": 694,
+       "coupon": 93.51,
+       "parts": 1
+      }
+     ]
+    },
+    "mid": {
+     "label": "中场",
+     "range": "13:00-18:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    },
+    "late": {
+     "label": "晚场",
+     "range": "18:00-02:00",
+     "sessions": 0,
+     "live_now": 0,
+     "start": null,
+     "end": null,
+     "minutes": 0,
+     "gmv": 0,
+     "pay": 0,
+     "refund": 0,
+     "coupon": 0,
+     "list": []
+    }
+   }
+  },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-30 14:00",
+   "generated_at": "2026-12-30 14:29",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -215,10 +345,10 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-30 14:01",
+   "generated_at": "2026-12-30 14:30",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 3,
+    "sessions": 4,
     "gmv": 9190,
     "pay": 8870,
     "refund": 3134,
@@ -227,9 +357,9 @@
    },
    "last_session": {
     "title": "古色邀您共赏东西方美学",
-    "start": "2026-12-30 12:52",
+    "start": "2026-12-30 14:23",
     "end": "",
-    "duration": "1小时8分30秒",
+    "duration": "直播中",
     "pay": 0,
     "views": null
    },
@@ -261,9 +391,21 @@
     {
      "title": "古色邀您共赏东西方美学",
      "account": "古色女装旗舰店直播间",
-     "start": "2026-12-30 12:52",
+     "start": "2026-12-30 14:23",
      "end": "",
-     "duration": "1小时8分30秒",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": null,
+     "coupon_rate": null
+    },
+    {
+     "title": "古色邀您共赏东西方美学",
+     "account": "古色女装旗舰店直播间",
+     "start": "2026-12-30 12:52",
+     "end": "2026-12-30 14:10",
+     "duration": "1小时18分2秒",
      "gmv": 0,
      "pay": 0,
      "coupon": 0,
@@ -276,10 +418,10 @@
      "label": "早场",
      "range": "07:00-13:00",
      "sessions": 2,
-     "live_now": 1,
+     "live_now": 0,
      "start": "2026-12-30 08:32",
-     "end": "",
-     "minutes": 255,
+     "end": "2026-12-30 14:10",
+     "minutes": 265,
      "gmv": 9190,
      "pay": 8870,
      "refund": 3134,
@@ -302,9 +444,9 @@
        "title": "古色邀您共赏东西方美学",
        "account": "古色女装旗舰店直播间",
        "start": "2026-12-30 12:52",
-       "end": "",
-       "duration": "1小时8分30秒",
-       "minutes": 68,
+       "end": "2026-12-30 14:10",
+       "duration": "1小时18分2秒",
+       "minutes": 78,
        "gmv": 0,
        "pay": 0,
        "refund": null,
@@ -316,16 +458,30 @@
     "mid": {
      "label": "中场",
      "range": "13:00-18:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
+     "sessions": 1,
+     "live_now": 1,
+     "start": "2026-12-30 14:23",
+     "end": "",
      "minutes": 0,
      "gmv": 0,
      "pay": 0,
      "refund": 0,
      "coupon": 0,
-     "list": []
+     "list": [
+      {
+       "title": "古色邀您共赏东西方美学",
+       "account": "古色女装旗舰店直播间",
+       "start": "2026-12-30 14:23",
+       "end": "",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 0,
+       "pay": 0,
+       "refund": null,
+       "coupon": 0,
+       "parts": 1
+      }
+     ]
     },
     "late": {
      "label": "晚场",
@@ -345,7 +501,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-30 14:01",
+   "generated_at": "2026-12-30 14:30",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -403,7 +559,5 @@
    }
   }
  },
- "errors": {
-  "aole": "罗盘页面无数据（未登录或加载失败）"
- }
+ "errors": {}
 }
