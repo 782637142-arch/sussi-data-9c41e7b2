@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 23:16",
+ "generated_at": "2026-12-30 23:46",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 278,
  "pages": 3,
- "count": 8,
+ "count": 7,
  "items": [
   {
    "name": "SUSSI/古色26秋冬新款商场同款立领长袖收腰外套通勤风",
@@ -45,7 +45,7 @@
    "score": 90,
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_222e9c2b9405c36baa5ad1030ad83a42_sx_340199_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_222e9c2b9405c36baa5ad1030ad83a42_sx_340199_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色秋季穿搭荷叶领拼接无袖针织毛衣女士气质洋气高贵上衣",
@@ -102,20 +102,6 @@
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
    "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色秋冬时尚女装半身裙包臀黑色鱼尾半裙中长款显瘦气质",
-   "id": "3698672941022707769",
-   "sku": "111AY319322",
-   "price": 979,
-   "stock": 979,
-   "sales": 77,
-   "sell_src": "header",
-   "sell_head": "总销量",
-   "score": 96,
-   "on_shelf_at": "2026/12/29",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d9ffdbae6ba0a193a9a53eac8bc5b898_sx_491131_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
