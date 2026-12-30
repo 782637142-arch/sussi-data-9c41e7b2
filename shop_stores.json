@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 11:22",
+ "generated_at": "2026-12-30 11:42",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -69,7 +69,7 @@
     "cost": 517.45,
     "ad_cost": 64.05,
     "ad_ratio": 1.45,
-    "exposure_uv": 1450,
+    "exposure_uv": 1455,
     "click_uv": 214,
     "pay_uv": 13,
     "roi": 16.41
@@ -114,7 +114,7 @@
     "cost": 843.48,
     "ad_cost": 100.18,
     "ad_ratio": 3.63,
-    "exposure_uv": 662,
+    "exposure_uv": 663,
     "click_uv": 123,
     "pay_uv": 5,
     "roi": 9.44
@@ -143,26 +143,26 @@
    "label": "穿搭店",
    "shop": "古色女装旗舰店",
    "today": {
-    "gmv": 12600,
-    "gmv_trend": 55.81,
+    "gmv": 16500,
+    "gmv_trend": 41.99,
     "gmv_dir": "down",
-    "orders": 8,
-    "orders_trend": 57.89,
+    "orders": 11,
+    "orders_trend": 42.11,
     "orders_dir": "down",
-    "pay_amount": 11500,
-    "aov": 1440.22,
-    "settled": 5168,
+    "pay_amount": 15500,
+    "aov": 1405.62,
+    "settled": 9108,
     "refund_pay_time": 6673.83,
-    "refund_time": 7323.83,
+    "refund_time": 10100,
     "refund_orders_pay": 3,
-    "refund_orders_time": 5,
-    "cost": 3287.46,
-    "ad_cost": 201.32,
-    "ad_ratio": 3.9,
-    "exposure_uv": 1442,
-    "click_uv": 194,
-    "pay_uv": 8,
-    "roi": 3.83
+    "refund_orders_time": 6,
+    "cost": 4066.07,
+    "ad_cost": 248.85,
+    "ad_ratio": 2.73,
+    "exposure_uv": 1624,
+    "click_uv": 226,
+    "pay_uv": 11,
+    "roi": 4.06
    },
    "raw_titles": [
     "成交金额",
