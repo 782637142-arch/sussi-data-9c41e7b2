@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 23:58",
+ "generated_at": "2026-12-31 00:24",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,13 +8,13 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 953.3,
-    "mktg_cost": 953.3,
-    "net_gmv": 22040,
-    "net_orders": 14,
-    "roi": 23.12,
-    "order_cost": 68.09,
-    "refund_1h": 4022
+    "cost": null,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "aole": {
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 365.91,
-    "mktg_cost": 365.91,
-    "net_gmv": 9144,
-    "net_orders": 10,
-    "roi": 24.99,
-    "order_cost": 36.59,
-    "refund_1h": 9537
+    "cost": 0,
+    "mktg_cost": 0,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": null,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "yuxiang": {
@@ -38,13 +38,13 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 314.9,
-    "mktg_cost": 314.9,
-    "net_gmv": 9572,
-    "net_orders": 8,
-    "roi": 30.4,
-    "order_cost": 39.36,
-    "refund_1h": 7964
+    "cost": 0.28,
+    "mktg_cost": 0.28,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
    }
   },
   "chuanda": {
@@ -70,20 +70,17 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 375.37,
-    "mktg_cost": 494.8,
-    "net_gmv": 12409,
-    "net_orders": 9,
-    "roi": 25.08,
-    "order_cost": 41.71,
-    "refund_1h": 1235
-   },
-   "today_stale_at": "2026-12-30T15:33:11.556Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 0.08,
+    "mktg_cost": 0.08,
+    "net_gmv": 0,
+    "net_orders": 0,
+    "roi": 0,
+    "order_cost": null,
+    "refund_1h": 0
+   }
   }
  },
  "errors": {
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
