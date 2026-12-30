@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 13:34",
- "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
+ "generated_at": "2026-12-30 13:56",
+ "source": "巨量千川 · 各店账户今日（本机会话取数）",
  "stores": {
   "official": {
    "account": "SUSSI古色官方旗舰店",
@@ -79,6 +79,6 @@
   }
  },
  "errors": {
-  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery="
+  "official": "数据概览未取到"
  }
 }
