@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 07:34",
+ "generated_at": "2026-12-30 08:04",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -60,7 +60,9 @@
     "roi": null,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-30T00:04:24.389Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -75,10 +77,14 @@
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-30T00:04:34.336Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   }
  },
  "errors": {
-  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery="
+  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery=",
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
+  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
