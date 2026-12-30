@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 14:36",
+ "generated_at": "2026-12-30 14:56",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 278,
  "pages": 3,
- "count": 8,
+ "count": 7,
  "items": [
   {
    "name": "SUSSI/古色26秋冬新款商场同款立领长袖收腰外套通勤风",
@@ -17,7 +17,7 @@
    "score": 90,
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_e220ae035598bd404491db2e4a0a2de8_sx_47724_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_e220ae035598bd404491db2e4a0a2de8_sx_47724_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色冬季穿搭翻领斜襟一粒扣收腰长袖显瘦气质通勤女士外套",
@@ -73,7 +73,7 @@
    "score": 89,
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_696498fe7ceb5ff093a1b46fbea57824_sx_1166348_www2000-2000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_696498fe7ceb5ff093a1b46fbea57824_sx_1166348_www2000-2000~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色“浅简凤仪”气质洋气通勤百搭气质时尚修身醋酸薄款外套",
@@ -101,21 +101,7 @@
    "score": 100,
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色秋冬时尚女装半身裙包臀黑色鱼尾半裙中长款显瘦气质",
-   "id": "3698672941022707769",
-   "sku": "111AY319322",
-   "price": 979,
-   "stock": 979,
-   "sales": 76,
-   "sell_src": "header",
-   "sell_head": "总销量",
-   "score": 96,
-   "on_shelf_at": "2026/12/29",
-   "status": "售卖中",
-   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_d9ffdbae6ba0a193a9a53eac8bc5b898_sx_491131_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_8010e9c0dbbca37fa2cb2c2a5230f2d2_sx_280322_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
