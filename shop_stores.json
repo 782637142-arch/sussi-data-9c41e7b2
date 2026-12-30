@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 17:54",
+ "generated_at": "2026-12-30 18:24",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 1103.37,
     "ad_cost": 372.57,
     "ad_ratio": 3.21,
-    "exposure_uv": 1930,
-    "click_uv": 205,
+    "exposure_uv": 1966,
+    "click_uv": 207,
     "pay_uv": 6,
     "roi": 11.87
    },
@@ -67,8 +67,8 @@
     "cost": 1588.11,
     "ad_cost": 319.41,
     "ad_ratio": 2.43,
-    "exposure_uv": 2949,
-    "click_uv": 426,
+    "exposure_uv": 3008,
+    "click_uv": 429,
     "pay_uv": 26,
     "roi": 15.36
    },
@@ -109,13 +109,13 @@
     "refund_time": 13900,
     "refund_orders_pay": 6,
     "refund_orders_time": 11,
-    "cost": 2188.73,
-    "ad_cost": 273.23,
-    "ad_ratio": 2.85,
-    "exposure_uv": 1082,
-    "click_uv": 202,
+    "cost": 2396.17,
+    "ad_cost": 273.52,
+    "ad_ratio": 2.86,
+    "exposure_uv": 1110,
+    "click_uv": 207,
     "pay_uv": 9,
-    "roi": 8
+    "roi": 7.3
    },
    "raw_titles": [
     "成交金额",
@@ -151,16 +151,16 @@
     "aov": 1670.56,
     "settled": 14900,
     "refund_pay_time": 17400,
-    "refund_time": 30600,
+    "refund_time": 35600,
     "refund_orders_pay": 9,
-    "refund_orders_time": 17,
-    "cost": 6610.83,
-    "ad_cost": 468.86,
-    "ad_ratio": 3.14,
-    "exposure_uv": 3114,
-    "click_uv": 480,
+    "refund_orders_time": 19,
+    "cost": 6763.65,
+    "ad_cost": 475.13,
+    "ad_ratio": 3.18,
+    "exposure_uv": 3228,
+    "click_uv": 492,
     "pay_uv": 19,
-    "roi": 5.1
+    "roi": 4.98
    },
    "raw_titles": [
     "成交金额",
@@ -196,13 +196,13 @@
     "aov": 803.01,
     "settled": 8626,
     "refund_pay_time": 20200,
-    "refund_time": 32900,
+    "refund_time": 33700,
     "refund_orders_pay": 26,
-    "refund_orders_time": 36,
-    "cost": 2963.38,
-    "ad_cost": 14.77,
-    "ad_ratio": 0.17,
-    "exposure_uv": 3601,
+    "refund_orders_time": 37,
+    "cost": 2965.05,
+    "ad_cost": 16.44,
+    "ad_ratio": 0.19,
+    "exposure_uv": 3655,
     "click_uv": 260,
     "pay_uv": 35,
     "roi": 10.46
