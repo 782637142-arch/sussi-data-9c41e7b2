@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 11:31",
+ "generated_at": "2026-12-30 11:51",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -23,13 +23,13 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 115.73,
-    "mktg_cost": 115.73,
+    "cost": 161.05,
+    "mktg_cost": 161.05,
     "net_gmv": 2730,
     "net_orders": 4,
-    "roi": 23.59,
-    "order_cost": 28.93,
-    "refund_1h": 2753
+    "roi": 16.95,
+    "order_cost": 40.26,
+    "refund_1h": 3917
    }
   },
   "yuxiang": {
@@ -72,22 +72,19 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 6.02,
-    "mktg_cost": 6.02,
+    "cost": 6.63,
+    "mktg_cost": 6.63,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-30T03:31:47.387Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   }
  },
  "errors": {
-  "official": "数据概览未取到 @https://compass.jinritemai.com/shop/live-overview?r=1798601452280",
+  "official": "数据概览未取到 @https://business.oceanengine.com/login?appKey=80&customQuery=",
   "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
