@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-30 08:31",
+ "generated_at": "2026-12-30 09:01",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-30 08:29",
+   "generated_at": "2026-12-30 09:00",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
-    "gmv": 0,
-    "pay": 0,
-    "refund": 0,
-    "coupon": 2.6,
+    "gmv": 1728,
+    "pay": 1648,
+    "refund": 1072,
+    "coupon": 18.73,
     "live_now": 1
    },
    "last_session": {
@@ -19,7 +19,7 @@
     "start": "2026-12-30 08:21",
     "end": "",
     "duration": "直播中",
-    "pay": 0,
+    "pay": 1648,
     "views": null
    },
    "sessions": [
@@ -29,11 +29,11 @@
      "start": "2026-12-30 08:21",
      "end": "",
      "duration": "",
-     "gmv": 0,
-     "pay": 0,
-     "coupon": 2.6,
-     "refund": 0,
-     "coupon_rate": 23.53
+     "gmv": 1728,
+     "pay": 1648,
+     "coupon": 18.73,
+     "refund": 1072,
+     "coupon_rate": 65.05
     }
    ],
    "slots": {
@@ -45,10 +45,10 @@
      "start": "2026-12-30 08:21",
      "end": "",
      "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 2.6,
+     "gmv": 1728,
+     "pay": 1648,
+     "refund": 1072,
+     "coupon": 18.73,
      "list": [
       {
        "title": "「古色SUSSI·繁花美誉，衣如其人，冬季上新」",
@@ -57,10 +57,10 @@
        "end": "",
        "duration": "",
        "minutes": 0,
-       "gmv": 0,
-       "pay": 0,
-       "refund": 0,
-       "coupon": 2.6,
+       "gmv": 1728,
+       "pay": 1648,
+       "refund": 1072,
+       "coupon": 18.73,
        "parts": 1
       }
      ]
@@ -97,32 +97,66 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-30 08:30",
+   "generated_at": "2026-12-30 09:00",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 0,
+    "sessions": 1,
     "gmv": 0,
     "pay": 0,
     "refund": 0,
     "coupon": 0,
-    "live_now": 0
+    "live_now": 1
    },
-   "last_session": null,
-   "sessions": [],
+   "last_session": {
+    "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+    "start": "2026-12-30 08:57",
+    "end": "",
+    "duration": "直播中",
+    "pay": 0,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+     "account": "SUSSI古色女装旗舰店官方号",
+     "start": "2026-12-30 08:57",
+     "end": "",
+     "duration": "",
+     "gmv": 0,
+     "pay": 0,
+     "coupon": 0,
+     "refund": 0,
+     "coupon_rate": 0
+    }
+   ],
    "slots": {
     "early": {
      "label": "早场",
      "range": "07:00-13:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
+     "sessions": 1,
+     "live_now": 1,
+     "start": "2026-12-30 08:57",
+     "end": "",
      "minutes": 0,
      "gmv": 0,
      "pay": 0,
      "refund": 0,
      "coupon": 0,
-     "list": []
+     "list": [
+      {
+       "title": "【古色SUSS】歲月沉香，衣如其人——新款上新",
+       "account": "SUSSI古色女装旗舰店官方号",
+       "start": "2026-12-30 08:57",
+       "end": "",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 0,
+       "pay": 0,
+       "refund": 0,
+       "coupon": 0,
+       "parts": 1
+      }
+     ]
     },
     "mid": {
      "label": "中场",
@@ -156,91 +190,66 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-30 08:31",
+   "generated_at": "2026-12-30 09:00",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
-    "sessions": 0,
-    "gmv": 0,
-    "pay": 0,
-    "refund": 0,
+    "sessions": 1,
+    "gmv": 3316,
+    "pay": 3156,
+    "refund": 2288,
     "coupon": 0,
-    "live_now": 0
+    "live_now": 1
    },
-   "last_session": null,
-   "sessions": [],
-   "slots": {
-    "early": {
-     "label": "早场",
-     "range": "07:00-13:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
+   "last_session": {
+    "title": "古色邀您共赏东西方美学",
+    "start": "2026-12-30 08:32",
+    "end": "",
+    "duration": "直播中",
+    "pay": 3156,
+    "views": null
+   },
+   "sessions": [
+    {
+     "title": "古色邀您共赏东西方美学",
+     "account": "古色女装旗舰店直播间",
+     "start": "2026-12-30 08:32",
+     "end": "",
+     "duration": "",
+     "gmv": 3316,
+     "pay": 3156,
      "coupon": 0,
-     "list": []
-    },
-    "mid": {
-     "label": "中场",
-     "range": "13:00-18:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
-    },
-    "late": {
-     "label": "晚场",
-     "range": "18:00-02:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
-     "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
-     "coupon": 0,
-     "list": []
+     "refund": 2288,
+     "coupon_rate": 72.5
     }
-   }
-  },
-  "jingxuan": {
-   "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-30 08:31",
-   "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
-   "today": {
-    "sessions": 0,
-    "gmv": 0,
-    "pay": 0,
-    "refund": 0,
-    "coupon": 0,
-    "live_now": 0
-   },
-   "last_session": null,
-   "sessions": [],
+   ],
    "slots": {
     "early": {
      "label": "早场",
      "range": "07:00-13:00",
-     "sessions": 0,
-     "live_now": 0,
-     "start": null,
-     "end": null,
+     "sessions": 1,
+     "live_now": 1,
+     "start": "2026-12-30 08:32",
+     "end": "",
      "minutes": 0,
-     "gmv": 0,
-     "pay": 0,
-     "refund": 0,
+     "gmv": 3316,
+     "pay": 3156,
+     "refund": 2288,
      "coupon": 0,
-     "list": []
+     "list": [
+      {
+       "title": "古色邀您共赏东西方美学",
+       "account": "古色女装旗舰店直播间",
+       "start": "2026-12-30 08:32",
+       "end": "",
+       "duration": "",
+       "minutes": 0,
+       "gmv": 3316,
+       "pay": 3156,
+       "refund": 2288,
+       "coupon": 0,
+       "parts": 1
+      }
+     ]
     },
     "mid": {
      "label": "中场",
@@ -274,6 +283,7 @@
   }
  },
  "errors": {
-  "official": "罗盘页面无数据（未登录或加载失败）"
+  "official": "罗盘页面无数据（未登录或加载失败）",
+  "jingxuan": "罗盘页面无数据（未登录或加载失败）"
  }
 }
