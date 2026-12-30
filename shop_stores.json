@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 00:44",
+ "generated_at": "2026-12-31 03:14",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 33,
-    "click_uv": 5,
+    "exposure_uv": 79,
+    "click_uv": 9,
     "pay_uv": 0,
     "roi": null
    },
@@ -109,11 +109,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 138.32,
-    "ad_cost": 0.22,
+    "cost": 277.15,
+    "ad_cost": 0.95,
     "ad_ratio": null,
-    "exposure_uv": 14,
-    "click_uv": 4,
+    "exposure_uv": 72,
+    "click_uv": 13,
     "pay_uv": 0,
     "roi": null
    },
@@ -157,8 +157,8 @@
     "cost": 439.65,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 35,
-    "click_uv": 7,
+    "exposure_uv": 82,
+    "click_uv": 13,
     "pay_uv": 0,
     "roi": null
    },
@@ -187,8 +187,8 @@
    "shop": "SUSSI古色服饰专卖店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -199,11 +199,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0.07,
-    "ad_cost": 0.07,
+    "cost": 1.19,
+    "ad_cost": 1.19,
     "ad_ratio": null,
-    "exposure_uv": 25,
-    "click_uv": 1,
+    "exposure_uv": 169,
+    "click_uv": 11,
     "pay_uv": 0,
     "roi": null
    },
