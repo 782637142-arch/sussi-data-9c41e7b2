@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 21:05",
+ "generated_at": "2026-12-31 21:29",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -19,11 +19,11 @@
     "refund_time": 9783.3,
     "refund_orders_pay": 1,
     "refund_orders_time": 7,
-    "cost": 703.21,
-    "ad_cost": 181.21,
+    "cost": 703.22,
+    "ad_cost": 181.22,
     "ad_ratio": 5.39,
-    "exposure_uv": 1857,
-    "click_uv": 186,
+    "exposure_uv": 1896,
+    "click_uv": 193,
     "pay_uv": 3,
     "roi": 8.09
    },
@@ -67,8 +67,8 @@
     "cost": 583.02,
     "ad_cost": 161.67,
     "ad_ratio": 2.64,
-    "exposure_uv": 2591,
-    "click_uv": 320,
+    "exposure_uv": 2641,
+    "click_uv": 323,
     "pay_uv": 17,
     "roi": 14.45
    },
@@ -109,13 +109,13 @@
     "refund_time": 15500,
     "refund_orders_pay": 5,
     "refund_orders_time": 11,
-    "cost": 3054.39,
-    "ad_cost": 306.34,
+    "cost": 3479.13,
+    "ad_cost": 306.78,
     "ad_ratio": 1.7,
-    "exposure_uv": 1253,
-    "click_uv": 277,
+    "exposure_uv": 1264,
+    "click_uv": 281,
     "pay_uv": 15,
-    "roi": 8.15
+    "roi": 7.16
    },
    "raw_titles": [
     "成交金额",
@@ -154,13 +154,13 @@
     "refund_time": 79100,
     "refund_orders_pay": 28,
     "refund_orders_time": 39,
-    "cost": 12000,
-    "ad_cost": 626.21,
-    "ad_ratio": 23.2,
-    "exposure_uv": 3768,
-    "click_uv": 618,
+    "cost": 11800,
+    "ad_cost": 626.89,
+    "ad_ratio": 23.23,
+    "exposure_uv": 3845,
+    "click_uv": 626,
     "pay_uv": 25,
-    "roi": 5.69
+    "roi": 5.79
    },
    "raw_titles": [
     "成交金额",
