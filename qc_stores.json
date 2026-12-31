@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 15:49",
+ "generated_at": "2026-12-31 16:13",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
  "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径",
@@ -13,11 +13,11 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 972.4,
+    "cost": 976.46,
     "net_gmv": 21808,
     "net_orders": 13,
-    "roi": 22.43,
-    "order_cost": 74.8,
+    "roi": 22.33,
+    "order_cost": 75.11,
     "refund_1h": 9636,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -33,11 +33,11 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 160.18,
-    "net_gmv": 3256,
-    "net_orders": 11,
-    "roi": 20.33,
-    "order_cost": 14.56,
+    "cost": 172.49,
+    "net_gmv": 3946,
+    "net_orders": 13,
+    "roi": 22.88,
+    "order_cost": 13.27,
     "refund_1h": 1247,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -50,11 +50,11 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 335.83,
+    "cost": 335.99,
     "net_gmv": 20940,
     "net_orders": 16,
-    "roi": 62.35,
-    "order_cost": 20.99,
+    "roi": 62.32,
+    "order_cost": 21,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -79,7 +79,9 @@
     "empty": false
    },
    "merged_into": "official",
-   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数"
+   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数",
+   "today_stale_at": "2026-12-31T08:12:51.276Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -87,11 +89,11 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 242.96,
+    "cost": 243.24,
     "net_gmv": 2590,
     "net_orders": 2,
-    "roi": 9.44,
-    "order_cost": 121.48,
+    "roi": 9.43,
+    "order_cost": 121.62,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -99,5 +101,7 @@
    }
   }
  },
- "errors": {}
+ "errors": {
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
+ }
 }
