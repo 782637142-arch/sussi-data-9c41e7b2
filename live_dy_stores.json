@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31 07:48",
+ "generated_at": "2026-12-31 08:08",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-31 07:46",
+   "generated_at": "2026-12-31 08:06",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -63,7 +63,7 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-31 07:46",
+   "generated_at": "2026-12-31 08:07",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -121,8 +121,8 @@
    }
   },
   "yuxiang": {
-   "shop": null,
-   "generated_at": "2026-12-31 07:47",
+   "shop": "SUSSI古色女装旗舰店",
+   "generated_at": "2026-12-31 08:07",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -181,7 +181,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-31 07:48",
+   "generated_at": "2026-12-31 08:08",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 0,
@@ -240,7 +240,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-31 07:48",
+   "generated_at": "2026-12-31 08:08",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -254,7 +254,7 @@
     "title": "小米平板限时优惠！",
     "start": "2026-12-31 07:00",
     "end": "",
-    "duration": "直播中",
+    "duration": "1小时8分2秒",
     "pay": 0,
     "views": null
    },
@@ -264,7 +264,7 @@
      "account": "小米平板精选直播间",
      "start": "2026-12-31 07:00",
      "end": "",
-     "duration": "",
+     "duration": "1小时8分2秒",
      "gmv": 0,
      "pay": 0,
      "coupon": 0,
@@ -280,7 +280,7 @@
      "live_now": 1,
      "start": "2026-12-31 07:00",
      "end": "",
-     "minutes": 0,
+     "minutes": 68,
      "gmv": 0,
      "pay": 0,
      "refund": 0,
@@ -291,8 +291,8 @@
        "account": "小米平板精选直播间",
        "start": "2026-12-31 07:00",
        "end": "",
-       "duration": "",
-       "minutes": 0,
+       "duration": "1小时8分2秒",
+       "minutes": 68,
        "gmv": 0,
        "pay": 0,
        "refund": null,
