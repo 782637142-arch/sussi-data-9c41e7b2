@@ -1,0 +1,109 @@
+{
+  "version": "2026-12-31",
+  "title": "SUSSI 工作台取数标准流程（定死，不许回退旧逻辑）",
+  "owner": "SUSSI 五店",
+  "principles": [
+    "抓空/失败一律保留上一轮值并标 carried（stale），绝不写 0、绝不覆盖基线",
+    "未开播写「暂未开播」，取不到写「未取得」，两者不许混用",
+    "每轮采集前按 URL / 作品去重，不重复抓、不重复计",
+    "五店各用独立 Edge profile + 独立实例，登录态与取数只在各自窗口内进行",
+    "只在该店已打开的原标签内导航/刷新，禁止 Target.createTarget 新开标签（缺页只允许补 1 个临时标签、用完立即关闭）",
+    "页面只放数据 / 数据时间 / stale 短标注 / 诊断，口径差异写进汇报不上页面",
+    "登录态没掉就不许拿「掉登录」当借口，也不许让老板扫码"
+  ],
+  "modules": [
+    {
+      "key": "dd_trade",
+      "name": "抖店订单 / 售后",
+      "script": "dd_trade.js",
+      "runner": "run_dd_trade.ps1",
+      "hidden": "dd_trade_hidden.vbs",
+      "task": "SUSSI_DD_TRADE",
+      "interval_min": 30,
+      "output": "dd_trade.json",
+      "per_store": true,
+      "empty_rule": "单店抓空时保留上一轮并写 carried:true + carried_at；不写 0",
+      "baseline_rule": "少于 5 店 ok 的那一轮不得覆盖基线（保留上一轮全量文件）",
+      "stale_alert_min": 30
+    },
+    {
+      "key": "qc_stores",
+      "name": "巨量千川（投放）",
+      "script": "fetch_qc3_multi.js",
+      "runner": "run_fetch.cmd",
+      "task": "SUSSI_SELL_MULTI",
+      "interval_min": 240,
+      "output": "qc_stores.json",
+      "per_store": true,
+      "empty_rule": "消耗未读到且净成交/净订单为 0 → 判「未取得」（empty:true），不写 0；并在 missing 里列出该店",
+      "caliber": "净成交＝广告归因口径，一个千川账户可挂多个抖音号（官方店账户挂 2 个），含直播/短视频/商品卡全域成交并扣 1 小时退款，禁止与单店成交额、单场直播 GMV 比大小",
+      "window_rule": "每店记录 win_start/win_end，必须是当日 00:00–now，否则判脏数据",
+      "stale_alert_min": 30
+    },
+    {
+      "key": "live_dy_stores",
+      "name": "抖音直播（罗盘）",
+      "script": "fetch_dylive_multi.js",
+      "runner": "run_fetch.cmd",
+      "task": "SUSSI_SELL_MULTI",
+      "interval_min": 240,
+      "output": "live_dy_stores.json",
+      "empty_rule": "抓空保留上一轮 + carried；快照 generated_at 不是今天的不许当今日场次（页面已加快照日期闸门）",
+      "stale_alert_min": 30
+    },
+    {
+      "key": "live_metrics",
+      "name": "直播指标 / 场次明细",
+      "script": "fetch_live_metrics.js",
+      "runner": "run_live_metrics.ps1",
+      "hidden": "live_metrics_hidden.vbs",
+      "task": "SUSSI_LIVE_METRICS",
+      "interval_min": 10,
+      "output": "live_metrics.json",
+      "empty_rule": "字段级保留：抓不到的字段沿用上一轮值并标 carried，整轮抓空保留整份旧文件",
+      "stale_alert_min": 30
+    },
+    {
+      "key": "live_rt",
+      "name": "实时兜底",
+      "script": "poll_live_rt.js",
+      "hidden": "live_rt_hidden.vbs",
+      "task": "SUSSI_LIVE_RT",
+      "interval_min": 2,
+      "output": "live_rt.json",
+      "empty_rule": "只做兜底展示，标 stale 后不得当作实时值",
+      "stale_alert_min": 10
+    },
+    {
+      "key": "diagnosis",
+      "name": "诊断（Muse 条目）",
+      "script": "(外部推送 → GitHub → 网关拉取)",
+      "task": "SUSSI_GATE_WATCHDOG",
+      "interval_min": 1,
+      "output": "gate/cache/diagnosis.json",
+      "empty_rule": "网关必须每次从仓库拉最新版写入 gate/cache；页面诊断卡必须显示 diagnosis.generated_at 与条数，不能拿店铺数据时间冒充诊断时间",
+      "stale_alert_min": 720
+    }
+  ],
+  "change_protocol": [
+    "1. 改动前先锁模块（maint.js start <模块>），页面对该模块显示「维护中」",
+    "2. 改脚本/页面，改完手动跑一轮该模块取数",
+    "3. 手动跑一轮验收：五店时间戳全部为本轮、条数对得上、无串店、跨天口径重置",
+    "4. 验收通过才解锁（maint.js end <模块>）；不通过不许上线，保持维护中并回报"
+  ],
+  "regression_check": [
+    "五店时间戳（dd_trade / qc_stores / live_dy_stores / live_metrics / live_rt 各自 generated_at）",
+    "条数（商品在售条数、诊断条目数 25、直播场次数）",
+    "未取得是否被写成了 0",
+    "是否串店（页面店铺名与账户名一致）",
+    "跨天是否重置（昨日场次不许出现在今日卡）"
+  ],
+  "alert": {
+    "channel": "飞书",
+    "rule": "任一模块 generated_at 落后当前时间超过 stale_alert_min 分钟 → 发飞书告警，内容含模块名、最后更新时间、落后分钟数",
+    "script": "check_stale.ps1",
+    "task": "SUSSI_STALE_ALERT",
+    "interval_min": 15,
+    "dedupe": "同一模块同一轮点火只报一次，恢复后写一条恢复通知"
+  }
+}
