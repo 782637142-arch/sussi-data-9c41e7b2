@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 15:24",
+ "generated_at": "2026-12-31 15:49",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
  "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径",
@@ -13,11 +13,11 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 936.94,
+    "cost": 972.4,
     "net_gmv": 21808,
     "net_orders": 13,
-    "roi": 23.28,
-    "order_cost": 72.07,
+    "roi": 22.43,
+    "order_cost": 74.8,
     "refund_1h": 9636,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -33,12 +33,12 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 131.08,
-    "net_gmv": 2823,
-    "net_orders": 10,
-    "roi": 21.54,
-    "order_cost": 13.11,
-    "refund_1h": 557,
+    "cost": 160.18,
+    "net_gmv": 3256,
+    "net_orders": 11,
+    "roi": 20.33,
+    "order_cost": 14.56,
+    "refund_1h": 1247,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
@@ -50,18 +50,16 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 335.52,
+    "cost": 335.83,
     "net_gmv": 20940,
     "net_orders": 16,
-    "roi": 62.41,
-    "order_cost": 20.97,
+    "roi": 62.35,
+    "order_cost": 20.99,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
-   },
-   "today_stale_at": "2026-12-31T07:23:23.231Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   },
   "chuanda": {
    "account": "sussi穿搭号青岛分公司",
@@ -89,11 +87,11 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 242.83,
+    "cost": 242.96,
     "net_gmv": 2590,
     "net_orders": 2,
-    "roi": 9.45,
-    "order_cost": 121.42,
+    "roi": 9.44,
+    "order_cost": 121.48,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -101,7 +99,5 @@
    }
   }
  },
- "errors": {
-  "yuxiang": "empty-extract：页面未读到指标，已保留旧值"
- }
+ "errors": {}
 }
