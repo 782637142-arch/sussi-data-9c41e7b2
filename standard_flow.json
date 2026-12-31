@@ -90,7 +90,9 @@
     "1. 改动前先锁模块（maint.js start <模块>），页面对该模块显示「维护中」",
     "2. 改脚本/页面，改完手动跑一轮该模块取数",
     "3. 手动跑一轮验收：五店时间戳全部为本轮、条数对得上、无串店、跨天口径重置",
-    "4. 验收通过才解锁（maint.js end <模块>）；不通过不许上线，保持维护中并回报"
+    "4. 验收通过才解锁（maint.js end <模块>）；不通过不许上线，保持维护中并回报",
+    "5. 改 qa.js / 索引脚本前锁 gate 模块，改完重启 gate 跑一轮问答验收（数据行带店名+时间+口径）并核 /api/qa/* 403",
+    "6. 改 manifest/sw 后核 Page.getInstallabilityErrors 为空、SW 缓存的只有外壳路径"
   ],
   "regression_check": [
     "五店时间戳（dd_trade / qc_stores / live_dy_stores / live_metrics / live_rt 各自 generated_at）",
@@ -114,5 +116,26 @@
     "why": "jsdelivr 对 GitHub 文件有最长 12 小时缓存，2026-12-31 曾把 diagnosis 覆盖回 12-30 20:37",
     "impl": "gate/server.js fetchRemote() genOf() 比较；日志关键字「拒绝旧副本」",
     "updated_at": "2026-12-31 14:20"
+  },
+  "qa_dashboard": {
+    "entry": "工作台左侧导航「问小小酥」+ 手机底部导航同入口",
+    "agent": "sussi-qa",
+    "session": "agent:sussi-qa:dashboard:workbench",
+    "not_wechat": "会话前缀 agent:sussi-qa:dashboard:*，该 agent 无微信/飞书渠道绑定，问答不会回到微信；微信入口（main）保持原样",
+    "index": "hourly / daily7 / daily_hist / dd_trade / diagnosis 摊平成 店·日期·指标 记录，gate/cache/qa_index.json，10 分钟自动重建",
+    "answer_format": "先报店名+数据时间+口径，查不到写「未取得」，不填 0、不用旧值",
+    "tools": "allow=read,view_image,sessions_list,sessions_history,session_status；deny=exec,process,write,edit,apply_patch,browser,canvas,cron,gateway,sessions_send,sessions_spawn,automations",
+    "token": "gateway token 只在 gate 服务端读取（D:/OpenClaw/gateway.token），页面不持有",
+    "deny_unapproved": "未审批设备首页只给申请页，/api/qa/* 一律 403",
+    "chat_history": "问答对话与微信侧分开，同用一份数据/记忆层"
+  },
+  "pwa": {
+    "name": "SUSSI工作台",
+    "display": "standalone（display_override 含 fullscreen）",
+    "theme": "#7A1F2B 酒红",
+    "icons": "192/512 酒红底白字 S（pwa/icons）",
+    "sw": "只缓存外壳（manifest+图标+页面 HTML network-first）；/api/* 完全不进 SW，禁止离线旧数冒充",
+    "install": "Edge 地址栏安装 / 手机浏览器「添加到主屏幕」",
+    "approval": "设备审批规则不变，未审批看不到入口"
   }
 }
