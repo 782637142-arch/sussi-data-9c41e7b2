@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31 16:10",
+ "generated_at": "2026-12-31 16:41",
  "source": "抖音电商罗盘 · 各店直播概览（自营 + 合作账号，本机会话取数）",
  "stores": {
   "official": {
    "shop": "SUSSI古色官方旗舰店",
-   "generated_at": "2026-12-31 16:09",
+   "generated_at": "2026-12-31 16:39",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -97,13 +97,13 @@
   },
   "aole": {
    "shop": "古色服饰服装专卖店",
-   "generated_at": "2026-12-31 16:09",
+   "generated_at": "2026-12-31 16:40",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
     "gmv": 5193,
     "pay": 5193,
-    "refund": 1247,
+    "refund": 1446,
     "coupon": 172.22,
     "live_now": 0
    },
@@ -125,7 +125,7 @@
      "gmv": 5193,
      "pay": 5193,
      "coupon": 172.22,
-     "refund": 1247,
+     "refund": 1446,
      "coupon_rate": 36.75
     }
    ],
@@ -140,7 +140,7 @@
      "minutes": 181,
      "gmv": 5193,
      "pay": 5193,
-     "refund": 1247,
+     "refund": 1446,
      "coupon": 172.22,
      "list": [
       {
@@ -152,7 +152,7 @@
        "minutes": 181,
        "gmv": 5193,
        "pay": 5193,
-       "refund": 1247,
+       "refund": 1446,
        "coupon": 172.22,
        "parts": 1
       }
@@ -190,7 +190,7 @@
   },
   "yuxiang": {
    "shop": "SUSSI古色女装旗舰店",
-   "generated_at": "2026-12-31 16:10",
+   "generated_at": "2026-12-31 16:40",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
@@ -283,7 +283,7 @@
   },
   "chuanda": {
    "shop": "古色女装旗舰店",
-   "generated_at": "2026-12-31 16:10",
+   "generated_at": "2026-12-31 16:40",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 2,
@@ -401,7 +401,7 @@
   },
   "jingxuan": {
    "shop": "SUSSI古色服饰专卖店",
-   "generated_at": "2026-12-31 16:10",
+   "generated_at": "2026-12-31 16:41",
    "source": "抖音电商罗盘 · 直播概览（本店自营 + 合作账号）",
    "today": {
     "sessions": 1,
