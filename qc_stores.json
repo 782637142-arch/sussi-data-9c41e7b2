@@ -1,6 +1,12 @@
 {
- "generated_at": "2026-12-31 13:24",
+ "generated_at": "2026-12-31 13:52",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
+ "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
+ "caliber": "千川「净成交金额」是广告归因口径：一个千川账户可挂多个抖音号（官方旗舰店账户挂了 2 个：SUSSI古色官方旗舰店 + 古色女装旗舰店直播间），且含直播/短视频/商品卡全域成交、扣 1 小时内退款。禁止与「单店成交额」「单场直播 GMV」直接比大小。",
+ "missing": [
+  "chuanda"
+ ],
+ "sanitized": 0,
  "stores": {
   "official": {
    "account": "SUSSI古色官方旗舰店",
@@ -8,13 +14,15 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 780.83,
-    "mktg_cost": 780.83,
+    "cost": 835.43,
     "net_gmv": 15799,
     "net_orders": 10,
-    "roi": 20.23,
-    "order_cost": 78.08,
-    "refund_1h": 9636
+    "roi": 18.91,
+    "order_cost": 83.54,
+    "refund_1h": 9636,
+    "win_start": "2026-12-31",
+    "win_end": "2026-12-31",
+    "empty": false
    }
   },
   "aole": {
@@ -24,13 +32,14 @@
    "qc_shop_id": "102511144",
    "today": {
     "cost": 5.99,
-    "mktg_cost": 5.99,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-31T05:51:31.621Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -39,7 +48,6 @@
    "qc_shop_id": "48438123",
    "today": {
     "cost": 334.95,
-    "mktg_cost": 334.95,
     "net_gmv": 20940,
     "net_orders": 16,
     "roi": 62.52,
@@ -56,12 +64,16 @@
    "qc_shop_id": "175217122",
    "today": {
     "cost": null,
-    "mktg_cost": 0,
-    "net_gmv": 0,
-    "net_orders": 0,
+    "net_gmv": null,
+    "net_orders": null,
     "roi": null,
+    "settle_rate": null,
+    "refund_1h": null,
     "order_cost": null,
-    "refund_1h": 0
+    "total_cost": null,
+    "win_start": null,
+    "win_end": null,
+    "empty": true
    },
    "today_stale_at": "2026-12-31T05:24:18.726Z",
    "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
@@ -73,7 +85,6 @@
    "qc_shop_id": "175221831",
    "today": {
     "cost": 240.46,
-    "mktg_cost": 271.74,
     "net_gmv": 2590,
     "net_orders": 2,
     "roi": 9.53,
@@ -85,6 +96,7 @@
   }
  },
  "errors": {
+  "aole": "empty-extract：页面未读到指标，已保留旧值",
   "yuxiang": "empty-extract：页面未读到指标，已保留旧值",
   "chuanda": "empty-extract：页面未读到指标，已保留旧值",
   "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
