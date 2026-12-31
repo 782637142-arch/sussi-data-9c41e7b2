@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 18:43",
+ "generated_at": "2026-12-31 19:08",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
  "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径",
@@ -42,7 +42,9 @@
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
-   }
+   },
+   "today_stale_at": "2026-12-31T11:08:10.275Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -50,11 +52,11 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 337.87,
-    "net_gmv": 20940,
-    "net_orders": 16,
-    "roi": 61.98,
-    "order_cost": 21.12,
+    "cost": 338.02,
+    "net_gmv": 22321,
+    "net_orders": 17,
+    "roi": 66.03,
+    "order_cost": 19.88,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
@@ -67,21 +69,19 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 0.24,
-    "mktg_cost": 0.24,
+    "cost": 0.7,
+    "mktg_cost": 0.7,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
     "order_cost": null,
-    "refund_1h": 0,
+    "refund_1h": 2931,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
    },
    "merged_into": "official",
-   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数",
-   "today_stale_at": "2026-12-31T10:43:17.805Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数"
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -89,22 +89,19 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 243.9,
+    "cost": 244.25,
     "net_gmv": 2590,
     "net_orders": 2,
-    "roi": 9.41,
-    "order_cost": 121.95,
+    "roi": 9.4,
+    "order_cost": 122.13,
     "refund_1h": 0,
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
-   },
-   "today_stale_at": "2026-12-31T10:12:40.243Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   }
  },
  "errors": {
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值",
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
+  "aole": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
