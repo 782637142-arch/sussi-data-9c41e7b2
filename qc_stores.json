@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 11:44",
+ "generated_at": "2026-12-31 12:09",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "stores": {
   "official": {
@@ -8,12 +8,12 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 731.73,
-    "mktg_cost": 731.73,
+    "cost": 734.25,
+    "mktg_cost": 734.25,
     "net_gmv": 15799,
     "net_orders": 10,
-    "roi": 21.59,
-    "order_cost": 73.17,
+    "roi": 21.52,
+    "order_cost": 73.43,
     "refund_1h": 9636
    }
   },
@@ -30,7 +30,9 @@
     "roi": null,
     "order_cost": null,
     "refund_1h": 0
-   }
+   },
+   "today_stale_at": "2026-12-31T04:09:01.660Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -38,12 +40,12 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 300.08,
-    "mktg_cost": 300.08,
-    "net_gmv": 17118,
-    "net_orders": 13,
-    "roi": 57.04,
-    "order_cost": 23.08,
+    "cost": 334.54,
+    "mktg_cost": 334.54,
+    "net_gmv": 20940,
+    "net_orders": 16,
+    "roi": 62.59,
+    "order_cost": 20.91,
     "refund_1h": 0
    }
   },
@@ -68,15 +70,17 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 232.28,
-    "mktg_cost": 239.7,
+    "cost": 239.3,
+    "mktg_cost": 270.58,
     "net_gmv": 2590,
     "net_orders": 2,
-    "roi": 10.81,
-    "order_cost": 116.14,
+    "roi": 9.57,
+    "order_cost": 119.65,
     "refund_1h": 0
    }
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "empty-extract：页面未读到指标，已保留旧值"
+ }
 }
