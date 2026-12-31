@@ -31,15 +31,16 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 5.99,
-    "net_gmv": 0,
-    "net_orders": 0,
-    "roi": 0,
-    "order_cost": null,
-    "refund_1h": 0
-   },
-   "today_stale_at": "2026-12-31T05:52:31.155Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+    "cost": 37.22,
+    "net_gmv": 879,
+    "net_orders": 1,
+    "roi": 23.62,
+    "order_cost": 37.22,
+    "refund_1h": 0,
+    "win_start": "2026-12-31",
+    "win_end": "2026-12-31",
+    "empty": false
+   }
   },
   "yuxiang": {
    "account": "SUSSI",
@@ -97,8 +98,5 @@
    }
   }
  },
- "errors": {
-  "aole": "empty-extract：页面未读到指标，已保留旧值",
-  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
- }
+ "errors": {}
 }
