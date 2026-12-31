@@ -2,10 +2,8 @@
  "generated_at": "2026-12-31 13:56",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
- "caliber": "千川「净成交金额」是广告归因口径：一个千川账户可挂多个抖音号（官方旗舰店账户挂了 2 个：SUSSI古色官方旗舰店 + 古色女装旗舰店直播间），且含直播/短视频/商品卡全域成交、扣 1 小时内退款。禁止与「单店成交额」「单场直播 GMV」直接比大小。",
- "missing": [
-  "chuanda"
- ],
+ "caliber": "千川净成交为广告归因口径：一个投放户可挂多个抖音号（官方户含 SUSSI古色官方旗舰店 + 穿搭号），含直播/短视频/商品卡全域成交并扣 1 小时退款，禁止与单店成交额、单场直播 GMV 直接比大小",
+ "missing": [],
  "sanitized": 0,
  "stores": {
   "official": {
@@ -23,7 +21,10 @@
     "win_start": "2026-12-31",
     "win_end": "2026-12-31",
     "empty": false
-   }
+   },
+   "includes": [
+    "chuanda"
+   ]
   },
   "aole": {
    "account": "SUSSI古色惠城女装专卖店",
@@ -75,10 +76,12 @@
     "total_cost": null,
     "win_start": null,
     "win_end": null,
-    "empty": true
+    "empty": false
    },
    "today_stale_at": "2026-12-31T05:24:18.726Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时",
+   "merged_into": "official",
+   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数"
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -100,5 +103,6 @@
  },
  "errors": {
   "chuanda": "empty-extract：页面未读到指标，已保留旧值"
- }
+ },
+ "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径"
 }
