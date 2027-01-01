@@ -1,10 +1,24 @@
 {
- "generated_at": "2027-01-01 09:26",
+ "generated_at": "2027-01-01 09:56",
  "source": "抖店后台 · 商品管理（本机会话取数）",
  "onsale_total": 280,
  "pages": 3,
  "count": 8,
  "items": [
+  {
+   "name": "SUSSI/古色冬季穿搭黑色薄款女装毛领收腰中长款轻薄羽绒服女款",
+   "id": "3709986419637354762",
+   "sku": "91AW4120400",
+   "price": 2412,
+   "stock": 2412,
+   "sales": 58,
+   "sell_src": "header",
+   "sell_head": "总销量",
+   "score": 95,
+   "on_shelf_at": "2027/01/01",
+   "status": "售卖中",
+   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_143e3ca4724759628f96d1605bca71e1_sx_392591_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+  },
   {
    "name": "SUSSI/古色冬季穿搭丝绒花奔珠片包臀气质优雅通勤女士鱼尾裙洋气",
    "id": "3862132784189539281",
@@ -17,7 +31,7 @@
    "score": 90,
    "on_shelf_at": "2027/01/01",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_2923e1ac1ad8881193b2f256cf274f12_sx_65494_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_2923e1ac1ad8881193b2f256cf274f12_sx_65494_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色黑色薄款秋季长袖衬衫独特中长款V领上衣女装收腰修身",
@@ -45,7 +59,7 @@
    "score": 90,
    "on_shelf_at": "2027/01/01",
    "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ceb43f413696833f4450b6a7ea35b579_sx_63400_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
+   "img": "https://p9-aio.ecombdimg.com/ecom-shop-material/jpeg_m_ceb43f413696833f4450b6a7ea35b579_sx_63400_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   },
   {
    "name": "SUSSI/古色冬新显瘦镶毛条斜襟贴花长款棉衣外套",
@@ -102,20 +116,6 @@
    "on_shelf_at": "2026/12/30",
    "status": "售卖中",
    "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_49e1060026ce225c66a1a53be7d3f2e6_sx_60804_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
-  },
-  {
-   "name": "SUSSI/古色24春商场同款黑色百搭立领长袖小坎肩薄款外套女",
-   "id": "3661698086616604550",
-   "sku": "111AY116901",
-   "price": 980,
-   "stock": 980,
-   "sales": 3,
-   "sell_src": "header",
-   "sell_head": "总销量",
-   "score": 90,
-   "on_shelf_at": "2026/12/30",
-   "status": "售卖中",
-   "img": "https://p3-aio.ecombdimg.com/ecom-shop-material/iGfCqoaL_m_222e9c2b9405c36baa5ad1030ad83a42_sx_340199_www800-800~tplv-qzsgku4lz6-fxg-image:480:q75.image"
   }
  ]
 }
