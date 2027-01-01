@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 00:34",
+ "generated_at": "2027-01-02 01:01",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 0.06,
     "ad_cost": 0.06,
     "ad_ratio": null,
-    "exposure_uv": 23,
-    "click_uv": 2,
+    "exposure_uv": 51,
+    "click_uv": 5,
     "pay_uv": 0,
     "roi": null
    },
@@ -90,7 +90,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "页面未渲染经营指标"
   },
   "yuxiang": {
    "label": "豫象店",
@@ -112,8 +114,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 3,
-    "click_uv": 0,
+    "exposure_uv": 11,
+    "click_uv": 2,
     "pay_uv": 0,
     "roi": null
    },
@@ -180,7 +182,9 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ]
+   ],
+   "stale": true,
+   "reason": "页面未渲染经营指标"
   },
   "jingxuan": {
    "label": "精选店",
@@ -199,11 +203,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0.01,
-    "ad_cost": 0.01,
+    "cost": 0.59,
+    "ad_cost": 0.59,
     "ad_ratio": null,
-    "exposure_uv": 8,
-    "click_uv": 1,
+    "exposure_uv": 32,
+    "click_uv": 2,
     "pay_uv": 0,
     "roi": null
    },
@@ -228,5 +232,8 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "aole": "页面未渲染经营指标",
+  "chuanda": "页面未渲染经营指标"
+ }
 }
