@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 07:25",
+ "generated_at": "2027-01-02 07:55",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 0.19,
     "ad_cost": 0.19,
     "ad_ratio": null,
-    "exposure_uv": 318,
-    "click_uv": 23,
+    "exposure_uv": 329,
+    "click_uv": 25,
     "pay_uv": 0,
     "roi": null
    },
@@ -67,8 +67,8 @@
     "cost": 40.55,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 273,
-    "click_uv": 23,
+    "exposure_uv": 306,
+    "click_uv": 26,
     "pay_uv": 2,
     "roi": 20
    },
@@ -97,8 +97,8 @@
    "shop": "SUSSI古色女装旗舰店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -106,13 +106,13 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "refund_time": 0,
+    "refund_time": 3822,
     "refund_orders_pay": 0,
-    "refund_orders_time": 0,
+    "refund_orders_time": 3,
     "cost": 0.27,
     "ad_cost": 0.27,
     "ad_ratio": null,
-    "exposure_uv": 68,
+    "exposure_uv": 84,
     "click_uv": 11,
     "pay_uv": 0,
     "roi": null
@@ -154,13 +154,13 @@
     "refund_time": 2682,
     "refund_orders_pay": 1,
     "refund_orders_time": 1,
-    "cost": 140.46,
-    "ad_cost": 6.36,
+    "cost": 140.65,
+    "ad_cost": 6.55,
     "ad_ratio": null,
-    "exposure_uv": 375,
-    "click_uv": 25,
+    "exposure_uv": 400,
+    "click_uv": 30,
     "pay_uv": 1,
-    "roi": 19.09
+    "roi": 19.07
    },
    "raw_titles": [
     "成交金额",
@@ -199,10 +199,10 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 4.78,
-    "ad_cost": 4.78,
+    "cost": 4.9,
+    "ad_cost": 4.9,
     "ad_ratio": null,
-    "exposure_uv": 181,
+    "exposure_uv": 203,
     "click_uv": 16,
     "pay_uv": 0,
     "roi": null
