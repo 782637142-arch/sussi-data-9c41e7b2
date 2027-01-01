@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 01:01",
+ "generated_at": "2027-01-02 03:11",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 0.06,
     "ad_cost": 0.06,
     "ad_ratio": null,
-    "exposure_uv": 51,
-    "click_uv": 5,
+    "exposure_uv": 92,
+    "click_uv": 8,
     "pay_uv": 0,
     "roi": null
    },
@@ -51,26 +51,26 @@
    "label": "奥莱店",
    "shop": "古色服饰服装专卖店",
    "today": {
-    "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
-    "orders": 0,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 0,
-    "aov": 0,
-    "settled": 0,
+    "gmv": 378,
+    "gmv_trend": 96.79,
+    "gmv_dir": "down",
+    "orders": 2,
+    "orders_trend": 90.48,
+    "orders_dir": "down",
+    "pay_amount": 378,
+    "aov": 378,
+    "settled": 378,
     "refund_pay_time": 0,
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0,
+    "cost": 18.9,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 6,
-    "click_uv": 2,
-    "pay_uv": 0,
-    "roi": null
+    "exposure_uv": 49,
+    "click_uv": 4,
+    "pay_uv": 1,
+    "roi": 20
    },
    "raw_titles": [
     "成交金额",
@@ -90,9 +90,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "页面未渲染经营指标"
+   ]
   },
   "yuxiang": {
    "label": "豫象店",
@@ -114,8 +112,8 @@
     "cost": 0,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 11,
-    "click_uv": 2,
+    "exposure_uv": 18,
+    "click_uv": 4,
     "pay_uv": 0,
     "roi": null
    },
@@ -143,26 +141,26 @@
    "label": "穿搭店",
    "shop": "古色女装旗舰店",
    "today": {
-    "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
-    "orders": 0,
-    "orders_trend": null,
-    "orders_dir": null,
-    "pay_amount": 0,
-    "aov": 0,
+    "gmv": 2682,
+    "gmv_trend": 69.15,
+    "gmv_dir": "down",
+    "orders": 1,
+    "orders_trend": 75,
+    "orders_dir": "down",
+    "pay_amount": 2682,
+    "aov": 2682,
     "settled": 0,
-    "refund_pay_time": 0,
-    "refund_time": 0,
-    "refund_orders_pay": 0,
-    "refund_orders_time": 0,
-    "cost": 0.14,
-    "ad_cost": 0.14,
+    "refund_pay_time": 2682,
+    "refund_time": 2682,
+    "refund_orders_pay": 1,
+    "refund_orders_time": 1,
+    "cost": 134.66,
+    "ad_cost": 0.56,
     "ad_ratio": null,
-    "exposure_uv": 14,
-    "click_uv": 1,
-    "pay_uv": 0,
-    "roi": null
+    "exposure_uv": 137,
+    "click_uv": 4,
+    "pay_uv": 1,
+    "roi": 19.92
    },
    "raw_titles": [
     "成交金额",
@@ -182,9 +180,7 @@
     "商品曝光-点击转化率",
     "商品点击-成交转化率",
     "结算金额"
-   ],
-   "stale": true,
-   "reason": "页面未渲染经营指标"
+   ]
   },
   "jingxuan": {
    "label": "精选店",
@@ -203,11 +199,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 0.59,
-    "ad_cost": 0.59,
+    "cost": 0.79,
+    "ad_cost": 0.79,
     "ad_ratio": null,
-    "exposure_uv": 32,
-    "click_uv": 2,
+    "exposure_uv": 49,
+    "click_uv": 4,
     "pay_uv": 0,
     "roi": null
    },
@@ -232,8 +228,5 @@
    ]
   }
  },
- "errors": {
-  "aole": "页面未渲染经营指标",
-  "chuanda": "页面未渲染经营指标"
- }
+ "errors": {}
 }
