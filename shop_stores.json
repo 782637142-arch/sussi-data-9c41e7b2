@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 05:55",
+ "generated_at": "2027-01-02 06:25",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -7,8 +7,8 @@
    "shop": "SUSSI古色官方旗舰店",
    "today": {
     "gmv": 0,
-    "gmv_trend": null,
-    "gmv_dir": null,
+    "gmv_trend": 100,
+    "gmv_dir": "down",
     "orders": 0,
     "orders_trend": null,
     "orders_dir": null,
@@ -22,8 +22,8 @@
     "cost": 0.11,
     "ad_cost": 0.11,
     "ad_ratio": null,
-    "exposure_uv": 229,
-    "click_uv": 16,
+    "exposure_uv": 244,
+    "click_uv": 17,
     "pay_uv": 0,
     "roi": null
    },
@@ -67,8 +67,8 @@
     "cost": 40.55,
     "ad_cost": 0,
     "ad_ratio": null,
-    "exposure_uv": 207,
-    "click_uv": 18,
+    "exposure_uv": 230,
+    "click_uv": 19,
     "pay_uv": 2,
     "roi": 20
    },
@@ -112,7 +112,7 @@
     "cost": 0.24,
     "ad_cost": 0.24,
     "ad_ratio": null,
-    "exposure_uv": 51,
+    "exposure_uv": 54,
     "click_uv": 8,
     "pay_uv": 0,
     "roi": null
@@ -154,13 +154,13 @@
     "refund_time": 2682,
     "refund_orders_pay": 1,
     "refund_orders_time": 1,
-    "cost": 139.05,
-    "ad_cost": 4.95,
+    "cost": 139.08,
+    "ad_cost": 4.98,
     "ad_ratio": null,
-    "exposure_uv": 319,
-    "click_uv": 15,
+    "exposure_uv": 335,
+    "click_uv": 18,
     "pay_uv": 1,
-    "roi": 19.29
+    "roi": 19.28
    },
    "raw_titles": [
     "成交金额",
@@ -199,11 +199,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 2.77,
-    "ad_cost": 2.77,
+    "cost": 2.82,
+    "ad_cost": 2.82,
     "ad_ratio": null,
-    "exposure_uv": 143,
-    "click_uv": 12,
+    "exposure_uv": 161,
+    "click_uv": 14,
     "pay_uv": 0,
     "roi": null
    },
