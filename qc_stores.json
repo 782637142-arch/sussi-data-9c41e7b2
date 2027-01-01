@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 05:36",
+ "generated_at": "2027-01-02 06:05",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
  "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径",
@@ -81,7 +81,9 @@
     "empty": false
    },
    "merged_into": "official",
-   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数"
+   "merged_note": "该店抖音号绑在官方店（SUSSI古色官方旗舰店）投放户（1772564894283783），千川数据已并入该户统计，不单独出数",
+   "today_stale_at": "2027-01-01T22:05:14.042Z",
+   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
   },
   "jingxuan": {
    "account": "SUSSI古色精选1",
@@ -89,7 +91,7 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 2.69,
+    "cost": 2.78,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -102,6 +104,7 @@
   }
  },
  "errors": {
-  "aole": "empty-extract：页面未读到指标，已保留旧值"
+  "aole": "empty-extract：页面未读到指标，已保留旧值",
+  "chuanda": "empty-extract：页面未读到指标，已保留旧值"
  }
 }
