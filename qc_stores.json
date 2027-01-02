@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 10:43",
+ "generated_at": "2027-01-02 11:12",
  "source": "巨量千川 · 各店账户店铺视图数据概览（今日，本机会话取数）",
  "window": "当日 00:00–now（抓取时校验页面日期筛选＝今天，写在每店 today.win_start/win_end）",
  "ownership": "按投放户归属显示，不按店铺硬拆：穿搭号的抖音号绑在官方店投放户（1772564894283783）下，穿搭千川数据已统计在官方户里，官方户净成交＝含穿搭合并口径",
@@ -13,11 +13,11 @@
    "qc_shop": "SUSSI古色官方旗舰店",
    "qc_shop_id": "110191220",
    "today": {
-    "cost": 563.75,
+    "cost": 651.88,
     "net_gmv": 15507,
     "net_orders": 11,
-    "roi": 27.51,
-    "order_cost": 51.25,
+    "roi": 23.79,
+    "order_cost": 59.26,
     "refund_1h": 1368,
     "win_start": "2027-01-02",
     "win_end": "2027-01-02",
@@ -33,11 +33,11 @@
    "qc_shop": "古色服饰服装专卖店",
    "qc_shop_id": "102511144",
    "today": {
-    "cost": 160,
+    "cost": 189.64,
     "net_gmv": 5207,
-    "net_orders": 80,
-    "roi": 32.54,
-    "order_cost": 20,
+    "net_orders": 8,
+    "roi": 27.46,
+    "order_cost": 23.71,
     "refund_1h": 679,
     "win_start": "2027-01-02",
     "win_end": "2027-01-02",
@@ -50,7 +50,7 @@
    "qc_shop": "SUSSI古色女装旗舰店",
    "qc_shop_id": "48438123",
    "today": {
-    "cost": 0.95,
+    "cost": 1.02,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -67,8 +67,8 @@
    "qc_shop": "古色女装旗舰店",
    "qc_shop_id": "175217122",
    "today": {
-    "cost": 10.46,
-    "mktg_cost": 10.46,
+    "cost": 10.73,
+    "mktg_cost": 10.73,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -87,7 +87,7 @@
    "qc_shop": "SUSSI古色服饰专卖店",
    "qc_shop_id": "175221831",
    "today": {
-    "cost": 7.02,
+    "cost": 7.52,
     "net_gmv": 0,
     "net_orders": 0,
     "roi": 0,
@@ -96,12 +96,8 @@
     "win_start": "2027-01-02",
     "win_end": "2027-01-02",
     "empty": false
-   },
-   "today_stale_at": "2027-01-02T02:43:24.192Z",
-   "today_stale_note": "本轮抓取为空，显示上次成功抓取值，勿当作实时"
+   }
   }
  },
- "errors": {
-  "jingxuan": "empty-extract：页面未读到指标，已保留旧值"
- }
+ "errors": {}
 }
