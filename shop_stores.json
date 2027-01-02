@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 13:04",
+ "generated_at": "2027-01-02 13:34",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,8 +22,8 @@
     "cost": 604.41,
     "ad_cost": 174.71,
     "ad_ratio": 2.03,
-    "exposure_uv": 1470,
-    "click_uv": 165,
+    "exposure_uv": 1523,
+    "click_uv": 167,
     "pay_uv": 3,
     "roi": 14.22
    },
@@ -202,7 +202,7 @@
     "cost": 8.9,
     "ad_cost": 8.9,
     "ad_ratio": null,
-    "exposure_uv": 528,
+    "exposure_uv": 532,
     "click_uv": 42,
     "pay_uv": 0,
     "roi": null
