@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 14:53",
+ "generated_at": "2027-01-02 15:12",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,7 +22,7 @@
     "cost": 604.41,
     "ad_cost": 174.71,
     "ad_ratio": 2.03,
-    "exposure_uv": 1678,
+    "exposure_uv": 1714,
     "click_uv": 178,
     "pay_uv": 3,
     "roi": 14.22
@@ -96,26 +96,26 @@
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 2124,
-    "gmv_trend": 91.47,
+    "gmv": 3636,
+    "gmv_trend": 85.4,
     "gmv_dir": "down",
-    "orders": 2,
-    "orders_trend": 90,
+    "orders": 3,
+    "orders_trend": 85,
     "orders_dir": "down",
-    "pay_amount": 2124,
-    "aov": 1062,
-    "settled": 1062,
+    "pay_amount": 3636,
+    "aov": 1212,
+    "settled": 2574,
     "refund_pay_time": 1062,
     "refund_time": 10200,
     "refund_orders_pay": 1,
     "refund_orders_time": 8,
-    "cost": 124.63,
-    "ad_cost": 18.43,
-    "ad_ratio": 1.74,
-    "exposure_uv": 877,
-    "click_uv": 118,
-    "pay_uv": 2,
-    "roi": 17.04
+    "cost": 206.37,
+    "ad_cost": 24.57,
+    "ad_ratio": 0.95,
+    "exposure_uv": 972,
+    "click_uv": 131,
+    "pay_uv": 3,
+    "roi": 17.62
    },
    "raw_titles": [
     "成交金额",
@@ -199,13 +199,13 @@
     "refund_time": 6320,
     "refund_orders_pay": 0,
     "refund_orders_time": 4,
-    "cost": 219.35,
-    "ad_cost": 31.92,
-    "ad_ratio": 1.62,
-    "exposure_uv": 1093,
-    "click_uv": 131,
+    "cost": 235.99,
+    "ad_cost": 48.56,
+    "ad_ratio": 2.46,
+    "exposure_uv": 1220,
+    "click_uv": 149,
     "pay_uv": 1,
-    "roi": 8.99
+    "roi": 8.36
    },
    "raw_titles": [
     "成交金额",
