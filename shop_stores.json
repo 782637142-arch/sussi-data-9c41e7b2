@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 08:25",
+ "generated_at": "2027-01-02 08:54",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -16,14 +16,14 @@
     "aov": 0,
     "settled": 0,
     "refund_pay_time": 0,
-    "refund_time": 0,
+    "refund_time": 1680,
     "refund_orders_pay": 0,
-    "refund_orders_time": 0,
-    "cost": 0.19,
+    "refund_orders_time": 1,
+    "cost": 84.19,
     "ad_cost": 0.19,
     "ad_ratio": null,
-    "exposure_uv": 378,
-    "click_uv": 26,
+    "exposure_uv": 602,
+    "click_uv": 48,
     "pay_uv": 0,
     "roi": null
    },
@@ -157,8 +157,8 @@
     "cost": 146.26,
     "ad_cost": 12.16,
     "ad_ratio": null,
-    "exposure_uv": 637,
-    "click_uv": 55,
+    "exposure_uv": 638,
+    "click_uv": 56,
     "pay_uv": 1,
     "roi": 18.34
    },
@@ -199,11 +199,11 @@
     "refund_time": 0,
     "refund_orders_pay": 0,
     "refund_orders_time": 0,
-    "cost": 5.02,
-    "ad_cost": 5.02,
+    "cost": 5.26,
+    "ad_cost": 5.26,
     "ad_ratio": null,
-    "exposure_uv": 224,
-    "click_uv": 17,
+    "exposure_uv": 249,
+    "click_uv": 19,
     "pay_uv": 0,
     "roi": null
    },
