@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 21:05",
+ "generated_at": "2027-01-02 21:34",
  "source": "抖店后台 · 多店今日经营数据（本机会话取数）",
  "stores": {
   "official": {
@@ -22,7 +22,7 @@
     "cost": 604.47,
     "ad_cost": 174.77,
     "ad_ratio": 2.03,
-    "exposure_uv": 2482,
+    "exposure_uv": 2493,
     "click_uv": 242,
     "pay_uv": 3,
     "roi": 14.22
@@ -96,26 +96,26 @@
    "label": "豫象店",
    "shop": "SUSSI古色女装旗舰店",
    "today": {
-    "gmv": 32000,
-    "gmv_trend": 28.34,
+    "gmv": 37700,
+    "gmv_trend": 51.21,
     "gmv_dir": "up",
-    "orders": 25,
-    "orders_trend": 25,
+    "orders": 30,
+    "orders_trend": 50,
     "orders_dir": "up",
-    "pay_amount": 32000,
-    "aov": 1597.8,
-    "settled": 29500,
+    "pay_amount": 37700,
+    "aov": 1711.45,
+    "settled": 35200,
     "refund_pay_time": 2442,
     "refund_time": 18000,
     "refund_orders_pay": 2,
     "refund_orders_time": 14,
-    "cost": 2131.82,
-    "ad_cost": 533.32,
-    "ad_ratio": 1.81,
-    "exposure_uv": 2689,
-    "click_uv": 401,
-    "pay_uv": 20,
-    "roi": 15.01
+    "cost": 2492.53,
+    "ad_cost": 609.23,
+    "ad_ratio": 1.73,
+    "exposure_uv": 2823,
+    "click_uv": 430,
+    "pay_uv": 22,
+    "roi": 15.13
    },
    "raw_titles": [
     "成交金额",
@@ -154,13 +154,13 @@
     "refund_time": 21200,
     "refund_orders_pay": 3,
     "refund_orders_time": 14,
-    "cost": 1390.11,
-    "ad_cost": 327.24,
+    "cost": 1390.86,
+    "ad_cost": 327.99,
     "ad_ratio": 2.87,
-    "exposure_uv": 2168,
-    "click_uv": 275,
+    "exposure_uv": 2223,
+    "click_uv": 281,
     "pay_uv": 9,
-    "roi": 12.09
+    "roi": 12.08
    },
    "raw_titles": [
     "成交金额",
@@ -199,13 +199,13 @@
     "refund_time": 10700,
     "refund_orders_pay": 0,
     "refund_orders_time": 8,
-    "cost": 781.06,
-    "ad_cost": 93.08,
-    "ad_ratio": 1.29,
-    "exposure_uv": 2075,
-    "click_uv": 259,
+    "cost": 843.24,
+    "ad_cost": 155.26,
+    "ad_ratio": 2.14,
+    "exposure_uv": 2234,
+    "click_uv": 276,
     "pay_uv": 4,
-    "roi": 9.27
+    "roi": 8.59
    },
    "raw_titles": [
     "成交金额",
